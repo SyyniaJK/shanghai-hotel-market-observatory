@@ -12,7 +12,10 @@
   "snapshot_interval_hours": 24,
   "minimum_snapshot_interval_hours": 22,
   "maximum_snapshot_interval_hours": 26,
-  "request_interval_seconds": 1.0,
+  "request_interval_seconds": 6.0,
+  "request_batch_size": 10,
+  "request_batch_pause_seconds": 60.0,
+  "risk_control_cooldown_seconds": 1800.0,
   "currency": "CNY",
   "snapshot_timezone": "Asia/Shanghai",
   "attractions": [

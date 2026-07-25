@@ -9,6 +9,7 @@ from shanghai_hotel_data import flyai
 from shanghai_hotel_data.flyai import (
     FlyAIClient,
     FlyAIFatalError,
+    FlyAIRiskControlError,
     build_search_hotel_arguments,
     parse_cny_price,
     parse_hotel_search_response,
@@ -270,6 +271,48 @@ def test_parameter_error_stops_without_retry(tmp_path: Path, monkeypatch) -> Non
             checkout_date="2099-09-26",
         )
     assert calls == 1
+
+
+def test_risk_control_error_stops_without_retry_and_explains_resume(
+    tmp_path: Path, monkeypatch
+) -> None:
+    bundle = (
+        tmp_path
+        / "node_modules"
+        / "@fly-ai"
+        / "flyai-cli"
+        / "dist"
+        / "flyai-bundle.cjs"
+    )
+    bundle.parent.mkdir(parents=True)
+    bundle.write_text("", encoding="utf-8")
+    calls = 0
+
+    class RiskControlled:
+        returncode = 3221226505
+        stdout = ""
+        stderr = (
+            "MCP HTTP 403: Abnormal access behavior detected by risk control\n"
+            "Assertion failed: !(handle->flags & UV_HANDLE_CLOSING)"
+        )
+
+    def fake_run(*args: object, **kwargs: object) -> RiskControlled:
+        nonlocal calls
+        calls += 1
+        return RiskControlled()
+
+    monkeypatch.setattr(flyai.subprocess, "run", fake_run)
+    client = FlyAIClient("key", project_root=tmp_path, node_executable="node")
+
+    with pytest.raises(FlyAIRiskControlError, match="不会自动重试.*相同快照标签"):
+        client.search_hotels(
+            destination_name="上海",
+            poi_name="外滩",
+            checkin_date="2099-09-25",
+            checkout_date="2099-09-26",
+        )
+    assert calls == 1
+    assert client.retry_count == 0
 
 
 def test_transient_process_error_retries(tmp_path: Path, monkeypatch) -> None:

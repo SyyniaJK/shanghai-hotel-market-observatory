@@ -11,7 +11,11 @@ from typing import Any
 
 import pandas as pd
 
-from .flyai import FlyAIClient, parse_hotel_search_response
+from .flyai import (
+    FlyAIClient,
+    FlyAIRiskControlError,
+    parse_hotel_search_response,
+)
 from .settings import CONFIG_DIR, DATA_DIR
 from .storage import RunTracker, save_raw_json
 from .utils import iso_timestamp, now_shanghai, parse_date
@@ -304,7 +308,30 @@ def collect_prices(
             "contexts": {},
         }
 
-    request_delay = max(float(config.get("request_interval_seconds", 1.0)), 0)
+    request_delay = max(float(config.get("request_interval_seconds", 6.0)), 0)
+    request_batch_size = max(int(config.get("request_batch_size", 10)), 0)
+    request_batch_pause = max(
+        float(config.get("request_batch_pause_seconds", 60.0)), 0
+    )
+    risk_control_cooldown = max(
+        float(config.get("risk_control_cooldown_seconds", 1800.0)), 0
+    )
+    risk_control_detected_at = manifest.get("risk_control_detected_at")
+    if risk_control_detected_at and risk_control_cooldown:
+        try:
+            elapsed = (
+                now_shanghai() - pd.Timestamp(str(risk_control_detected_at)).to_pydatetime()
+            ).total_seconds()
+        except (TypeError, ValueError):
+            elapsed = risk_control_cooldown
+        remaining = risk_control_cooldown - elapsed
+        if remaining > 0:
+            remaining_minutes = max(1, int(remaining / 60) + 1)
+            raise RuntimeError(
+                "上次请求触发飞猪AI服务端风控；为避免延长限制，"
+                f"请约 {remaining_minutes} 分钟后使用相同 --snapshot-label 续跑。"
+            )
+
     with RunTracker("collect-prices") as tracker:
         tracker.track_retries(client)
         if not manifest["run_id"]:
@@ -324,16 +351,27 @@ def collect_prices(
                 )
                 if context_id in manifest["contexts"]:
                     continue
-                payload = client.search_hotels(
-                    destination_name=str(
-                        config.get("flyai_destination_name", "上海")
-                    ),
-                    poi_name=str(attraction["attraction_name"]),
-                    hotel_types=str(config.get("flyai_hotel_types", "酒店")),
-                    sort=str(config.get("flyai_sort", "distance_asc")),
-                    checkin_date=checkin.isoformat(),
-                    checkout_date=checkout.isoformat(),
-                )
+                try:
+                    payload = client.search_hotels(
+                        destination_name=str(
+                            config.get("flyai_destination_name", "上海")
+                        ),
+                        poi_name=str(attraction["attraction_name"]),
+                        hotel_types=str(config.get("flyai_hotel_types", "酒店")),
+                        sort=str(config.get("flyai_sort", "distance_asc")),
+                        checkin_date=checkin.isoformat(),
+                        checkout_date=checkout.isoformat(),
+                    )
+                except FlyAIRiskControlError as exc:
+                    manifest["last_error_type"] = "risk_control"
+                    manifest["risk_control_detected_at"] = iso_timestamp()
+                    manifest["updated_at"] = iso_timestamp()
+                    _atomic_json(manifest_path, manifest)
+                    raise FlyAIRiskControlError(
+                        f"{exc} 当前快照已安全保存 "
+                        f"{len(manifest['contexts'])}/{expected_context_count} 个场景；"
+                        f"至少冷却 {risk_control_cooldown / 60:.0f} 分钟后再续跑。"
+                    ) from exc
                 calls_this_run += 1
                 collected_at = iso_timestamp()
                 parsed_rows, missing_shid_count = parse_hotel_search_response(payload)
@@ -383,6 +421,8 @@ def collect_prices(
                     "missing_shid_count": missing_shid_count,
                     "rows": enriched,
                 }
+                manifest.pop("last_error_type", None)
+                manifest.pop("risk_control_detected_at", None)
                 manifest["updated_at"] = iso_timestamp()
                 _atomic_json(manifest_path, manifest)
                 tracker.record.success_count += len(enriched)
@@ -396,7 +436,20 @@ def collect_prices(
                     len(manifest["contexts"]),
                     expected_context_count,
                 )
-                if request_delay and len(manifest["contexts"]) < expected_context_count:
+                has_more = len(manifest["contexts"]) < expected_context_count
+                if (
+                    has_more
+                    and request_batch_size
+                    and calls_this_run % request_batch_size == 0
+                    and request_batch_pause
+                ):
+                    LOGGER.info(
+                        "本轮已完成 %d 次请求，主动冷却 %.0f 秒以降低风控风险",
+                        calls_this_run,
+                        request_batch_pause,
+                    )
+                    time.sleep(request_batch_pause)
+                elif request_delay and has_more:
                     time.sleep(request_delay)
 
         if len(manifest["contexts"]) != expected_context_count:
