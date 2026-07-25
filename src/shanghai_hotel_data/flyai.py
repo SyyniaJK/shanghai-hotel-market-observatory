@@ -22,9 +22,17 @@ class FlyAIFatalError(FlyAIError):
     """鉴权、参数或额度错误；重试不会解决。"""
 
 
+class FlyAIRiskControlError(FlyAIFatalError):
+    """服务端风控拒绝；继续自动请求可能延长限制。"""
+
+
 ANSI_RE = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
 PRICE_RE = re.compile(r"(?:¥|￥|RMB|CNY)?\s*([0-9]+(?:,[0-9]{3})*(?:\.[0-9]+)?)", re.I)
 NON_CNY_RE = re.compile(r"(?:USD|US\$|EUR|GBP|\$|€|£)", re.I)
+RISK_CONTROL_MARKERS = (
+    "abnormal access behavior detected by risk control",
+    "forbidden.riskcontrol",
+)
 FATAL_ERROR_MARKERS = (
     "unauthorized",
     "authentication",
@@ -276,7 +284,13 @@ class FlyAIClient:
                         "飞猪AI CLI退出码"
                         f"{completed.returncode}: {self._redact(combined[-500:])}"
                     )
-                    if any(marker in combined.lower() for marker in FATAL_ERROR_MARKERS):
+                    lowered = combined.lower()
+                    if any(marker in lowered for marker in RISK_CONTROL_MARKERS):
+                        raise FlyAIRiskControlError(
+                            "飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，"
+                            "以免加重限制；已完成场景可用相同快照标签续跑。"
+                        )
+                    if any(marker in lowered for marker in FATAL_ERROR_MARKERS):
                         raise FlyAIFatalError(str(error))
                     # flyai-cli 1.0.16 can abort in libuv during process.exit() on
                     # Windows after it has already printed a complete response.
@@ -297,7 +311,17 @@ class FlyAIClient:
                         "飞猪AI CLI未连接到服务。请检查FLYAI_API_KEY和官方CLI配置。"
                     )
                 serialized = json.dumps(payload, ensure_ascii=False)
-                if any(marker in serialized.lower() for marker in FATAL_ERROR_MARKERS):
+                lowered_serialized = serialized.lower()
+                if any(
+                    marker in lowered_serialized for marker in RISK_CONTROL_MARKERS
+                ):
+                    raise FlyAIRiskControlError(
+                        "飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，"
+                        "以免加重限制；已完成场景可用相同快照标签续跑。"
+                    )
+                if any(
+                    marker in lowered_serialized for marker in FATAL_ERROR_MARKERS
+                ):
                     raise FlyAIFatalError(
                         "飞猪AI返回不可重试错误: "
                         f"{self._redact(serialized[-500:])}"

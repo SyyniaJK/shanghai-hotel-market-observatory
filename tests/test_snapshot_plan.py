@@ -6,6 +6,7 @@ import pandas as pd
 import pytest
 
 from shanghai_hotel_data import cleaning, database, price_pipeline, storage
+from shanghai_hotel_data.flyai import FlyAIRiskControlError
 from shanghai_hotel_data.price_pipeline import (
     collect_prices,
     load_target_dates,
@@ -135,6 +136,75 @@ def test_interrupted_snapshot_resumes_without_repeating_completed_context(
     assert len(rows) == 2
     assert rows["attraction_id"].nunique() == 2
     assert rows["flyai_shid"].nunique() == 1
+
+
+def test_collection_applies_interval_and_batch_cooldown(
+    tmp_path: Path, monkeypatch
+) -> None:
+    data_dir = tmp_path / "data"
+    target_path = tmp_path / "target_dates.csv"
+    _write_inputs(data_dir, target_path, attraction_count=3)
+    monkeypatch.setattr(price_pipeline, "DATA_DIR", data_dir)
+    monkeypatch.setattr(storage, "DATA_DIR", data_dir)
+    sleeps: list[float] = []
+    monkeypatch.setattr(price_pipeline.time, "sleep", sleeps.append)
+    config = {
+        **_config(),
+        "request_interval_seconds": 6,
+        "request_batch_size": 2,
+        "request_batch_pause_seconds": 60,
+    }
+
+    collect_prices(
+        FakeFlyAIClient(),
+        config,
+        snapshot_label="snapshot_1",
+        target_dates_path=target_path,
+    )
+
+    assert sleeps == [6, 60]
+
+
+def test_risk_control_records_cooldown_and_blocks_immediate_resume(
+    tmp_path: Path, monkeypatch
+) -> None:
+    data_dir = tmp_path / "data"
+    target_path = tmp_path / "target_dates.csv"
+    _write_inputs(data_dir, target_path, attraction_count=1)
+    monkeypatch.setattr(price_pipeline, "DATA_DIR", data_dir)
+    monkeypatch.setattr(storage, "DATA_DIR", data_dir)
+
+    class RiskControlledClient(FakeFlyAIClient):
+        def search_hotels(self, **kwargs: object) -> dict[str, object]:
+            self.calls += 1
+            raise FlyAIRiskControlError("模拟风控")
+
+    config = {**_config(), "risk_control_cooldown_seconds": 1800}
+    first_client = RiskControlledClient()
+    with pytest.raises(FlyAIRiskControlError, match="安全保存 0/1"):
+        collect_prices(
+            first_client,
+            config,
+            snapshot_label="snapshot_1",
+            target_dates_path=target_path,
+        )
+
+    manifest = pd.read_json(
+        data_dir / "interim" / "flyai_runs" / "snapshot_1.json",
+        typ="series",
+    )
+    assert manifest["last_error_type"] == "risk_control"
+    assert manifest["risk_control_detected_at"]
+
+    second_client = FakeFlyAIClient()
+    with pytest.raises(RuntimeError, match="请约 30 分钟后"):
+        collect_prices(
+            second_client,
+            config,
+            snapshot_label="snapshot_1",
+            target_dates_path=target_path,
+        )
+    assert second_client.calls == 0
 
 
 def test_expired_date_stops_before_any_request(

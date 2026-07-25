@@ -14,22 +14,23 @@
 
 项目不再使用淘宝开放平台 AppKey、酒店目录匹配、房型、早餐、退改、库存或价格计划数据。
 
-## 安装
+## 安装（Windows CMD）
 
-需要 Python 3.11+ 和 Node.js 18+。在 PowerShell 中执行：
+需要 Python 3.11+ 和 Node.js 18+。推荐打开“命令提示符（CMD）”，执行：
 
-```powershell
-cd "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project"
+```bat
+cd /d "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project"
 node --version
-npm --version
+npm.cmd --version
 
 py -3.11 -m venv .venv
-Set-ExecutionPolicy -Scope Process Bypass
-.\.venv\Scripts\Activate.ps1
+call .venv\Scripts\activate.bat
 python -m pip install --upgrade pip
 pip install -e ".[dev]"
-npm install
+npm.cmd install
 ```
+
+CMD 不受 PowerShell 的`npm.ps1 cannot be loaded`执行策略限制，因此无需运行`Set-ExecutionPolicy`。已创建虚拟环境时，只需执行`call .venv\Scripts\activate.bat`，不必重复创建。
 
 `package.json`把`@fly-ai/flyai-cli`精确固定为`1.0.16`。Python 只调用项目内`node_modules`中的 CLI，不使用全局`flyai`。
 
@@ -46,7 +47,7 @@ FLYAI_API_KEY=你的飞猪AIKey
 
 先完成冒烟测试：
 
-```powershell
+```bat
 hotel-data status
 hotel-data test-amap
 hotel-data collect-attractions
@@ -57,25 +58,27 @@ hotel-data test-flyai
 
 第一次快照：
 
-```powershell
+```bat
 hotel-data collect-prices --snapshot-label snapshot_1
 ```
 
 22—26 小时后执行第二次快照和后续处理：
 
-```powershell
+```bat
 hotel-data collect-prices --snapshot-label snapshot_2
 hotel-data clean
 hotel-data load-db
 hotel-data quality-report
 ```
 
-也可使用一键脚本：
+以上`hotel-data`命令可直接在已激活虚拟环境的 CMD 中运行，是推荐方式。
 
-```powershell
-.\scripts\run_daily_snapshot.ps1 -SnapshotLabel snapshot_1
-# 22—26小时后，同时执行清洗、入库和质量报告
-.\scripts\run_daily_snapshot.ps1 -SnapshotLabel snapshot_2 -Finalize
+仓库中的一键脚本是 PowerShell 脚本；如需在 CMD 中调用，可执行：
+
+```bat
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\scripts\run_daily_snapshot.ps1" -SnapshotLabel snapshot_1
+REM 22—26小时后，同时执行清洗、入库和质量报告
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\scripts\run_daily_snapshot.ps1" -SnapshotLabel snapshot_2 -Finalize
 ```
 
 脚本不会自行等待 24 小时。
@@ -90,6 +93,8 @@ hotel-data quality-report
 4. 全部 120 个场景完成后，才原子写入`search_observations_raw.csv`。
 
 同一标签正式写入后再次执行不会重复请求。所有配置入住日期必须晚于采集日；过期时程序会在发出请求前终止，不会自动改日期。
+
+正式采集默认每次请求后间隔 6 秒，每完成 10 次请求主动冷却 60 秒。若服务端返回 HTTP 403 风控，程序不会继续自动重试，而会保留断点并进入 30 分钟冷却；冷却结束后使用相同标签即可续跑。
 
 ## 输出
 
@@ -111,7 +116,7 @@ data/shanghai_hotel_prices.sqlite      6张研究表
 
 ## 离线验证
 
-```powershell
+```bat
 python -m pytest
 hotel-data status
 ```
