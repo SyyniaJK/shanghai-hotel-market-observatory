@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shanghai-hotel-data"
+version = "0.2.0"
+description = "上海景区附近酒店搜索展示价与Top 10搜索可见性变化数据工程"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.32,<3",
+  "pandas>=2.2,<3",
+  "SQLAlchemy>=2.0,<3",
+  "python-dotenv>=1.0,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+hotel-data = "shanghai_hotel_data.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

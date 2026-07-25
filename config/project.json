@@ -1,0 +1,45 @@
+{
+  "city_name": "上海",
+  "amap_adcode": "310000",
+  "coordinate_system": "GCJ-02",
+  "flyai_destination_name": "上海",
+  "flyai_hotel_types": "酒店",
+  "flyai_sort": "distance_asc",
+  "flyai_max_results_per_query": 10,
+  "flyai_timeout_seconds": 60,
+  "flyai_max_retries": 2,
+  "target_snapshot_count": 2,
+  "snapshot_interval_hours": 24,
+  "minimum_snapshot_interval_hours": 22,
+  "maximum_snapshot_interval_hours": 26,
+  "request_interval_seconds": 1.0,
+  "currency": "CNY",
+  "snapshot_timezone": "Asia/Shanghai",
+  "attractions": [
+    {
+      "attraction_id": "SH_DISNEY",
+      "name": "上海迪士尼度假区",
+      "keyword": "上海迪士尼度假区"
+    },
+    {
+      "attraction_id": "SH_BUND",
+      "name": "外滩-南京东路",
+      "keyword": "外滩"
+    },
+    {
+      "attraction_id": "SH_YUYUAN",
+      "name": "豫园-城隍庙",
+      "keyword": "豫园"
+    },
+    {
+      "attraction_id": "SH_ZHUJIAJIAO",
+      "name": "朱家角古镇",
+      "keyword": "朱家角古镇"
+    },
+    {
+      "attraction_id": "SH_HAICHANG",
+      "name": "上海海昌海洋公园",
+      "keyword": "上海海昌海洋公园"
+    }
+  ]
+}
