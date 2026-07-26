@@ -9,6 +9,8 @@ from shanghai_hotel_data.amap import (
     AmapClient,
     iter_around_pages,
     iter_text_pages,
+    parse_geocodes,
+    parse_poi,
     parse_pois,
 )
 
@@ -27,6 +29,54 @@ def test_parse_amap_pois() -> None:
     assert rows[0]["amap_distance_m"] == 120.0
     assert rows[0]["coordinate_system"] == "GCJ-02"
     assert rows[1]["telephone"] == ""
+
+
+def test_parse_poi_accepts_enrichment_response_variants() -> None:
+    row = parse_poi(
+        {
+            "id": "B001",
+            "name": "测试酒店",
+            "type": "住宿服务;宾馆酒店;宾馆酒店",
+            "typecode": "100100",
+            "address": "测试路1号",
+            "location": "121.500000,31.230000",
+            "pname": "上海市",
+            "cityname": [],
+            "adname": "黄浦区",
+            "adcode": "310101",
+            "business_area": "人民广场",
+            "entr_location": "121.500100,31.230100",
+            "business": {"rating": "4.7"},
+        }
+    )
+
+    assert row["business_area"] == "人民广场"
+    assert row["rating"] == 4.7
+    assert row["city_name"] == ""
+    assert row["entr_location"] == "121.500100,31.230100"
+
+
+def test_parse_geocodes_keeps_precision_level() -> None:
+    rows = parse_geocodes(
+        {
+            "status": "1",
+            "geocodes": [
+                {
+                    "formatted_address": "上海市黄浦区测试路1号",
+                    "province": "上海市",
+                    "city": "上海市",
+                    "district": "黄浦区",
+                    "adcode": "310101",
+                    "location": "121.500000,31.230000",
+                    "level": "门牌号",
+                }
+            ],
+        }
+    )
+
+    assert rows[0]["level"] == "门牌号"
+    assert rows[0]["longitude"] == 121.5
+    assert rows[0]["coordinate_system"] == "GCJ-02"
 
 
 class FakeAmapClient:
@@ -85,7 +135,26 @@ def test_around_pagination_respects_max_records() -> None:
 
     assert [number for number, _ in pages] == [1, 2]
     assert client.around_calls[0]["radius_m"] == 3000
+    assert client.around_calls[0]["types"] == "100000"
+    assert client.around_calls[0]["keywords"] is None
     assert client.around_calls[1]["offset"] == 1
+
+
+def test_text_pagination_forwards_types_and_city_limit() -> None:
+    client = FakeAmapClient()
+    list(
+        iter_text_pages(
+            client,
+            "测试酒店",
+            city="310000",
+            max_records=2,
+            types="100000",
+            citylimit=False,
+        )
+    )
+
+    assert client.text_calls[0]["types"] == "100000"
+    assert client.text_calls[0]["citylimit"] is False
 
 
 class SuccessfulResponse:

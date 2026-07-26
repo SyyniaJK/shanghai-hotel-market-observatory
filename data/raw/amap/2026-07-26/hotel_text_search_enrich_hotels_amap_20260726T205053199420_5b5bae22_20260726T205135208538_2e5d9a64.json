@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:35+08:00",
+  "metadata": {
+    "flyai_shid": "51131052",
+    "keyword": "如家-上海新国际博览中心御桥地铁站店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFGBBVJ7",
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/9361977302325a94a8c555f9adc2c135"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://img.alicdn.com/imgextra/i3/O1CN01bacGNG1vh1rlkuYio_!!6000000006203-2-tps-1011-1112.png"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/5e2e75f29ea25174330e12ecf433b09f"
+          }
+        ],
+        "building": [],
+        "typecode": "100105",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0FFG80VFA",
+        "tag": [],
+        "entr_location": "121.572038,31.157107",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "康桥",
+        "childtype": "202",
+        "atag": [],
+        "name": "如家快捷酒店(上海御桥地铁站店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F011013_348558",
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.7",
+          "lowest_price": [],
+          "hotel_ordering": "0",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621548522",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-18 04:44:19",
+        "website": [],
+        "address": "御青路315-317号(靠近御桥路、康桥路之间)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.572441,31.157055",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

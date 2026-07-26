@@ -1,0 +1,460 @@
+{
+  "source": "amap",
+  "operation": "hotel_metro_around",
+  "run_id": "enrich_accessibility_20260726T211804400699_029daf53",
+  "collected_at": "2026-07-26T21:21:42+08:00",
+  "metadata": {
+    "flyai_shid": "55095003",
+    "radius_m": 1000,
+    "types": "150500",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "6",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "BV11277593",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/ca2c0729f34b50c30000002650815000?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/3e0da14df5be3b580000002650968415?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/57d9ab6befb026b00000000950668515?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10027843",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "川沙地铁站3号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "442",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621652512",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 14:24:00",
+        "website": [],
+        "address": "2号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.697184,31.186157",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV11277593",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10027841/comment/2025-12-04-18-50-59%2BF043B34B-ADAE-4038-AD3B-93BD702EBDF_1764845472769_33327114.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10027841/comment/1726619E_5273_4A07_A172_51F70A1C1464_L0_001_1080_192_1764845472771_35069304.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/40ae83d4a1f696ca0000003107290212?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10027841",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "川沙地铁站2号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "502",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621652512",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 14:23:59",
+        "website": [],
+        "address": "2号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.697817,31.186400",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "地铁站",
+        "type": "交通设施服务;地铁站;地铁站",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV11277593/comment/content_media_external_file_100001040_1762600723511_20999967.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV11277593/comment/33353fc178c679fe04eaf07999eb7b8f_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV11277593/comment/b0cf8c0721cccbddc0147031419e53b4_2048_2048_80.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150500",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188-623410",
+        "id": "BV11277593",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "川沙(地铁站)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "543",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621652512",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-24 07:06:36",
+        "website": [],
+        "address": "2号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.698210,31.186741",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV11277593",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/4e7c021a834a490f0000003107286537?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10031183",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "川沙地铁站出口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "551",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621652512",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 20:27:38",
+        "website": [],
+        "address": "2号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.698314,31.186548",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV11277593",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/20f5a848612a8a0c0000000927786461?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/8fcebb8b3e7fe2840000000927800347?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/47b4211f7fd84ca20000003107284416?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10027842",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "川沙地铁站出入口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "559",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621652502",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 14:24:00",
+        "website": [],
+        "address": "2号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.698389,31.185744",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV11277593",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/c48238bdb380a9c70000000719898785?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/default_poi/comment/D3BBD09E_9063_48BF_8D7A_73E94D00E0C4_L0_001_1500_200_1745371626127_77959966.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10027840/comment/3938A269_7C54_4A51_942C_75430576D461_L0_001_1500_2000_1739232196612_86852164.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188-623410",
+        "id": "BX10027840",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "川沙地铁站1号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "618",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621652512",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 14:23:59",
+        "website": [],
+        "address": "2号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.698905,31.187305",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:37+08:00",
+  "metadata": {
+    "flyai_shid": "51131052",
+    "address": "上海市浦东新区御青路315-317号 如家-上海新国际博览中心御桥地铁站店",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "2",
+    "geocodes": [
+      {
+        "formatted_address": "上海市浦东新区御青路315-317号御桥",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": "御青路",
+        "number": "315-317号",
+        "location": "121.565008,31.153522",
+        "level": "兴趣点"
+      },
+      {
+        "formatted_address": "上海市浦东新区上海新",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": [],
+        "number": [],
+        "location": "121.688625,31.239125",
+        "level": "兴趣点"
+      }
+    ]
+  }
+}

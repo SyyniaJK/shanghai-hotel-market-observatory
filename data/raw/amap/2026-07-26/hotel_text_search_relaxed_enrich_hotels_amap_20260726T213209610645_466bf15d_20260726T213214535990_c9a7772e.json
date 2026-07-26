@@ -1,0 +1,24 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search_relaxed",
+  "run_id": "enrich_hotels_amap_20260726T213209610645_466bf15d",
+  "collected_at": "2026-07-26T21:32:14+08:00",
+  "metadata": {
+    "flyai_shid": "81529468",
+    "keyword": "猎风电竞酒店(上海朱家角古镇店)",
+    "city": "310000",
+    "citylimit": false,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "0",
+    "infocode": "10000",
+    "pois": [],
+    "status": "1",
+    "info": "OK"
+  }
+}

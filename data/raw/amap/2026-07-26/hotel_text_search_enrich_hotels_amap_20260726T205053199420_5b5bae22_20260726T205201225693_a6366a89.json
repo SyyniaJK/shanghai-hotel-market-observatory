@@ -1,0 +1,185 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:01+08:00",
+  "metadata": {
+    "flyai_shid": "59026009",
+    "keyword": "99优选酒店(上海松江大学城江学路店)",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "2",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/29b315e4e529513a2d7b692cba077438"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/21d112bdaf48656abcb3c65b90bf01bd"
+          },
+          {
+            "provider": [],
+            "title": "优选大床房",
+            "url": "https://store.is.autonavi.com/showpic/ed396f9377a292e9bbfe829c38c2d1ef"
+          }
+        ],
+        "building": [],
+        "typecode": "100000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-57867132",
+        "id": "B0FFKRAKNK",
+        "tag": [],
+        "entr_location": "121.228815,31.052210",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "新松江路",
+        "childtype": [],
+        "atag": [],
+        "name": "99优选酒店(上海松江大学城地铁站店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "3.1",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621416800",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:27:19",
+        "website": [],
+        "address": "梅家浜路1517号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.228805,31.052063",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/000631d73799392ed2d97827988788bd"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/76606070c5b27d5eb3de1aec406268c3"
+          },
+          {
+            "provider": [],
+            "title": "商务大床房",
+            "url": "https://store.is.autonavi.com/showpic/73ef802a725bed04e1f9a7a0616f278a"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "18930313166;18939949141",
+        "id": "B00156O9DT",
+        "tag": [],
+        "entr_location": "121.212875,31.038297",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "江学路",
+        "childtype": [],
+        "atag": [],
+        "name": "99优选酒店(上海松江大学城江学路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.1",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621414710",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:28:40",
+        "website": [],
+        "address": "新松江路江学路810弄10号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.212841,31.038200",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

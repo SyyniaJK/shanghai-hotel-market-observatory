@@ -1,0 +1,308 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:03:21+08:00",
+  "metadata": {
+    "flyai_shid": "50034246",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "4",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/0bf7ccc4bd4185b9aa22281132322b3b"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/d1ddef19518445ea6b472a59935ca861"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-69210480",
+        "id": "B00156GRWF",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "青浦城区",
+        "childtype": [],
+        "atag": [],
+        "name": "便乐超市(外青松公路)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010009_3128",
+        "distance": "25",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:45-23:45",
+          "rating": "3.5",
+          "open_time": "06:45-23:45"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621601902",
+        "shopinfo": "0",
+        "alias": "便乐超市",
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-05-13 13:42:00",
+        "website": [],
+        "address": "盈港路1750弄1号-2号汉庭酒店旁",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.121760,31.176037",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/a73219c91f8f821e6f69771d300b9aa3"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/7acb0beb044929301d62428cd445bfa3"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/f4f6f729e1cc967ec2b2fb610d7c357d"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13381549735",
+        "id": "B0FFIA6PDV",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "永华经营服务部超市",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "58",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:00-23:30",
+          "rating": "3.7",
+          "open_time": "06:00-23:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621601902",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-05 02:35:10",
+        "website": [],
+        "address": "外青松公路5545号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.121691,31.176328",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/3205ad6531843eab529ea8c6a8f770e8"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0J35ZRD29",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "超选便利店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "113",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": "3.5",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621601902",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-03-05 14:52:30",
+        "website": [],
+        "address": "崧泽大道与外青松公路交叉口西北40米",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.120846,31.175156",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/0a921c3368a17552a762da447e1c43db"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/88cb6dbca7a06f6b2e57238c9cf42cde"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/8484fb077102c4de3a7a2e73fd981dff"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "15150726000",
+        "id": "B0FFGHDSWQ",
+        "tag": [],
+        "entr_location": "121.119689,31.175005",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "青浦城区",
+        "childtype": [],
+        "atag": [],
+        "name": "欣甸便利店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010009_10246",
+        "distance": "210",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:30-23:30",
+          "rating": "3.5",
+          "open_time": "06:30-23:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621601901",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-27 13:45:33",
+        "website": [],
+        "address": "香花桥街道工业园区崧泽大道9372号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.119740,31.175054",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

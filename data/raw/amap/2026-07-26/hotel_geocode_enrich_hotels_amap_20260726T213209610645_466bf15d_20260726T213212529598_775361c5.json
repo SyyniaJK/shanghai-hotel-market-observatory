@@ -1,0 +1,63 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T213209610645_466bf15d",
+  "collected_at": "2026-07-26T21:32:12+08:00",
+  "metadata": {
+    "flyai_shid": "55337372",
+    "address": "普陀区中山北路1958号 上海米渡酒店",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "2",
+    "geocodes": [
+      {
+        "formatted_address": "上海市普陀区中山北路1958号",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "普陀区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310107",
+        "street": "中山北路",
+        "number": "1958号",
+        "location": "121.432103,31.250349",
+        "level": "门址"
+      },
+      {
+        "formatted_address": "上海市普陀区中山北路1958号",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "普陀区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310107",
+        "street": "中山北路",
+        "number": [],
+        "location": "121.430798,31.248993",
+        "level": "门牌号"
+      }
+    ]
+  }
+}

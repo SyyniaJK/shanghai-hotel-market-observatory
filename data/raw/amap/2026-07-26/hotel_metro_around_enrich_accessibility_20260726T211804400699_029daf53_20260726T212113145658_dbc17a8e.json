@@ -1,0 +1,23 @@
+{
+  "source": "amap",
+  "operation": "hotel_metro_around",
+  "run_id": "enrich_accessibility_20260726T211804400699_029daf53",
+  "collected_at": "2026-07-26T21:21:13+08:00",
+  "metadata": {
+    "flyai_shid": "50258198",
+    "radius_m": 1000,
+    "types": "150500",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "0",
+    "infocode": "10000",
+    "pois": [],
+    "status": "1",
+    "info": "OK"
+  }
+}

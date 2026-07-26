@@ -6,10 +6,10 @@
 
 | 服务 | 用途 | 环境变量 |
 |---|---|---|
-| 高德 Web 服务 API | 获取 6 个景点的名称、地址和坐标 | `AMAP_KEY` |
+| 高德 Web 服务 API | 景点、酒店匹配、地理编码、地铁与周边 POI | `AMAP_KEY` |
 | 飞猪 AI 开放平台 | 搜索景点附近酒店及展示价格 | `FLYAI_API_KEY` |
 
-不需要淘宝开放平台的 AppKey、AppSecret 或 Session。飞猪 AI Key 不能替代高德 Key：高德只负责景点，酒店与价格全部来自飞猪 AI。
+不需要淘宝开放平台的 AppKey、AppSecret 或 Session。飞猪 AI Key 不能替代高德 Key：酒店曝光与价格来自飞猪 AI；酒店的统一空间坐标、评分、商圈、地铁和周边 POI 来自高德。
 
 ## 2. 安装运行环境（Windows CMD）
 
@@ -52,7 +52,7 @@ FLYAI_API_KEY=替换为你的飞猪AIKey
 
 ## 4. 高德接口
 
-本项目使用高德 Web 服务的关键字搜索能力，根据`config/project.json`中的名称查找以下景点：
+本项目使用高德 Web 服务的文字搜索、周边搜索和地理编码能力。首先根据`config/project.json`中的名称查找以下景点：
 
 1. 上海迪士尼度假区；
 2. 外滩—南京东路；
@@ -68,7 +68,16 @@ hotel-data test-amap
 hotel-data collect-attractions
 ```
 
-高德数据写入`data/processed/attractions.csv`。项目不使用高德搜索酒店，也不增加地铁距离或交通便利度字段。
+景点数据写入`data/processed/attractions.csv`。酒店增强使用配置中的 POI 类型：
+
+| 类别 | 类型码 | 半径 |
+|---|---:|---:|
+| 住宿 | `100000` | 1000 米 |
+| 餐饮 | `050000` | 500 米 |
+| 便利店 | `060200` | 500 米 |
+| 地铁站/出入口 | `150500` | 最远 5000 米；1 公里内计数 |
+
+类型码依据高德官方 POI 分类表配置在`config/project.json`，不会散落在分析脚本中。周边查询完整翻页，但同一请求参数最多只能取得接口允许的记录数；达到上限时保存`nearby_counts_truncated=true`。
 
 ## 5. 飞猪 AI 酒店搜索
 
@@ -161,6 +170,7 @@ hotel-data collect-study --study-label cross_section_2026_summer
 hotel-data clean
 hotel-data load-db
 hotel-data quality-report
+hotel-data build-analysis
 ```
 
 ## 9. 风控与中断
@@ -177,10 +187,54 @@ hotel-data quality-report
 
 每个已完成场景都会写入原始 JSON 和研究清单。Ctrl+C、CMD 关闭或电脑重启后，重新运行同一命令与标签即可跳过已完成场景。
 
-## 10. 解释边界
+## 10. 高德酒店增强与人工复核
+
+先验证少量候选，不采集周边 POI：
+
+```bat
+hotel-data enrich-hotels-amap --limit 5 --review-only
+```
+
+检查`data/interim/amap_hotel_match_review.csv`后再运行全部候选：
+
+```bat
+hotel-data enrich-hotels-amap --review-only
+```
+
+自动匹配同时考虑名称、地址、行政区、是否为住宿类型，以及仅作辅助的原飞猪坐标距离。只有`high`候选自动进入正式增强主数据；`medium`、`low`和地理编码回退需要在复核 CSV 中填写决定：
+
+```text
+accept_1
+accept_2
+accept_3
+accept_geocode
+reject
+```
+
+建议把确认后的`flyai_shid`、`review_decision`和`review_note`复制到
+`data/interim/amap_hotel_match_decisions.csv`。该文件优先于自动重建的候选展示表，适合版本控制和审计。
+
+复核完成后执行：
+
+```bat
+hotel-data enrich-hotels-amap
+hotel-data enrich-accessibility
+hotel-data clean
+hotel-data load-db
+hotel-data quality-report
+```
+
+断点位于`data/interim/enrichment_runs/amap_hotel_enrichment.json`。原始响应逐次写入`data/raw/amap/YYYY-MM-DD`，不会覆盖；日志和异常不记录高德 Key。默认重跑跳过已成功酒店，只有显式`--force`才重新请求。
+
+酒店和景点都使用高德 GCJ-02 坐标计算`attraction_distance_km`。飞猪坐标的坐标系未知，只用于候选匹配的弱辅助，不参与正式距离计算，也不调用坐标转换接口猜测其类型。
+
+## 11. 解释边界
 
 - `display_price`是搜索展示价，不是结算价或最终支付价；
 - 未出现只表示未进入本次 Top 10，不表示售罄；
 - 排名只能在对应排序曝光内解释；
 - 同一酒店跨排序重复出现只计一条正式观测；
+- `nearest_metro_distance_m`和`attraction_distance_km`都是直线距离，不是步行路径；
+- 高德评分会变化，必须与`amap_enriched_at`一起披露；
+- 交通、商圈、竞争密度与价格之间只能作相关性解释；
 - 不得从本项目得出房型、库存、早餐、退改或支付价格结论。

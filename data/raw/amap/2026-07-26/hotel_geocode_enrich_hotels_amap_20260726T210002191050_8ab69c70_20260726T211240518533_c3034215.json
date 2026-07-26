@@ -1,0 +1,41 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:12:40+08:00",
+  "metadata": {
+    "flyai_shid": "81529468",
+    "address": "上海青浦区新风路148号 猎风电竞酒店(上海朱家角古镇店)",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "1",
+    "geocodes": [
+      {
+        "formatted_address": "上海市青浦区新风路148号朱家角古镇(2号门)",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "青浦区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310118",
+        "street": "新风路",
+        "number": "148号",
+        "location": "121.056471,31.109818",
+        "level": "兴趣点"
+      }
+    ]
+  }
+}

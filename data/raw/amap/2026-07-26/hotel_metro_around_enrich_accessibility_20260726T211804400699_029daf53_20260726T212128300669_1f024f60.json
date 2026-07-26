@@ -1,0 +1,246 @@
+{
+  "source": "amap",
+  "operation": "hotel_metro_around",
+  "run_id": "enrich_accessibility_20260726T211804400699_029daf53",
+  "collected_at": "2026-07-26T21:21:28+08:00",
+  "metadata": {
+    "flyai_shid": "51301232",
+    "radius_m": 3000,
+    "types": "150500",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "3",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "BV10039816",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/a6b8d5bcd76d63dba3b6929c5f9ee808"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016594/comment/7D2904F6_3C9E_43ED_B1C0_DB0968CF3E4C_L0_001_1996_1996_1731853582232_42023286.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/42f59b47ed687eef3e94fe79896f1d97"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188",
+        "id": "BX10016594",
+        "tag": [],
+        "entr_location": "121.6996605644874,31.050427255943475",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "野生动物园地铁站1号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "2512",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621456502",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:04:48",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.699613,31.050667",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "地铁站",
+        "type": "交通设施服务;地铁站;地铁站",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10039816/comment/content_media_external_file_295897_ss__1764484843320_16365263.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10039816/comment/content_media_external_images_media_100026803_1770625472334_79283577.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10039816/comment/E9437DC0_919F_4E37_9A94_0430CF52E26C_L0_001_2016_1512_1741047820053_32887466.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150500",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188",
+        "id": "BV10039816",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "野生动物园(地铁站)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "2563",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621456502",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-24 07:05:49",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.699218,31.050325",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10039816",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016593/comment/8227F1EA_7642_43DA_8608_7D88CF3F0CD7_L0_001_1125_56_1759988915669_96266123.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016593/comment/ABEB8A65_15A1_4358_960C_391E3D656E24_L0_001_1125_55_1759988915670_86232903.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016593/comment/3944EF86_4147_4209_B8BD_E0C7159B83DF_L0_001_1125_55_1759988915670_93178763.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188",
+        "id": "BX10016593",
+        "tag": [],
+        "entr_location": "121.69932441223602,31.05014612014888",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "野生动物园地铁站2号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "2590",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621456502",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:04:48",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.699287,31.050017",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

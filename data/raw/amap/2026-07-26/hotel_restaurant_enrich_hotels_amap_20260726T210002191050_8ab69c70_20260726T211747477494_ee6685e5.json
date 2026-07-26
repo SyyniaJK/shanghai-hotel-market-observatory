@@ -1,0 +1,91 @@
+{
+  "source": "amap",
+  "operation": "hotel_restaurant",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:17:47+08:00",
+  "metadata": {
+    "flyai_shid": "90624002",
+    "radius_m": 500,
+    "types": "050000",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "31",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFL5P95R",
+        "pcode": "310000",
+        "keytag": "西式快餐",
+        "type": "餐饮服务;快餐厅;快餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://img.alicdn.com/imgextra/i4/O1CN01i3E7991WR7lDchIS9_!!6000000002784-49-tps-931-931.webp"
+          }
+        ],
+        "building": [],
+        "typecode": "050300",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13736180353",
+        "id": "B0K2SU7D2A",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": "302",
+        "atag": [],
+        "name": "汉堡王(冰雪世界店)(暂停营业)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "483",
+        "importance": [],
+        "biz_ext": {
+          "cost": "38.00",
+          "opentime2": "周一至周日 10:00-20:00",
+          "rating": "3.9",
+          "open_time": "10:00-20:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621370201",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-14 17:37:30",
+        "website": [],
+        "address": "南汇新城杞青路900弄6-8号二层211室",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.904557,30.918806",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

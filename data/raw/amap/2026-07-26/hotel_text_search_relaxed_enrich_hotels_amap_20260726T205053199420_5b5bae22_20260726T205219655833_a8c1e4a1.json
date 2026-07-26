@@ -1,0 +1,185 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search_relaxed",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:19+08:00",
+  "metadata": {
+    "flyai_shid": "76054463",
+    "keyword": "格林豪泰上海浦东临港新城万达广场智选酒店",
+    "city": "310000",
+    "citylimit": false,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "2",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/d56099e59bdc2f8675dc88274c2ae804"
+          },
+          {
+            "provider": [],
+            "title": "外观",
+            "url": "https://store.is.autonavi.com/showpic/660bf808b9acb0a8c928ed9a2c4d35a9"
+          },
+          {
+            "provider": [],
+            "title": "其他",
+            "url": "https://store.is.autonavi.com/showpic/5d3924faf77ed968ca2bd626334a1d72"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-20902888",
+        "id": "B0J3JHY5WH",
+        "tag": [],
+        "entr_location": "121.817296,30.889225",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": [],
+        "atag": [],
+        "name": "格林豪泰智选酒店(上海浦东临港万达广场店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "341",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.6",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621266521",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:53:19",
+        "website": [],
+        "address": "上海浦东新区云端路1412弄17-18号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.817301,30.888974",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "快捷酒店",
+        "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "客房",
+            "url": "https://store.is.autonavi.com/showpic/8da7639f148faf91b5f67133711d42f6"
+          },
+          {
+            "provider": [],
+            "title": "公共区域",
+            "url": "https://store.is.autonavi.com/showpic/6752d92684bc1dc6ee27b94800867c37"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/acf882ce803f6e8afa3727bb9292e4f4"
+          }
+        ],
+        "building": [],
+        "typecode": "100105",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-58078887",
+        "id": "B0FFLKO7VB",
+        "tag": [],
+        "entr_location": "121.806011,30.910958",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": [],
+        "atag": [],
+        "name": "格林豪泰智选酒店(上海浦东临港新城云汉路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "2907",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.7",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621269411",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:41:37",
+        "website": [],
+        "address": "泥城镇云汉路1072号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.805835,30.911284",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

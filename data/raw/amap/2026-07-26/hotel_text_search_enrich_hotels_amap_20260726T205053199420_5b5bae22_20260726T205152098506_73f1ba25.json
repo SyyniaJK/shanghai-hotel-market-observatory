@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:52+08:00",
+  "metadata": {
+    "flyai_shid": "55095003",
+    "keyword": "未来·上居酒店（上海国际旅游度假区川沙地铁站店）",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "舒适型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/2f1bb8fc79de5088c284da3edfede3f9"
+          },
+          {
+            "provider": [],
+            "title": "外观",
+            "url": "https://store.is.autonavi.com/showpic/c2b946e6025510784f957204a21a9694"
+          },
+          {
+            "provider": [],
+            "title": "前台",
+            "url": "https://store.is.autonavi.com/showpic/c2ea70bd6a56f2c54faf0b2489810c7a"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-68651050;021-68651050,0",
+        "id": "B0FFJM70DS",
+        "tag": [],
+        "entr_location": "121.692361,31.185873",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "川沙",
+        "childtype": [],
+        "atag": [],
+        "name": "未来·上居酒店(上海国际旅游度假区川沙地铁站店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.6",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621652501",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 16:20:50",
+        "website": [],
+        "address": "川沙新镇妙境路815号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.692542,31.186197",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

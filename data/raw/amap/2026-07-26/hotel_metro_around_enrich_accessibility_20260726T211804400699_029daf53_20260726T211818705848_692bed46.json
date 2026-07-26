@@ -1,0 +1,394 @@
+{
+  "source": "amap",
+  "operation": "hotel_metro_around",
+  "run_id": "enrich_accessibility_20260726T211804400699_029daf53",
+  "collected_at": "2026-07-26T21:18:18+08:00",
+  "metadata": {
+    "flyai_shid": "12650410",
+    "radius_m": 1000,
+    "types": "150500",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "5",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "BV10039873",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016916/comment/content_media_external_file_100004857_1765263423732_54937504.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016916/comment/content_media_external_file_100004858_1765263423733_10601043.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016916/comment/content_media_external_file_1000049721_ss__1765263423818_35737139.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10016916",
+        "tag": [],
+        "entr_location": "121.2306546294651,31.015538210175137",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "松江体育中心地铁站2号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "891",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621411821",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:05:17",
+        "website": [],
+        "address": "9号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.230935,31.015474",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "地铁站",
+        "type": "交通设施服务;地铁站;地铁站",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10039873/comment/3719C45E_F05A_4638_BA19_301F4D79174B_L0_001_1080_720_1728949697211_07848689.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10039873/comment/ba003ce8452507a2d9cdadf3b66c4094_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/cb216f06d849aaf18eb0a33c51e1d9b8"
+          }
+        ],
+        "building": [],
+        "typecode": "150500",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-64370000",
+        "id": "BV10039873",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "松江体育中心(地铁站)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "911",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621411821",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-24 07:05:35",
+        "website": [],
+        "address": "9号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.230546,31.016006",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10039873",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/740aa473155164790000000950992275?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016918/comment/content_media_external_file_1000196646_ss__1768654384398_47064543.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016918/comment/content_media_external_file_1000196647_ss__1768654384401_21654995.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "升降平台处可按键联系站内工作人员",
+        "id": "BX10016918",
+        "tag": [],
+        "entr_location": "121.23015793440848,31.01686649886716",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "松江体育中心地铁站3号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "937",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621411821",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:05:15",
+        "website": [],
+        "address": "9号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.230133,31.016575",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10039873",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016917/comment/3f938d44a6f4cc209afabae7205fad80_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016917/comment/94d7eed6d2c7d7931607b90e3c6838aa_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016917/comment/f2df4ff6b31b108dec41f90e1657b9b9_2048_2048_80.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10016917",
+        "tag": [],
+        "entr_location": "121.23083701967812,31.016871462589762",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "松江体育中心地铁站1号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "984",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621411821",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:05:17",
+        "website": [],
+        "address": "9号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.230882,31.016616",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10037928",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/eb76ef9ca5aaba0c0000002596468259?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016858/comment/content_media_external_file_100006427_1767262781060_81825476.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016858/comment/content_media_external_file_100006427_1767262781098_56622462.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10016858",
+        "tag": [],
+        "entr_location": "121.22890869249004,31.001777026085946",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "醉白池地铁站3号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "992",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621410800",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:05:15",
+        "website": [],
+        "address": "9号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.229106,31.001698",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

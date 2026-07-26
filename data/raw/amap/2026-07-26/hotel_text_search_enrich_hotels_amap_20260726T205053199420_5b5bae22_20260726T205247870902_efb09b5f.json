@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:47+08:00",
+  "metadata": {
+    "flyai_shid": "85082665",
+    "keyword": "美住MAX酒店（上海松江新桥店）",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "photos": [
+          {
+            "provider": [],
+            "title": "酒店外观",
+            "url": "https://store.is.autonavi.com/showpic/1cc0ad589156b0d18c8f300024b555f2"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0LBAMBKQD/comment/22EE6B85_9DEC_4467_A431_090D76666761_L0_001_2000_150_1748393463135_05645077.jpg"
+          },
+          {
+            "provider": [],
+            "title": "高级大床房",
+            "url": "https://store.is.autonavi.com/showpic/331151b524d57b996d40482a253e0ab2"
+          }
+        ],
+        "building": [],
+        "typecode": "100000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-37699001;19921263955",
+        "id": "B0LBAMBKQD",
+        "tag": [],
+        "entr_location": "121.30630430069286,31.052622026292404",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "美住MAX酒店(上海松江新桥店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.8",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621426401",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:55:38",
+        "website": [],
+        "address": "新桥镇新镇街59弄2号楼1楼",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.306534,31.052721",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

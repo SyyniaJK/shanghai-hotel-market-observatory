@@ -1,0 +1,185 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:59+08:00",
+  "metadata": {
+    "flyai_shid": "88887450",
+    "keyword": "桔子上海淀山湖大道地铁站酒店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "2",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFIQXMC0",
+        "pcode": "310000",
+        "keytag": "商务酒店",
+        "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/8347004025685d06554cf8601cac5b2b"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/c7bc523f0520b25d2c298bb4de1920b2"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/a620ef85dc022cd7185351388a570ea6"
+          }
+        ],
+        "building": [],
+        "typecode": "100105",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-82966899",
+        "id": "B0L3VSHSN0",
+        "tag": [],
+        "entr_location": "121.080178,31.135416",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "202",
+        "atag": [],
+        "name": "桔子酒店(上海淀山湖大道地铁站店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "175",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.8",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621506601",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:56:13",
+        "website": [],
+        "address": "大盈浦路1511号(淀山湖大道地铁站4号口步行270米)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.080418,31.135037",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "舒适型",
+        "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/c7155a963451dc0b8628249d8336aa63"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/8ebfee36c13b98100849f0de3ca97e8c"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/675b7f28303e18dbd0039f7c97db2779"
+          }
+        ],
+        "building": [],
+        "typecode": "100105",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-59230000",
+        "id": "B0L1UM3VAK",
+        "tag": [],
+        "entr_location": "121.064554,31.108640",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "朱家角",
+        "childtype": [],
+        "atag": [],
+        "name": "桔子酒店(上海青浦朱家角店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "3313",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.7",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621503500",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:56:05",
+        "website": [],
+        "address": "朱家角镇祥凝浜路128 号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.064540,31.108787",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

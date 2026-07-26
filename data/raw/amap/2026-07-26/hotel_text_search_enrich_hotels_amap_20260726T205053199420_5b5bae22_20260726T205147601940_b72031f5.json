@@ -1,0 +1,265 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:47+08:00",
+  "metadata": {
+    "flyai_shid": "52338563",
+    "keyword": "上海K155连锁旅店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "3",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "舒适型",
+        "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/1d6cfcb08f14ea2e0dedfe4fd8a48dd9"
+          },
+          {
+            "provider": [],
+            "title": "高级大床房",
+            "url": "https://store.is.autonavi.com/showpic/de9324b77ff59b09df171f57d86ffe0f"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/a21208ac865f9f06ccd4f27b29a70f2d"
+          }
+        ],
+        "building": [],
+        "typecode": "100105",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "奉贤区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-57539289",
+        "id": "B0FFGHP41M",
+        "tag": [],
+        "entr_location": "121.469381,30.925736",
+        "adcode": "310120",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "环城东路",
+        "childtype": [],
+        "atag": [],
+        "name": "锦江之星品尚(上海奉贤宝龙广场运河北路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F013012_161447",
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.6",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621331701",
+        "shopinfo": "1",
+        "alias": "品尚",
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:29:33",
+        "website": [],
+        "address": "南桥运河北路155号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.469251,30.925390",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;旅馆招待所;旅馆招待所",
+        "photos": [
+          {
+            "provider": [],
+            "title": "客房",
+            "url": "https://store.is.autonavi.com/showpic/3b168d4755542a29aa40dcffacd295ec"
+          },
+          {
+            "provider": [],
+            "title": "封面图",
+            "url": "https://store.is.autonavi.com/showpic/cabcae7f00c42bbd8197efb3f9eaf2cb"
+          },
+          {
+            "provider": [],
+            "title": "大床房",
+            "url": "https://store.is.autonavi.com/showpic/a179510aa75dfddf8fc87f635f5f014b"
+          }
+        ],
+        "building": [],
+        "typecode": "100200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-67799050;13761515111",
+        "id": "B0FFFTP8BD",
+        "tag": [],
+        "entr_location": "121.208151,31.049368",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": [],
+        "atag": [],
+        "name": "K155连锁旅店(上海松江大学城店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F012010_351802",
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.1",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415621",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:28:27",
+        "website": [],
+        "address": "大学城一期文汇路652弄3层移动公司旁",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.208249,31.049515",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "舒适型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/25a88934a7e5aeb1489b496fdd21a16c"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/9e8f9590b650a8630a02ddd2bf73c8e9"
+          },
+          {
+            "provider": [],
+            "title": "其他",
+            "url": "https://store.is.autonavi.com/showpic/df3514e6a93608c9264aa32fee00d66f"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "黄浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13641727695;021-51181222,0",
+        "id": "B0KABB6VC3",
+        "tag": [],
+        "entr_location": "121.468509,31.227342",
+        "adcode": "310101",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "北京路",
+        "childtype": [],
+        "atag": [],
+        "name": "美利居酒店(上海城市中心人民广场店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.7",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621637701",
+        "shopinfo": "0",
+        "alias": "24K国际连锁酒店(上海人民广场店)",
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:27:03",
+        "website": [],
+        "address": "威海路155弄20号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.468393,31.227318",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

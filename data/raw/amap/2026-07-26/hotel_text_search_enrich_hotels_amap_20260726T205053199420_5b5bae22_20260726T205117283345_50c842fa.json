@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:17+08:00",
+  "metadata": {
+    "flyai_shid": "50015338",
+    "keyword": "上海东浪宾馆",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "旅馆",
+        "type": "住宿服务;旅馆招待所;旅馆招待所",
+        "photos": [
+          {
+            "provider": [],
+            "title": "客房",
+            "url": "https://store.is.autonavi.com/showpic/073b1cb04ab22eba336b042c8cc68cb9"
+          },
+          {
+            "provider": [],
+            "title": "公共区域",
+            "url": "https://store.is.autonavi.com/showpic/93f3761bd1db4da03061da9ca62c6704"
+          },
+          {
+            "provider": [],
+            "title": "外观",
+            "url": "https://store.is.autonavi.com/showpic/c190bc756af164767c25629a1b0585c0"
+          }
+        ],
+        "building": [],
+        "typecode": "100200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-59725213",
+        "id": "B0FFGNNAKF",
+        "tag": [],
+        "entr_location": "121.119697,31.148306",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "上海东浪宾馆(青浦新城公园路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F011009_111336",
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.0",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621507921",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:29:04",
+        "website": [],
+        "address": "公园路339弄8号(农工商超市斜对面)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.119577,31.148226",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

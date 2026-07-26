@@ -1,0 +1,460 @@
+{
+  "source": "amap",
+  "operation": "hotel_metro_around",
+  "run_id": "enrich_accessibility_20260726T211804400699_029daf53",
+  "collected_at": "2026-07-26T21:23:03+08:00",
+  "metadata": {
+    "flyai_shid": "87732024",
+    "radius_m": 1000,
+    "types": "150500",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "6",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "BV10035241",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/756b7aedb2c997c5872aa9e2349894ae"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/eb62ed8e4a9900620000003087612710?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/15404fbf62629e190000003087602925?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188",
+        "id": "BX10016582",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "滴水湖地铁站2号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "339",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621278421",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:04:47",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.929540,30.906332",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10035241",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/03ea8aad031bf9ac7c5efdbf449974fa"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10029153",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "滴水湖地铁站3号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "359",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621278421",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 19:33:50",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.929287,30.906790",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10035241",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX09914598/comment/content_media_external_file_1000040447_ss__1767325152062_83937265.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX09914598/comment/content_media_external_file_1000040445_ss__1767325152039_67425034.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX09914598/comment/content_media_external_file_1000040446_ss__1767325152061_07923772.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX09914598",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "滴水湖地铁站出入口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "419",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621278421",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 22:23:01",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.930616,30.906297",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "地铁站",
+        "type": "交通设施服务;地铁站;地铁站",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10035241/comment/175395044923_1753950632273_84722202.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/6a388ee3053a23b60000000734944533?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10035241/comment/content_media_external_images_media_16550_1742368034251_82848288.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150500",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188",
+        "id": "BV10035241",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "滴水湖(地铁站)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "416",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621278421",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-24 07:05:50",
+        "website": [],
+        "address": "(在建)南枫线;16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.929583,30.907245",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10035241",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/2c4eef9c83b68e6e682af88fae008435"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/20a6070cac8025c26adc5bfb7b7cf9dc"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10029154/comment/IMG_20251120_004140_tem_1763570532299_65783251.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10029154",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "滴水湖地铁站4号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "449",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621278421",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 19:34:00",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.929964,30.907362",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10035241",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016581/comment/content_media_external_images_media_1000021484_ss__1730328869281_18759692.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016581/comment/content_media_external_images_media_1000021486_ss__1730328869280_49176035.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016581/comment/content_media_external_images_media_1000021485_ss__1730328869281_40904851.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "BX10016581",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "滴水湖地铁站1号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "472",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621278421",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:04:47",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.930530,30.907178",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

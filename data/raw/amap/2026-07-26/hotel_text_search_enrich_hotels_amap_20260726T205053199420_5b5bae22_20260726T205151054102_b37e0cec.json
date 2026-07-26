@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:51+08:00",
+  "metadata": {
+    "flyai_shid": "54896079",
+    "keyword": "SK简奢酒店·云澜",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFH0ZNA4",
+        "pcode": "310000",
+        "keytag": "高档型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "酒店外观",
+            "url": "https://store.is.autonavi.com/showpic/9dfef7efe5bc44e125f3c6cba4bc3821"
+          },
+          {
+            "provider": [],
+            "title": "公共区域",
+            "url": "https://store.is.autonavi.com/showpic/311d0189e792d1192862f61449273f96"
+          },
+          {
+            "provider": [],
+            "title": "豪华双床房",
+            "url": "https://store.is.autonavi.com/showpic/21cf8971f2b168cdf805f0659cd9135f"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-57712232",
+        "id": "B0L6P7DCTM",
+        "tag": [],
+        "entr_location": "121.246380,31.058134",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "松江万达广场",
+        "childtype": "202",
+        "atag": [],
+        "name": "上海SK简奢酒店·云澜(松江大学城万达广场店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.7",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621416922",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 09:45:27",
+        "website": [],
+        "address": "广富林路600弄7号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.246522,31.057886",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

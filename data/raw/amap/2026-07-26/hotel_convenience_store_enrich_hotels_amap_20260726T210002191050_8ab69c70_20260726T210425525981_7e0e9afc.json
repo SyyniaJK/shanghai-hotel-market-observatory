@@ -1,0 +1,238 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:04:25+08:00",
+  "metadata": {
+    "flyai_shid": "50192981",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "3",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/fc8cf0d4871b77685b39766b0037d7f5"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/038ab450491fb020be35fc74f6f6c1d6"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13917472101",
+        "id": "B0FFGL0U8Z",
+        "tag": [],
+        "entr_location": "121.68697001806092,31.113946403829885",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "佳红烟糖店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F011014_23035;23009",
+        "distance": "148",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": "3.0",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621553412",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-18 15:04:53",
+        "website": [],
+        "address": "周祝公路2086号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.686997,31.113873",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/5c818b875dbca101a9136c630f5b94a1"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/534436fcf02cc9b856125d0c9abdc516"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/91f5b4400c3474508aa84210f9d13c56"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "15821138892",
+        "id": "B0FFG50LLC",
+        "tag": [],
+        "entr_location": "121.686883,31.113922",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "鸿双润发食品批发部",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F011014_419065;15849",
+        "distance": "163",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:00-21:00",
+          "rating": "3.5",
+          "open_time": "06:00-21:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621553422",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-28 11:53:14",
+        "website": [],
+        "address": "川沙新镇周祝公路2059号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.686813,31.114016",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/0a046cbfbe0bc4268967dae209bdf588"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/6044881bd9a0ac00c4c713e2787f1dc0"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-58165771",
+        "id": "B001557DPQ",
+        "tag": [],
+        "entr_location": "121.68386375532681,31.11296873517243",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "孔志英烟糖商店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F011014_444",
+        "distance": "451",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 07:00-22:30",
+          "rating": "3.5",
+          "open_time": "07:00-22:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621553412",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-26 12:03:28",
+        "website": [],
+        "address": "周祝公路1928号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.683977,31.113009",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

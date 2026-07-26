@@ -1,0 +1,98 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:01:50+08:00",
+  "metadata": {
+    "flyai_shid": "10109433",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "26",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "超市",
+        "type": "购物服务;超级市场;超市|购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/7fc7806bd58cc622eceaeafa0aabae39"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/350e412cee402e5c7a2a2cacc0006ca7"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/8fd51120ef8c85f0723854e04ba50b52"
+          }
+        ],
+        "building": [],
+        "typecode": "060400|060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13041619627;13331859302",
+        "id": "B0FFGOG90F",
+        "tag": [],
+        "entr_location": "121.10929101705236,31.153654058465325",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "永利超市(万寿路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F011009_149968",
+        "distance": "490",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 07:00-21:30",
+          "rating": "3.6",
+          "open_time": "07:00-21:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621508812",
+        "shopinfo": "0",
+        "alias": "金叶便利",
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-16 14:02:18",
+        "website": [],
+        "address": "万寿路8号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.109376,31.153669",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

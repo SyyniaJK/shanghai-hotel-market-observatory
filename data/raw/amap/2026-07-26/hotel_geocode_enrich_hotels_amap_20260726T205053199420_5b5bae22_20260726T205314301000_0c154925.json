@@ -1,0 +1,63 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:53:14+08:00",
+  "metadata": {
+    "flyai_shid": "90560067",
+    "address": "上海长宁区天山路1878弄4号 同学会女生花园里舍(中山公园东华大学店)",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "2",
+    "geocodes": [
+      {
+        "formatted_address": "上海市长宁区天山路1878弄中山公园东华大学(延安路校区)",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "长宁区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310105",
+        "street": "1878弄",
+        "number": [],
+        "location": "121.414902,31.204538",
+        "level": "兴趣点"
+      },
+      {
+        "formatted_address": "上海市长宁区天山西路1878",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "长宁区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310105",
+        "street": "天山西路",
+        "number": [],
+        "location": "121.344720,31.220136",
+        "level": "门牌号"
+      }
+    ]
+  }
+}

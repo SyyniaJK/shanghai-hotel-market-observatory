@@ -1,0 +1,24 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search_relaxed",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:07:15+08:00",
+  "metadata": {
+    "flyai_shid": "55337372",
+    "keyword": "上海米渡酒店",
+    "city": "310000",
+    "citylimit": false,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "0",
+    "infocode": "10000",
+    "pois": [],
+    "status": "1",
+    "info": "OK"
+  }
+}

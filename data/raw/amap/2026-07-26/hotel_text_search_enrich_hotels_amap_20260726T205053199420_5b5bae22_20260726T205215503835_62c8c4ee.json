@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:15+08:00",
+  "metadata": {
+    "flyai_shid": "72841251",
+    "keyword": "网鱼电竞酒店(虹桥枢纽食尚天地店)",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0I1J7D8BZ",
+        "pcode": "310000",
+        "keytag": "快捷酒店",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "封面图",
+            "url": "https://store.is.autonavi.com/showpic/3361c028bfd1270bf9d5dc016a862a59"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/0fb31c83f4806636ffa0b0fbd3d62229"
+          },
+          {
+            "provider": [],
+            "title": "电竞单人房",
+            "url": "https://store.is.autonavi.com/showpic/c4de39aede43eb93b5e500d48c85b4db"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "15618370980",
+        "id": "B0I3SSWHFI",
+        "tag": [],
+        "entr_location": "121.277185,31.166956",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "徐泾",
+        "childtype": "202",
+        "atag": [],
+        "name": "网鱼电竞酒店(上海虹桥枢纽徐泾店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.9",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621620200",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:47:49",
+        "website": [],
+        "address": "沪青平公路1899号食尚天地1幢4楼401",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.278053,31.166770",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

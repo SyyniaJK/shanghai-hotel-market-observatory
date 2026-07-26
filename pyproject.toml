@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "shanghai-hotel-data"
-version = "0.3.0"
-description = "上海6个景区酒店搜索展示价与搜索可见性横截面数据工程"
+version = "0.4.0"
+description = "上海景区酒店展示价、搜索可见性与高德区位增强数据工程"
 requires-python = ">=3.11"
 dependencies = [
   "requests>=2.32,<3",

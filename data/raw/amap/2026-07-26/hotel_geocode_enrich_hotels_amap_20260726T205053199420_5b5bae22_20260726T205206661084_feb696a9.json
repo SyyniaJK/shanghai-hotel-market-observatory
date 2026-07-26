@@ -1,0 +1,63 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:06+08:00",
+  "metadata": {
+    "flyai_shid": "62117231",
+    "address": "上海市浦东新区泥城镇云汉路1060号 格林豪泰上海浦东临港新城云汉路智选酒店",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "2",
+    "geocodes": [
+      {
+        "formatted_address": "上海市浦东新区泥城镇云汉路浦东镇临港",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": "云汉路",
+        "number": [],
+        "location": "121.813135,30.898426",
+        "level": "兴趣点"
+      },
+      {
+        "formatted_address": "上海市浦东新区泥城镇浦东镇临港新城镇",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": [],
+        "number": [],
+        "location": "121.894931,30.879422",
+        "level": "乡镇"
+      }
+    ]
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:09:22+08:00",
+  "metadata": {
+    "flyai_shid": "63353043",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "33",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B001570ZNX/headerImg/HeadImage_1762448010376_52455337.jpg"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/e6badfd5120b1415066c12c549ad2ce1"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B001570ZNX/headerImg/HeadImage_1762448010371_96447453.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "黄浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "4001809827",
+        "id": "B0FFKPDRX4",
+        "tag": [],
+        "entr_location": "121.470514,31.234903",
+        "adcode": "310101",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "北京路",
+        "childtype": [],
+        "atag": [],
+        "name": "光明便利(黄河路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010012_547598",
+        "distance": "456",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:28-03:58",
+          "rating": "3.7",
+          "open_time": "06:28-03:58"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621638701",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-03 22:18:20",
+        "website": [],
+        "address": "黄河路115号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.470420,31.234947",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B00155KUPK",
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/94d16b3f86cb86809cdfe6e1d18c8bee"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/8a63d77c4dc8ad71f7b860ed799db14a"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/02fe21858f70ae0941176372422c878f"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "黄浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63276250;13023308888",
+        "id": "B0FFFA1I0K",
+        "tag": [],
+        "entr_location": "121.470413,31.235144",
+        "adcode": "310101",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "北京路",
+        "childtype": "320",
+        "atag": [],
+        "name": "荣华便利店(协和里店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010012_561334",
+        "distance": "467",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 00:00-24:00",
+          "rating": "3.8",
+          "open_time": "24小时营业"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621638701",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-20 09:38:59",
+        "website": [],
+        "address": "黄河路128号(人民广场地铁站8号口步行340米)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.470474,31.235180",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B00155L3MN",
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/1b512e8496ab936c0e3efd2884090196"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/caf72801779885ea9deb9849e5e19213"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/a0458a8053189f7d514f731035430faa"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "静安区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13564959032",
+        "id": "B0MGP716WN",
+        "tag": [],
+        "entr_location": "121.463243,31.230617",
+        "adcode": "310106",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "淮海路",
+        "childtype": "202",
+        "atag": [],
+        "name": "全家便利店(东方投资大厦店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "477",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 07:00-21:30",
+          "rating": "3.7",
+          "open_time": "07:00-21:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621637710",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-04 18:11:19",
+        "website": [],
+        "address": "南京西路699号1层104室",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.463406,31.230226",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B00155IVH8",
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/2c339fa573de56f20000002567674369?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/7f11b0f5a9f7075efcb7d4ca97da334b"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/0cc752e751c7da650000002808770352?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "静安区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0LG3CB5HO",
+        "tag": [],
+        "entr_location": "121.46197141400452,31.231014838438583",
+        "adcode": "310106",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "淮海路",
+        "childtype": "320",
+        "atag": [],
+        "name": "LAWSON罗森(德义大楼店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "480",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 00:00-24:00",
+          "rating": "4.4",
+          "open_time": "24小时营业"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621637622",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-01 21:53:19",
+        "website": [],
+        "address": "石门二路街道石门二路3号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.461938,31.231191",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B00155KK8V",
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/b5e7e13ffa85519945167e58090066bc"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/649230907af4fc0fd3516ce00415e7f7"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/3ee02e931d749b50a8a4b3303d0d2d3f"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "黄浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13701940205",
+        "id": "B00155A7JN",
+        "tag": [],
+        "entr_location": "121.468835,31.237567",
+        "adcode": "310101",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "北京路",
+        "childtype": "320",
+        "atag": [],
+        "name": "金峰食品商店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010012_55436",
+        "distance": "484",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 07:05-24:00",
+          "rating": "3.9",
+          "open_time": "07:05-24:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621638711",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-03 22:22:45",
+        "website": [],
+        "address": "南京东路街道青岛路17号(新闸路地铁站6号口步行160米)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.468803,31.237502",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0KU4ZZ509",
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/9378ca798345f2ca25b8997224a9f45b"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/2a1441ee3f8935d6cb90d1dc1b6bac94"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/0967d53dbd1e4f42bafd9046cded6482"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "静安区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-62714563;15316715251",
+        "id": "B00155HNI4",
+        "tag": [],
+        "entr_location": "121.46067377140494,31.233808418079647",
+        "adcode": "310106",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "淮海路",
+        "childtype": "320",
+        "atag": [],
+        "name": "全家便利店(丽都店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010012_334802",
+        "distance": "488",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 00:00-24:00",
+          "rating": "4.4",
+          "open_time": "24小时营业"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621638602",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-04 07:50:31",
+        "website": [],
+        "address": "静安区石门二路203号(山海关路石门二路)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.460629,31.233880",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

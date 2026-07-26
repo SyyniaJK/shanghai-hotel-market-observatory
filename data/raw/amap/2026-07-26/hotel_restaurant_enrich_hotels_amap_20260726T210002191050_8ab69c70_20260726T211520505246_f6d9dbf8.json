@@ -1,0 +1,174 @@
+{
+  "source": "amap",
+  "operation": "hotel_restaurant",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:15:20+08:00",
+  "metadata": {
+    "flyai_shid": "88622178",
+    "radius_m": 500,
+    "types": "050000",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "33",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "福建小吃",
+        "type": "餐饮服务;中餐厅;特色/地方风味餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/f58bc4285ff7641632572e4749cadac4"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/e23edab708f7d3030000003099938244?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0FFGEGT97/headerImg/content_media_external_images_media_92946_ss__1732877118226_87577572.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "050118",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13020117798;18201821968",
+        "id": "B0FFGEGT97",
+        "tag": "小馄饨,扬州炒饭,炒米粉,酸辣粉,馄饨皮,鱼香肉丝,农家小炒肉",
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "康桥",
+        "childtype": [],
+        "atag": "小馄饨,扬州炒饭,炒米粉,酸辣粉,馄饨皮,鱼香肉丝,农家小炒肉",
+        "name": "沙县小吃(秀浦路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F011013_337213",
+        "distance": "497",
+        "importance": [],
+        "biz_ext": {
+          "cost": "21.00",
+          "opentime2": "周一至周日 06:00-24:00",
+          "rating": "3.9",
+          "open_time": "06:00-24:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621545501",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-03 20:49:00",
+        "website": [],
+        "address": "泸南公路秀浦路793号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.570265,31.127221",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "粤菜",
+        "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0GK5S8YXG/comment/content_media_external_file_152_1759665558093_23038302.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0GK5S8YXG/comment/807C0A36_DA19_465C_91A2_6D606EBDB437_L0_001_1194_137_1770128596770_34287632.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0GK5S8YXG/comment/645B714B_AB55_4E27_B651_63FADA87D20F_L0_001_2000_200_1765098796952_60471097.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "050103",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-58225757;19121301037",
+        "id": "B0GK5S8YXG",
+        "tag": "小炒黄牛肉",
+        "entr_location": "121.571826,31.127279",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "康桥",
+        "childtype": [],
+        "atag": "小炒黄牛肉",
+        "name": "荣桂坊·新中菜(暂停营业)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "332",
+        "importance": [],
+        "biz_ext": {
+          "cost": "131.00",
+          "opentime2": "周一至周日 10:30-14:00,16:30-21:00 2026-02-16至2026-02-23 周一至周日 09:00-24:00",
+          "rating": "4.5",
+          "open_time": "10:30-14:00 16:30-21:00 09:00-24:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621545502",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-20 13:35:27",
+        "website": [],
+        "address": "秀浦路823号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.571979,31.127491",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

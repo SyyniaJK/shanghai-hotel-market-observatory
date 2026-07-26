@@ -115,6 +115,199 @@ def _manifest_block_metrics(
     return started, finalized, complete and started > 0, details
 
 
+def _present(series: pd.Series) -> pd.Series:
+    return series.notna() & series.astype(str).str.strip().ne("")
+
+
+def _amap_enrichment_quality(
+    hotels: pd.DataFrame,
+    observations: pd.DataFrame,
+) -> dict[str, Any]:
+    required = {
+        "amap_match_confidence",
+        "amap_hotel_longitude",
+        "amap_hotel_latitude",
+    }
+    if hotels.empty or not required.issubset(hotels.columns):
+        return {
+            "status": "not_started",
+            "counts": {},
+            "metrics": {},
+            "acceptance_criteria": {},
+        }
+    confidence = hotels["amap_match_confidence"].fillna("").astype(str)
+    started = confidence.str.strip().ne("").any()
+    if not started:
+        return {
+            "status": "not_started",
+            "counts": {
+                "source_hotels": len(hotels),
+                "matched_hotels": 0,
+            },
+            "metrics": {},
+            "acceptance_criteria": {},
+        }
+    longitude = pd.to_numeric(
+        hotels["amap_hotel_longitude"], errors="coerce"
+    )
+    latitude = pd.to_numeric(
+        hotels["amap_hotel_latitude"], errors="coerce"
+    )
+    matched = longitude.notna() & latitude.notna()
+    coordinates_valid = (
+        longitude.loc[matched].between(-180, 180)
+        & latitude.loc[matched].between(-90, 90)
+    )
+    confidence_counts = {
+        name: int(confidence.eq(name).sum())
+        for name in ("high", "medium", "low", "unmatched")
+    }
+    poi_ids = (
+        hotels["amap_hotel_poi_id"]
+        if "amap_hotel_poi_id" in hotels
+        else pd.Series(dtype="object")
+    )
+    nonempty_poi_ids = poi_ids.loc[_present(poi_ids)] if len(poi_ids) else poi_ids
+    reused_poi_ids = int(nonempty_poi_ids.duplicated(keep=False).sum())
+    rating_present = (
+        pd.to_numeric(hotels.get("amap_rating"), errors="coerce").notna()
+        if "amap_rating" in hotels
+        else pd.Series(False, index=hotels.index)
+    )
+    business_present = (
+        _present(hotels["business_area"])
+        if "business_area" in hotels
+        else pd.Series(False, index=hotels.index)
+    )
+    reviewed = (
+        hotels["amap_match_reviewed"]
+        .astype("string")
+        .fillna("")
+        .str.lower()
+        .isin({"true", "1", "yes"})
+        if "amap_match_reviewed" in hotels
+        else pd.Series(False, index=hotels.index)
+    )
+    truncated = (
+        hotels["nearby_counts_truncated"]
+        .astype("string")
+        .fillna("")
+        .str.lower()
+        .isin({"true", "1", "yes"})
+        if "nearby_counts_truncated" in hotels
+        else pd.Series(False, index=hotels.index)
+    )
+    category_truncation: dict[str, pd.Series] = {}
+    for column in (
+        "nearby_hotel_count_1km_truncated",
+        "restaurant_count_500m_truncated",
+        "convenience_store_count_500m_truncated",
+    ):
+        category_truncation[column] = (
+            hotels[column]
+            .astype("string")
+            .fillna("")
+            .str.lower()
+            .isin({"true", "1", "yes"})
+            if column in hotels
+            else pd.Series(False, index=hotels.index)
+        )
+    count_columns = [
+        "metro_station_count_1km",
+        "nearby_hotel_count_1km",
+        "restaurant_count_500m",
+        "convenience_store_count_500m",
+    ]
+    negative_counts = 0
+    for column in count_columns:
+        if column in hotels:
+            negative_counts += int(
+                pd.to_numeric(hotels[column], errors="coerce").lt(0).sum()
+            )
+    negative_distances = 0
+    if "nearest_metro_distance_m" in hotels:
+        negative_distances += int(
+            pd.to_numeric(
+                hotels["nearest_metro_distance_m"], errors="coerce"
+            )
+            .lt(0)
+            .sum()
+        )
+    if "attraction_distance_km" in observations:
+        negative_distances += int(
+            pd.to_numeric(
+                observations["attraction_distance_km"], errors="coerce"
+            )
+            .lt(0)
+            .sum()
+        )
+    match_coverage = round(float(matched.mean() * 100), 2)
+    high_confidence_rate = round(
+        confidence_counts["high"] / len(hotels) * 100, 2
+    )
+    rating_coverage = round(float(rating_present.mean() * 100), 2)
+    business_coverage = round(float(business_present.mean() * 100), 2)
+    criteria = {
+        "amap_hotel_match_coverage_at_least_90_percent": (
+            match_coverage >= 90
+        ),
+        "high_confidence_match_rate_at_least_80_percent": (
+            high_confidence_rate >= 80
+        ),
+        "amap_poi_id_not_reused": reused_poi_ids == 0,
+        "matched_coordinates_valid": bool(coordinates_valid.all()),
+        "spatial_distances_non_negative": negative_distances == 0,
+        "nearby_counts_non_negative": negative_counts == 0,
+    }
+    return {
+        "status": "passed" if all(criteria.values()) else "needs_attention",
+        "counts": {
+            "source_hotels": len(hotels),
+            "matched_hotels": int(matched.sum()),
+            "high_confidence": confidence_counts["high"],
+            "medium_confidence": confidence_counts["medium"],
+            "low_confidence": confidence_counts["low"],
+            "unmatched": confidence_counts["unmatched"],
+            "manually_reviewed": int(reviewed.sum()),
+            "reused_poi_id_rows": reused_poi_ids,
+            "truncated_nearby_searches": int(truncated.sum()),
+            "truncated_nearby_hotel_searches": int(
+                category_truncation[
+                    "nearby_hotel_count_1km_truncated"
+                ].sum()
+            ),
+            "truncated_restaurant_searches": int(
+                category_truncation[
+                    "restaurant_count_500m_truncated"
+                ].sum()
+            ),
+            "truncated_convenience_store_searches": int(
+                category_truncation[
+                    "convenience_store_count_500m_truncated"
+                ].sum()
+            ),
+        },
+        "metrics": {
+            "match_coverage_percent": match_coverage,
+            "high_confidence_rate_percent": high_confidence_rate,
+            "amap_rating_non_null_percent": rating_coverage,
+            "amap_rating_main_model_eligible": rating_coverage >= 70,
+            "business_area_non_null_percent": business_coverage,
+            "coordinate_valid_percent_of_matched": (
+                round(float(coordinates_valid.mean() * 100), 2)
+                if len(coordinates_valid)
+                else 0.0
+            ),
+            "nearby_search_truncation_percent": round(
+                float(truncated.mean() * 100), 2
+            ),
+            "negative_spatial_distances": negative_distances,
+            "negative_nearby_counts": negative_counts,
+        },
+        "acceptance_criteria": criteria,
+    }
+
+
 def _write_markdown(report: dict[str, Any], path: Path) -> None:
     criteria = report["acceptance_criteria"]
     counts = report["counts"]
@@ -149,6 +342,51 @@ def _write_markdown(report: dict[str, Any], path: Path) -> None:
         lines.append(
             f"- `{name}`：{block['status']}，"
             f"{block['completed_contexts']}/{block['expected_contexts']} 个场景"
+        )
+    amap = report.get("amap_enrichment") or {}
+    if amap.get("status") != "not_started":
+        amap_counts = amap.get("counts") or {}
+        amap_metrics = amap.get("metrics") or {}
+        lines.extend(
+            [
+                "",
+                "## 高德数据增强",
+                "",
+                f"- 状态：`{amap.get('status')}`",
+                (
+                    "- 酒店匹配覆盖："
+                    f"{amap_metrics.get('match_coverage_percent', 0)}% "
+                    f"({amap_counts.get('matched_hotels', 0)}/"
+                    f"{amap_counts.get('source_hotels', 0)})"
+                ),
+                (
+                    "- 匹配置信度："
+                    f"high={amap_counts.get('high_confidence', 0)}，"
+                    f"medium={amap_counts.get('medium_confidence', 0)}，"
+                    f"low={amap_counts.get('low_confidence', 0)}，"
+                    f"unmatched={amap_counts.get('unmatched', 0)}"
+                ),
+                (
+                    "- 高德评分非空率："
+                    f"{amap_metrics.get('amap_rating_non_null_percent', 0)}%"
+                ),
+                (
+                    "- 商圈非空率："
+                    f"{amap_metrics.get('business_area_non_null_percent', 0)}%"
+                ),
+                (
+                    "- 周边搜索截断记录："
+                    f"{amap_counts.get('truncated_nearby_searches', 0)}"
+                ),
+                (
+                    "- 分类截断：住宿="
+                    f"{amap_counts.get('truncated_nearby_hotel_searches', 0)}，"
+                    "餐饮="
+                    f"{amap_counts.get('truncated_restaurant_searches', 0)}，"
+                    "便利店="
+                    f"{amap_counts.get('truncated_convenience_store_searches', 0)}"
+                ),
+            ]
         )
     lines.extend(
         [
@@ -249,6 +487,7 @@ def build_quality_report(*, study_label: str | None = None) -> dict[str, Any]:
         if len(exposures)
         else 0.0
     )
+    amap_quality = _amap_enrichment_quality(hotels, observations)
     target_priced = int(config.get("target_priced_observations", 1500))
     expected_attraction_ids = {
         str(item["attraction_id"]) for item in config.get("attractions", [])
@@ -322,12 +561,15 @@ def build_quality_report(*, study_label: str | None = None) -> dict[str, Any]:
             "forbidden_semantic_columns": forbidden_present,
         },
         "query_block_progress": block_details,
+        "amap_enrichment": amap_quality,
         "acceptance_criteria": criteria,
         "interpretation": {
             "study_design": "single_wave_multi_strategy_cross_section",
             "price_basis": "flyai_search_display_price",
             "top10_absence": "仅表示未进入本次Top 10，不能解释为售罄",
             "payment_price": "展示价不代表结算价或最终支付价",
+            "amap_spatial_distance": "高德增强距离均为GCJ-02坐标上的直线距离，不是步行路径距离",
+            "causal_boundary": "交通、区位与价格只支持相关性解释，不支持因果结论",
         },
     }
     logs = DATA_DIR / "logs"

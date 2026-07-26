@@ -1,0 +1,23 @@
+{
+  "source": "amap",
+  "operation": "hotel_nearby_hotel",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:14:01+08:00",
+  "metadata": {
+    "flyai_shid": "85921001",
+    "radius_m": 1000,
+    "types": "100000",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "0",
+    "infocode": "10000",
+    "pois": [],
+    "status": "1",
+    "info": "OK"
+  }
+}

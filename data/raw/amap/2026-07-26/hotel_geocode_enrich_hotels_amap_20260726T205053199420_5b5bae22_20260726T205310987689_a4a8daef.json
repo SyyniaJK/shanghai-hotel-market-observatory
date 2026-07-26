@@ -1,0 +1,63 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:53:10+08:00",
+  "metadata": {
+    "flyai_shid": "90521136",
+    "address": "上海市区浦东新区六灶镇其成村318-2号 上海禧里酒店（上海国际旅游度假区店）",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "2",
+    "geocodes": [
+      {
+        "formatted_address": "上海市浦东新区六灶镇上海国际旅游度假区",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": [],
+        "number": [],
+        "location": "121.662689,31.150085",
+        "level": "住宅区"
+      },
+      {
+        "formatted_address": "上海市浦东新区上海国际旅游度假区店",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": [],
+        "number": [],
+        "location": "121.572322,31.127520",
+        "level": "兴趣点"
+      }
+    ]
+  }
+}

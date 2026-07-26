@@ -1,0 +1,98 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:14:43+08:00",
+  "metadata": {
+    "flyai_shid": "88235345",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFIT8XVI",
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/910d3cefffb850b0e77f41c209ccd2e5"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/54372c4f113fe3e71fa14fcb0a0ec38d"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/ac3eecf0be325eb691446f9d84c28c22"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0KGZ74YFB",
+        "tag": [],
+        "entr_location": "121.21265718547744,31.119613420311858",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "320",
+        "atag": [],
+        "name": "LAWSON罗森(佘北家园店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "467",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 00:00-24:00",
+          "rating": "4.2",
+          "open_time": "24小时营业"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621514710",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-02 18:51:39",
+        "website": [],
+        "address": "青城山路40号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.212803,31.119611",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

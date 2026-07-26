@@ -1,0 +1,160 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:14:04+08:00",
+  "metadata": {
+    "flyai_shid": "85921001",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "2",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFF67CFS",
+        "pcode": "320000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/2e46094f51a920cf04b1115a0fff6c84"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/b6acdc88505f0c1bebc3355374e49a4e"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "0512",
+        "adname": "昆山市",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "18006200815",
+        "id": "B0LRYDWE1W",
+        "tag": [],
+        "entr_location": "121.020641,31.143845",
+        "adcode": "320583",
+        "pname": "江苏省",
+        "biz_type": [],
+        "cityname": "苏州市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "320",
+        "atag": [],
+        "name": "利购联华便利店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "93",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 00:00-24:00",
+          "rating": "4.0",
+          "open_time": "24小时营业"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621507101",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-04 15:35:17",
+        "website": [],
+        "address": "淀山湖镇双永路999号荷马诗国际花园205号楼102室",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.020708,31.143906",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0FFF67CFS",
+        "pcode": "320000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/296997dfaa45cd2fcb35a76228d9c886"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "0512",
+        "adname": "昆山市",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "15190135030",
+        "id": "B0LD6HI0WG",
+        "tag": [],
+        "entr_location": "121.023447,31.143724",
+        "adcode": "320583",
+        "pname": "江苏省",
+        "biz_type": [],
+        "cityname": "苏州市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "320",
+        "atag": [],
+        "name": "喜来汇便利店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "329",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 00:00-24:00",
+          "rating": "4.1",
+          "open_time": "24小时营业"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621507102",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-05 01:26:27",
+        "website": [],
+        "address": "淀山湖镇双永路999号荷玛诗湾219栋110室",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.023181,31.143693",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

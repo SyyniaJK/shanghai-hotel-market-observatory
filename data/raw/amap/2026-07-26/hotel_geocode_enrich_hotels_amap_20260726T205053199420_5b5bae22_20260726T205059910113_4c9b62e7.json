@@ -1,0 +1,41 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:50:59+08:00",
+  "metadata": {
+    "flyai_shid": "10077591",
+    "address": "上海市 上海 黄浦区 南车站路438号。 华晶精选酒店（上海第九人民医院西藏南路地铁站店）",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "1",
+    "geocodes": [
+      {
+        "formatted_address": "上海市黄浦区南车站路438号西藏南路",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "黄浦区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310101",
+        "street": "南车站路",
+        "number": "438号",
+        "location": "121.485859,31.211427",
+        "level": "兴趣点"
+      }
+    ]
+  }
+}
