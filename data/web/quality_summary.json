@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "quality_summary",
+  "description": "数据质量、字段覆盖和12项稳健性检查摘要。",
+  "grain": "一项质量或稳健性检查一行",
+  "analysis_version": "1.0.0",
+  "data_as_of": "2026-07-26",
+  "row_count": 32,
+  "units": {
+    "coverage_rate": "0到1"
+  },
+  "caveats": [
+    "caveat表示可以展示但必须同时披露限制。"
+  ],
+  "data": [
+    {
+      "section": "data_quality",
+      "item_id": "formal_observations",
+      "label": "正式有价观测不少于1500条",
+      "value": 3611.0,
+      "status": "passed",
+      "severity": "critical"
+    },
+    {
+      "section": "data_quality",
+      "item_id": "unique_hotels",
+      "label": "正式样本中的独立酒店数量",
+      "value": 99.0,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "data_quality",
+      "item_id": "configured_attractions",
+      "label": "研究覆盖6个景区",
+      "value": 6.0,
+      "status": "passed",
+      "severity": "critical"
+    },
+    {
+      "section": "data_quality",
+      "item_id": "unique_checkin_dates",
+      "label": "研究覆盖42个未来入住日期",
+      "value": 42.0,
+      "status": "passed",
+      "severity": "critical"
+    },
+    {
+      "section": "data_quality",
+      "item_id": "formal_key_duplicates",
+      "label": "景区—日期—酒店正式唯一键",
+      "value": 0.0,
+      "status": "passed",
+      "severity": "critical"
+    },
+    {
+      "section": "data_quality",
+      "item_id": "positive_price_share",
+      "label": "正式价格均为正数",
+      "value": 1.0,
+      "status": "passed",
+      "severity": "critical"
+    },
+    {
+      "section": "data_quality",
+      "item_id": "query_block_hotel_overlap",
+      "label": "两个查询块酒店集合无交集，不能估计排序因果效应",
+      "value": 0.0,
+      "status": "caveat",
+      "severity": "high"
+    },
+    {
+      "section": "data_quality",
+      "item_id": "amap_coordinate_coverage",
+      "label": "获得统一高德坐标的酒店比例",
+      "value": 0.9292929292929292,
+      "status": "passed",
+      "severity": "medium"
+    },
+    {
+      "section": "data_quality",
+      "item_id": "poi_incomplete_share_among_geocoded",
+      "label": "周边POI计数多为返回下界，不进入主模型",
+      "value": 0.967391304347826,
+      "status": "caveat",
+      "severity": "high"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "display_price",
+      "label": "display_price非空覆盖率",
+      "value": 1.0,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "attraction_distance_km",
+      "label": "attraction_distance_km非空覆盖率",
+      "value": 0.9227360841872058,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "amap_hotel_longitude",
+      "label": "amap_hotel_longitude非空覆盖率",
+      "value": 0.9292929292929292,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "amap_rating",
+      "label": "amap_rating非空覆盖率",
+      "value": 0.898989898989899,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "business_area",
+      "label": "business_area非空覆盖率",
+      "value": 0.6666666666666666,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "hotel_typecode",
+      "label": "hotel_typecode非空覆盖率",
+      "value": 0.898989898989899,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "nearest_metro_distance_m",
+      "label": "nearest_metro_distance_m非空覆盖率",
+      "value": 0.898989898989899,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "metro_station_count_1km",
+      "label": "metro_station_count_1km非空覆盖率",
+      "value": 0.9292929292929292,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "nearby_hotel_count_1km",
+      "label": "nearby_hotel_count_1km非空覆盖率",
+      "value": 0.9292929292929292,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "restaurant_count_500m",
+      "label": "restaurant_count_500m非空覆盖率",
+      "value": 0.9292929292929292,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "field_coverage",
+      "item_id": "convenience_store_count_500m",
+      "label": "convenience_store_count_500m非空覆盖率",
+      "value": 0.9292929292929292,
+      "status": "information",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D01",
+      "label": "全部可用匹配与仅高置信匹配",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D02",
+      "label": "全部城市与仅上海酒店",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D03",
+      "label": "原始价格与对数价格",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D04",
+      "label": "包含与排除极端价格",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D05",
+      "label": "两个查询块分别分析",
+      "value": false,
+      "status": "caveat",
+      "severity": "medium"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D06",
+      "label": "查询块作为控制变量",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D07",
+      "label": "POI字段不进入主模型",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D08",
+      "label": "POI下界和不完整标志补充模型",
+      "value": true,
+      "status": "caveat",
+      "severity": "medium"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D09",
+      "label": "商圈变量加入前后的样本损失",
+      "value": true,
+      "status": "caveat",
+      "severity": "medium"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D10",
+      "label": "最近地铁距离缺失记录的不同处理",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D11",
+      "label": "酒店级与酒店—景区级口径",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    },
+    {
+      "section": "robustness",
+      "item_id": "D12",
+      "label": "聚类、HC3与普通标准误",
+      "value": true,
+      "status": "passed",
+      "severity": "low"
+    }
+  ]
+}

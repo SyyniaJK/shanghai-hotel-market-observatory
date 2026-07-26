@@ -1,5 +1,8 @@
 requests>=2.32,<3
 pandas>=2.2,<3
+matplotlib>=3.10,<4
+scipy>=1.15,<2
 SQLAlchemy>=2.0,<3
+statsmodels>=0.14,<1
 python-dotenv>=1.0,<2
 pytest>=8,<9

@@ -1,0 +1,6 @@
+﻿claim_id,question,validated_conclusion,validation_status,evidence_tables,evidence_figures,required_caveat
+RQ1,6个上海景区周边酒店的展示价格水平和分布有何差异？,豫园—城隍庙在总体样本及两个查询块中均为中位价最高景区；最低价景区随查询块变化，因此不再把“上海欢乐谷最低”作为稳定结论。,retain_with_caveat,attraction_price_summary.csv|sensitivity_coefficients.csv,03|10,景区酒店集合不同，属于分布比较。
+RQ2,普通日期、节前、中秋和国庆等日期组的展示价格是否存在差异？,同一酒店—景区内部，国庆约高23.1%，中秋约高13.0%，周末约低2.2%；方向在查询块、异常值和标准误规格中稳定。,retain,sensitivity_coefficients.csv|date_group_summary.csv,04|05|11,单轮未来入住日截面，不是连续调价历史。
+RQ3,星级、高德评分、酒店类型和商圈与酒店典型展示价格有何关联？,星级序位与价格的正关联稳定，主规格每提高一级约高40.7%；高德评分存在查询块异质性：距离排序块系数1.082，评分排序块系数-0.081，不再作为稳定摘要结论。,retain_star_downgrade_rating,sensitivity_coefficients.csv|hotel_attribute_summary.csv,06|12,酒店属性只作相关性解释。
+RQ4,景点距离、最近地铁距离和1公里地铁站数量与价格、搜索可见性有何关联？,景区距离和最近地铁距离没有稳定多变量关联；地铁站数量主规格约高10.7%，但显著性随异常值和商圈规格变化，属于边界证据；可见性模型5个关注变量中有0个达到5%阈值。,retain_as_null_and_borderline,sensitivity_coefficients.csv|model_coefficients.csv,06|07|09|12,空间变量非因果；可见性样本不含从未出现酒店。
+RQ5,两个查询块的样本结构、价格分布、返回规模和搜索可见性有何差异？,两个查询块均完成252个场景且酒店集合无交集；块间价格、酒店数和返回规模差异是采样结构差异，不能解释为排序效果。,retain_as_design_limitation,block_comparison.csv|sensitivity_check_summary.csv,07|10,排序方式与酒店身份完全混杂。

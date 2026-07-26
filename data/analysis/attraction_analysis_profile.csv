@@ -1,0 +1,7 @@
+﻿attraction_id,attraction_name,amap_poi_id,amap_name_raw,address,district_name,longitude,latitude,rating,coordinate_system,source
+SH_DISNEY,上海迪士尼度假区,B00157AW8O,上海迪士尼度假区,黄赵路310号,浦东新区,121.667003,31.141447,4.9,GCJ-02,amap.place.text
+SH_BUND,外滩-南京东路,B00155FXB3,外滩,中山东二路1号,黄浦区,121.492127,31.233516,4.9,GCJ-02,amap.place.text
+SH_YUYUAN,豫园-城隍庙,B00155MF55,上海豫园,福佑路168号,黄浦区,121.492497,31.227714,4.8,GCJ-02,amap.place.text
+SH_ZHUJIAJIAO,朱家角古镇,B001558F5I,上海朱家角古镇旅游区,朱家角镇课植园路555号,青浦区,121.050518,31.114306,4.7,GCJ-02,amap.place.text
+SH_HAICHANG,上海海昌海洋公园,B0FFG954E8,上海海昌海洋公园,银飞路166号,浦东新区,121.905695,30.912653,4.7,GCJ-02,amap.place.text
+SH_HAPPY_VALLEY,上海欢乐谷,B00155Q41F,上海欢乐谷,林湖路888号,松江区,121.214778,31.09607,4.7,GCJ-02,amap.place.text

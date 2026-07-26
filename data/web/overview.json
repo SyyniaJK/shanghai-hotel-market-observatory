@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "overview",
+  "description": "网页概览KPI；所有指标来自阶段D验证后的固定分析口径。",
+  "grain": "一行一个KPI",
+  "analysis_version": "1.0.0",
+  "data_as_of": "2026-07-26",
+  "row_count": 10,
+  "units": {
+    "display_price": "人民币元",
+    "effect": "百分比"
+  },
+  "caveats": [
+    "展示价不是结算价。",
+    "国庆效应来自酒店—景区固定效应模型。"
+  ],
+  "data": [
+    {
+      "metric_id": "formal_observations",
+      "label": "正式有价观测",
+      "value": 3611,
+      "unit": "条"
+    },
+    {
+      "metric_id": "hotels",
+      "label": "独立酒店",
+      "value": 99,
+      "unit": "家"
+    },
+    {
+      "metric_id": "attractions",
+      "label": "研究景区",
+      "value": 6,
+      "unit": "个"
+    },
+    {
+      "metric_id": "checkin_dates",
+      "label": "未来入住日期",
+      "value": 42,
+      "unit": "天"
+    },
+    {
+      "metric_id": "query_blocks",
+      "label": "完整查询块",
+      "value": 2,
+      "unit": "个"
+    },
+    {
+      "metric_id": "median_display_price",
+      "label": "展示价格中位数",
+      "value": 312.0,
+      "unit": "CNY"
+    },
+    {
+      "metric_id": "p95_display_price",
+      "label": "展示价格P95",
+      "value": 806.0,
+      "unit": "CNY"
+    },
+    {
+      "metric_id": "primary_spatial_hotels",
+      "label": "高置信上海空间酒店",
+      "value": 87,
+      "unit": "家"
+    },
+    {
+      "metric_id": "hotel_attraction_pairs",
+      "label": "酒店—景区组合",
+      "value": 113,
+      "unit": "个"
+    },
+    {
+      "metric_id": "national_day_model_effect",
+      "label": "国庆相对近期模型估计",
+      "value": 23.127905884572165,
+      "unit": "percent"
+    }
+  ]
+}

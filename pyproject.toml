@@ -4,13 +4,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "shanghai-hotel-data"
-version = "0.4.0"
+version = "0.6.0"
 description = "上海景区酒店展示价、搜索可见性与高德区位增强数据工程"
 requires-python = ">=3.11"
 dependencies = [
   "requests>=2.32,<3",
   "pandas>=2.2,<3",
+  "matplotlib>=3.10,<4",
+  "scipy>=1.15,<2",
   "SQLAlchemy>=2.0,<3",
+  "statsmodels>=0.14,<1",
   "python-dotenv>=1.0,<2",
 ]
 

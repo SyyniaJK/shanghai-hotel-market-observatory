@@ -84,9 +84,56 @@ hotel-data clean
 hotel-data load-db
 hotel-data quality-report
 hotel-data build-analysis
+hotel-data research-analysis
 ```
 
 旧命令`collect-prices --snapshot-label ...`和两快照间隔逻辑已经移除。
+
+## 阶段 A、B、C 研究分析
+
+在清洗和高德增强完成后，执行：
+
+```bat
+hotel-data research-analysis
+```
+
+也可以运行 `python analysis\run_all.py`，或依次运行 `analysis\`
+下的四个编号脚本。工作流完成五项最终研究问题：
+
+1. 不同景区周边酒店展示价格是否存在差异；
+2. 节假日、周末和预订提前期如何关联展示价格；
+3. 酒店星级、高德评分、类型和商圈如何关联价格；
+4. 景区距离、地铁可达性和周边环境如何关联价格与搜索可见性；
+5. 两个查询排序块的结果结构有何差异。
+
+本阶段固定生成首批 9 张诊断图，而不是机械制作完整分析清单。
+`data\analysis\chart_catalog.csv`记录每张图进入后续前端的建议：
+核心叙事图优先保留，关系图必须结合模型稳定性和选择偏差再决定。
+当前阶段不生成网页或交互式前端。
+
+## 阶段 D、E：结果验证与前端数据导出
+
+完成阶段 A—C 后执行：
+
+```bat
+hotel-data complete-stage-de
+```
+
+也可以分别执行：
+
+```bat
+hotel-data validate-results
+hotel-data export-web-data
+```
+
+阶段 D 完成指南要求的 12 项敏感性检查，将最终图扩展到 12 张，并筛选
+10 张前端核心/方法候选。阶段 E 在 `data\web\` 下生成 10 个严格 JSON
+数据文件和元数据清单；JSON 不包含 `NaN` 或 `Infinity`，日期、金额、
+距离、坐标和比率单位均已固定。本阶段仍不创建网页。
+
+阶段 D 验证发现，高德评分的价格系数存在查询块异质性，因此已从最终
+摘要结论中删除“评分稳定正相关”的表述。前端和课程报告应读取
+`validated_research_findings.json`，而不是直接复用阶段 C 的探索性表述。
 
 ## 高德酒店与区位增强
 

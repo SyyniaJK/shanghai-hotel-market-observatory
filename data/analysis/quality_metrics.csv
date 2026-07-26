@@ -1,0 +1,10 @@
+﻿metric,value,status,severity,interpretation
+formal_observations,3611.0,passed,critical,正式有价观测不少于1500条
+unique_hotels,99.0,information,low,正式样本中的独立酒店数量
+configured_attractions,6.0,passed,critical,研究覆盖6个景区
+unique_checkin_dates,42.0,passed,critical,研究覆盖42个未来入住日期
+formal_key_duplicates,0.0,passed,critical,景区—日期—酒店正式唯一键
+positive_price_share,1.0,passed,critical,正式价格均为正数
+query_block_hotel_overlap,0.0,caveat,high,两个查询块酒店集合无交集，不能估计排序因果效应
+amap_coordinate_coverage,0.9292929292929293,passed,medium,获得统一高德坐标的酒店比例
+poi_incomplete_share_among_geocoded,0.967391304347826,caveat,high,周边POI计数多为返回下界，不进入主模型

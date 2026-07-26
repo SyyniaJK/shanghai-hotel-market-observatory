@@ -4,6 +4,7 @@ import hashlib
 import json
 import math
 import re
+import sys
 import unicodedata
 from datetime import date, datetime
 from difflib import SequenceMatcher
@@ -16,6 +17,14 @@ SHANGHAI_TZ = ZoneInfo("Asia/Shanghai")
 HOTEL_SUFFIX_RE = re.compile(
     r"(酒店|宾馆|饭店|旅馆|客栈|公寓|度假村|民宿|旗舰店|总店|分店|店)$"
 )
+
+
+def configure_console_encoding() -> None:
+    """Keep Chinese CLI output readable under legacy Windows code pages."""
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if callable(reconfigure):
+            reconfigure(encoding="utf-8", errors="replace")
 
 
 def now_shanghai() -> datetime:
