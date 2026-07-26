@@ -1,0 +1,13 @@
+{
+  "run_id": "collect_prices_20260726T005750367692_f2e23e05",
+  "operation": "collect-prices",
+  "started_at": "2026-07-26T00:57:50+08:00",
+  "finished_at": "2026-07-26T00:58:33+08:00",
+  "status": "failed",
+  "success_count": 73,
+  "empty_count": 0,
+  "error_count": 1,
+  "retry_count": 0,
+  "duration_seconds": 43.016,
+  "error_message": "飞猪AI CLI退出码3221226505: MCP HTTP 403: \nBody: {\"jsonrpc\":\"2.0\",\"id\":\"1\",\"error\":{\"code\":-32603,\"message\":\"Abnormal access behavior detected by risk control\"}}\nAssertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\\win\\async.c, line 94"
+}

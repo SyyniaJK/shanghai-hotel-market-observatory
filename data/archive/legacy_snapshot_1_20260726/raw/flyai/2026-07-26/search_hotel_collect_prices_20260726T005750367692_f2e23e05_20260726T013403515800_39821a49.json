@@ -1,0 +1,54 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_prices_20260726T005750367692_f2e23e05",
+  "collected_at": "2026-07-26T01:34:03+08:00",
+  "metadata": {
+    "attraction_id": "SH_YUYUAN",
+    "attraction_name": "豫园-城隍庙",
+    "checkin_date": "2026-08-09",
+    "checkout_date": "2026-08-10",
+    "snapshot_label": "snapshot_1"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "上海徐汇区中山南二路1007号507室",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": null,
+          "detailUrl": "https://a.feizhu.com/3bwXlp",
+          "interestsPoi": "近上海体育场",
+          "latitude": "31.180701",
+          "longitude": "121.445766",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000002076/O1CN01xaoAg71RCrIunv7dU_!!6000000002076-0-hotel.jpg",
+          "name": "鹿町公寓(上海体育场店)",
+          "price": "¥905",
+          "rate": null,
+          "shId": "84609014",
+          "star": " "
+        },
+        {
+          "address": "上海市浦东新区浦东大道1622号一，二，三层，1624-1636(双号)二，三层，1642-1652(双号)二，三层及1654-1662(双号)三层",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2026-03-20",
+          "detailUrl": "https://a.feizhu.com/3ZmUVf",
+          "interestsPoi": "近民生路(地铁站)",
+          "latitude": "31.244428",
+          "longitude": "121.541868",
+          "mainPic": "https://img.alicdn.com/imgextra/i2/6000000008035/O1CN01rzA6B629E5XE27D85_!!6000000008035-0-hotel.jpg",
+          "name": "汉庭上海陆家嘴昌邑路地铁站酒店",
+          "price": "¥459",
+          "rate": null,
+          "shId": "90566051",
+          "star": "舒适型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}

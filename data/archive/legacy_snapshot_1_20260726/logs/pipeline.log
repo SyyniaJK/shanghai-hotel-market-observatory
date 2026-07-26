@@ -1,0 +1,311 @@
+2026-07-25 18:28:51,031 ERROR 缺少 AMAP_KEY。请复制 .env.example 为 .env，按 docs/API从零入门教程.md 申请并填写。
+2026-07-25 18:28:52,095 ERROR 缺少 TAOBAO_APP_KEY 或 TAOBAO_APP_SECRET。请按 docs/API从零入门教程.md 完成开放平台应用申请。
+2026-07-25 22:13:07,521 INFO 开始任务 test-amap (test_amap_20260725T221307521933_02d185e6)
+2026-07-25 22:13:07,913 INFO 任务完成 test_amap_20260725T221307521933_02d185e6
+2026-07-25 22:40:37,792 INFO 开始任务 collect-pois (collect_pois_20260725T224037792240_33248b57)
+2026-07-25 22:40:42,304 INFO 已选择 60 家唯一酒店，片区分布={'SH_DISNEY': 12, 'SH_BUND': 12, 'SH_YUYUAN': 12, 'SH_ZHUJIAJIAO': 12, 'SH_HAICHANG': 12}
+2026-07-25 22:40:42,304 INFO 任务完成 collect_pois_20260725T224037792240_33248b57
+2026-07-25 23:16:56,244 ERROR 缺少 FLYAI_API_KEY。请在项目 .env 中填写飞猪AI Key，不要把Key写入命令参数、日志或Git。
+2026-07-25 23:17:28,292 INFO 开始任务 test-amap (test_amap_20260725T231728292937_371449e5)
+2026-07-25 23:17:28,737 INFO 任务完成 test_amap_20260725T231728292937_371449e5
+2026-07-25 23:17:36,444 INFO 开始任务 collect-attractions (collect_attractions_20260725T231736444458_29aede94)
+2026-07-25 23:17:38,666 INFO 已保存 5 个研究景点；酒店由飞猪AI搜索返回
+2026-07-25 23:17:38,667 INFO 任务完成 collect_attractions_20260725T231736444458_29aede94
+2026-07-25 23:31:35,595 ERROR 缺少 FLYAI_API_KEY。请在项目 .env 中填写飞猪AI Key，不要把Key写入命令参数、日志或Git。
+2026-07-25 23:34:26,353 INFO 开始任务 test-flyai (test_flyai_20260725T233426353128_7f9776b7)
+2026-07-25 23:34:33,397 ERROR 任务失败 test_flyai_20260725T233426353128_7f9776b7: 飞猪AI调用在重试后仍失败: 飞猪AI CLI退出码3221226505: oneyYuan":null,"decorationTime":"2026-02-06","detailUrl":"https://a.feizhu.com/0g0miz","interestsPoi":"近上海市六灶中学","latitude":"31.114198","longitude":"121.688558","mainPic":"https://img.alicdn.com/imgextra/i4/6000000000584/O1CN01a8hnWK1GBWRbxl7Lv_!!6000000000584-2-hotel.png","name":"上海尚朵酒店(国际旅游度假区店)","price":"¥177","rate":null,"shId":"50192981","star":"经济型"}]},"message":"success","status":0,"systemMessage":null}
+
+Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\win\async.c, line 94
+2026-07-25 23:34:33,397 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\flyai.py", line 263, in search_hotels
+    raise error
+shanghai_hotel_data.flyai.FlyAIError: 飞猪AI CLI退出码3221226505: oneyYuan":null,"decorationTime":"2026-02-06","detailUrl":"https://a.feizhu.com/0g0miz","interestsPoi":"近上海市六灶中学","latitude":"31.114198","longitude":"121.688558","mainPic":"https://img.alicdn.com/imgextra/i4/6000000000584/O1CN01a8hnWK1GBWRbxl7Lv_!!6000000000584-2-hotel.png","name":"上海尚朵酒店(国际旅游度假区店)","price":"¥177","rate":null,"shId":"50192981","star":"经济型"}]},"message":"success","status":0,"systemMessage":null}
+
+Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\win\async.c, line 94
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 107, in command_test_flyai
+    payload = client.search_hotels(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\flyai.py", line 287, in search_hotels
+    raise FlyAIError(f"飞猪AI调用在重试后仍失败: {last_error}") from last_error
+shanghai_hotel_data.flyai.FlyAIError: 飞猪AI调用在重试后仍失败: 飞猪AI CLI退出码3221226505: oneyYuan":null,"decorationTime":"2026-02-06","detailUrl":"https://a.feizhu.com/0g0miz","interestsPoi":"近上海市六灶中学","latitude":"31.114198","longitude":"121.688558","mainPic":"https://img.alicdn.com/imgextra/i4/6000000000584/O1CN01a8hnWK1GBWRbxl7Lv_!!6000000000584-2-hotel.png","name":"上海尚朵酒店(国际旅游度假区店)","price":"¥177","rate":null,"shId":"50192981","star":"经济型"}]},"message":"success","status":0,"systemMessage":null}
+
+Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\win\async.c, line 94
+2026-07-26 00:00:32,800 INFO 开始任务 test-flyai (test_flyai_20260726T000032800922_7a1317f6)
+2026-07-26 00:00:34,236 INFO 任务完成 test_flyai_20260726T000032800922_7a1317f6
+2026-07-26 00:57:39,749 INFO 开始任务 test-flyai (test_flyai_20260726T005739749213_6115a0af)
+2026-07-26 00:57:41,255 INFO 任务完成 test_flyai_20260726T005739749213_6115a0af
+2026-07-26 00:57:50,367 INFO 开始任务 collect-prices (collect_prices_20260726T005750367692_f2e23e05)
+2026-07-26 00:57:51,781 INFO 完成 snapshot_1：外滩-南京东路 / 2026-07-28（7条，进度 1/120）
+2026-07-26 00:57:54,159 INFO 完成 snapshot_1：外滩-南京东路 / 2026-07-29（6条，进度 2/120）
+2026-07-26 00:57:56,557 INFO 完成 snapshot_1：外滩-南京东路 / 2026-07-30（7条，进度 3/120）
+2026-07-26 00:57:58,810 INFO 完成 snapshot_1：外滩-南京东路 / 2026-07-31（6条，进度 4/120）
+2026-07-26 00:58:01,046 INFO 完成 snapshot_1：外滩-南京东路 / 2026-08-01（6条，进度 5/120）
+2026-07-26 00:58:03,461 INFO 完成 snapshot_1：外滩-南京东路 / 2026-08-02（5条，进度 6/120）
+2026-07-26 00:58:05,685 INFO 完成 snapshot_1：外滩-南京东路 / 2026-08-04（5条，进度 7/120）
+2026-07-26 00:58:07,912 INFO 完成 snapshot_1：外滩-南京东路 / 2026-08-05（5条，进度 8/120）
+2026-07-26 00:58:10,177 INFO 完成 snapshot_1：外滩-南京东路 / 2026-08-06（5条，进度 9/120）
+2026-07-26 00:58:12,389 INFO 完成 snapshot_1：外滩-南京东路 / 2026-08-07（5条，进度 10/120）
+2026-07-26 00:58:14,709 INFO 完成 snapshot_1：外滩-南京东路 / 2026-08-08（5条，进度 11/120）
+2026-07-26 00:58:16,855 INFO 完成 snapshot_1：外滩-南京东路 / 2026-08-09（4条，进度 12/120）
+2026-07-26 00:58:18,918 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-03（1条，进度 13/120）
+2026-07-26 00:58:21,107 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-04（1条，进度 14/120）
+2026-07-26 00:58:23,459 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-05（1条，进度 15/120）
+2026-07-26 00:58:25,525 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-06（1条，进度 16/120）
+2026-07-26 00:58:27,766 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-10（1条，进度 17/120）
+2026-07-26 00:58:29,939 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-11（1条，进度 18/120）
+2026-07-26 00:58:32,056 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-12（1条，进度 19/120）
+2026-07-26 00:58:33,396 ERROR 任务失败 collect_prices_20260726T005750367692_f2e23e05: 飞猪AI CLI退出码3221226505: MCP HTTP 403: 
+Body: {"jsonrpc":"2.0","id":"1","error":{"code":-32603,"message":"Abnormal access behavior detected by risk control"}}
+Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\win\async.c, line 94
+2026-07-26 00:58:33,396 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 327, in collect_prices
+    payload = client.search_hotels(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\flyai.py", line 280, in search_hotels
+    raise FlyAIFatalError(str(error))
+shanghai_hotel_data.flyai.FlyAIFatalError: 飞猪AI CLI退出码3221226505: MCP HTTP 403: 
+Body: {"jsonrpc":"2.0","id":"1","error":{"code":-32603,"message":"Abnormal access behavior detected by risk control"}}
+Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\win\async.c, line 94
+2026-07-26 01:03:59,063 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 330, in collect_prices
+    raise RuntimeError(
+RuntimeError: 上次请求触发飞猪AI服务端风控；为避免延长限制，请约 25 分钟后使用相同 --snapshot-label 续跑。
+2026-07-26 01:04:12,029 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 330, in collect_prices
+    raise RuntimeError(
+RuntimeError: 上次请求触发飞猪AI服务端风控；为避免延长限制，请约 25 分钟后使用相同 --snapshot-label 续跑。
+2026-07-26 01:14:29,894 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 330, in collect_prices
+    raise RuntimeError(
+RuntimeError: 上次请求触发飞猪AI服务端风控；为避免延长限制，请约 15 分钟后使用相同 --snapshot-label 续跑。
+2026-07-26 01:22:03,526 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 330, in collect_prices
+    raise RuntimeError(
+RuntimeError: 上次请求触发飞猪AI服务端风控；为避免延长限制，请约 7 分钟后使用相同 --snapshot-label 续跑。
+2026-07-26 01:24:50,153 INFO 开始任务 collect-prices (collect_prices_20260726T012450153675_be2da78d)
+2026-07-26 01:24:52,475 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-13（1条，进度 20/120）
+2026-07-26 01:24:59,743 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-25（1条，进度 21/120）
+2026-07-26 01:25:07,048 INFO 完成 snapshot_1：外滩-南京东路 / 2026-09-26（1条，进度 22/120）
+2026-07-26 01:25:14,132 INFO 完成 snapshot_1：外滩-南京东路 / 2026-10-01（1条，进度 23/120）
+2026-07-26 01:25:21,208 INFO 完成 snapshot_1：外滩-南京东路 / 2026-10-04（1条，进度 24/120）
+2026-07-26 01:25:28,564 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-07-28（10条，进度 25/120）
+2026-07-26 01:25:35,953 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-07-29（8条，进度 26/120）
+2026-07-26 01:25:43,350 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-07-30（9条，进度 27/120）
+2026-07-26 01:25:50,626 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-07-31（9条，进度 28/120）
+2026-07-26 01:25:58,037 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-08-01（8条，进度 29/120）
+2026-07-26 01:25:58,038 INFO 本轮已完成 10 次请求，主动冷却 60 秒以降低风控风险
+2026-07-26 01:26:59,370 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-08-02（8条，进度 30/120）
+2026-07-26 01:27:06,817 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-08-04（8条，进度 31/120）
+2026-07-26 01:27:14,082 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-08-05（8条，进度 32/120）
+2026-07-26 01:27:21,472 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-08-06（8条，进度 33/120）
+2026-07-26 01:27:28,847 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-08-07（8条，进度 34/120）
+2026-07-26 01:27:36,148 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-08-08（8条，进度 35/120）
+2026-07-26 01:27:43,423 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-08-09（6条，进度 36/120）
+2026-07-26 01:27:50,657 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-03（3条，进度 37/120）
+2026-07-26 01:27:53,253 ERROR 任务失败 collect_prices_20260726T012450153675_be2da78d: 
+2026-07-26 01:28:12,257 INFO 开始任务 collect-prices (collect_prices_20260726T012812257139_81efab47)
+2026-07-26 01:28:13,372 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-04（3条，进度 38/120）
+2026-07-26 01:28:19,516 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-05（3条，进度 39/120）
+2026-07-26 01:28:25,647 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-06（3条，进度 40/120）
+2026-07-26 01:28:31,791 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-10（3条，进度 41/120）
+2026-07-26 01:28:37,860 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-11（3条，进度 42/120）
+2026-07-26 01:28:44,004 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-12（3条，进度 43/120）
+2026-07-26 01:28:50,149 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-13（3条，进度 44/120）
+2026-07-26 01:28:56,299 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-25（3条，进度 45/120）
+2026-07-26 01:29:02,417 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-09-26（3条，进度 46/120）
+2026-07-26 01:29:08,613 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-10-01（2条，进度 47/120）
+2026-07-26 01:29:08,614 INFO 本轮已完成 10 次请求，主动冷却 20 秒以降低风控风险
+2026-07-26 01:29:29,690 INFO 完成 snapshot_1：上海迪士尼度假区 / 2026-10-04（2条，进度 48/120）
+2026-07-26 01:29:36,003 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-07-28（8条，进度 49/120）
+2026-07-26 01:29:42,495 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-07-29（8条，进度 50/120）
+2026-07-26 01:29:48,999 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-07-30（8条，进度 51/120）
+2026-07-26 01:29:55,385 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-07-31（8条，进度 52/120）
+2026-07-26 01:30:02,128 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-08-01（9条，进度 53/120）
+2026-07-26 01:30:08,534 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-08-02（8条，进度 54/120）
+2026-07-26 01:30:14,949 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-08-04（8条，进度 55/120）
+2026-07-26 01:30:21,260 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-08-05（8条，进度 56/120）
+2026-07-26 01:30:27,684 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-08-06（8条，进度 57/120）
+2026-07-26 01:30:27,684 INFO 本轮已完成 20 次请求，主动冷却 20 秒以降低风控风险
+2026-07-26 01:30:48,945 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-08-07（8条，进度 58/120）
+2026-07-26 01:30:55,260 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-08-08（8条，进度 59/120）
+2026-07-26 01:31:01,632 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-08-09（7条，进度 60/120）
+2026-07-26 01:31:07,882 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-03（5条，进度 61/120）
+2026-07-26 01:31:14,065 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-04（5条，进度 62/120）
+2026-07-26 01:31:20,404 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-05（5条，进度 63/120）
+2026-07-26 01:31:26,664 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-06（5条，进度 64/120）
+2026-07-26 01:31:32,930 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-10（5条，进度 65/120）
+2026-07-26 01:31:39,851 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-11（5条，进度 66/120）
+2026-07-26 01:31:46,336 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-12（5条，进度 67/120）
+2026-07-26 01:31:46,337 INFO 本轮已完成 30 次请求，主动冷却 20 秒以降低风控风险
+2026-07-26 01:32:07,709 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-13（6条，进度 68/120）
+2026-07-26 01:32:14,195 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-25（6条，进度 69/120）
+2026-07-26 01:32:20,463 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-09-26（6条，进度 70/120）
+2026-07-26 01:32:26,753 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-10-01（6条，进度 71/120）
+2026-07-26 01:32:33,046 INFO 完成 snapshot_1：上海海昌海洋公园 / 2026-10-04（5条，进度 72/120）
+2026-07-26 01:32:39,551 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-07-28（7条，进度 73/120）
+2026-07-26 01:32:45,828 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-07-29（6条，进度 74/120）
+2026-07-26 01:32:52,198 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-07-30（7条，进度 75/120）
+2026-07-26 01:32:58,501 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-07-31（6条，进度 76/120）
+2026-07-26 01:33:04,888 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-08-01（5条，进度 77/120）
+2026-07-26 01:33:04,889 INFO 本轮已完成 40 次请求，主动冷却 20 秒以降低风控风险
+2026-07-26 01:33:26,120 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-08-02（4条，进度 78/120）
+2026-07-26 01:33:32,367 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-08-04（3条，进度 79/120）
+2026-07-26 01:33:38,638 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-08-05（3条，进度 80/120）
+2026-07-26 01:33:44,911 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-08-06（6条，进度 81/120）
+2026-07-26 01:33:51,097 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-08-07（3条，进度 82/120）
+2026-07-26 01:33:57,429 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-08-08（6条，进度 83/120）
+2026-07-26 01:34:03,553 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-08-09（2条，进度 84/120）
+2026-07-26 01:34:09,868 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-03（1条，进度 85/120）
+2026-07-26 01:34:15,962 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-04（1条，进度 86/120）
+2026-07-26 01:34:22,138 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-05（1条，进度 87/120）
+2026-07-26 01:34:22,139 INFO 本轮已完成 50 次请求，主动冷却 20 秒以降低风控风险
+2026-07-26 01:34:43,275 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-06（1条，进度 88/120）
+2026-07-26 01:34:49,413 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-10（1条，进度 89/120）
+2026-07-26 01:34:55,547 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-11（1条，进度 90/120）
+2026-07-26 01:35:01,638 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-12（1条，进度 91/120）
+2026-07-26 01:35:07,754 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-13（1条，进度 92/120）
+2026-07-26 01:35:13,875 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-25（1条，进度 93/120）
+2026-07-26 01:35:22,063 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-09-26（1条，进度 94/120）
+2026-07-26 01:35:28,327 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-10-01（1条，进度 95/120）
+2026-07-26 01:35:34,324 INFO 完成 snapshot_1：豫园-城隍庙 / 2026-10-04（1条，进度 96/120）
+2026-07-26 01:35:40,512 INFO 完成 snapshot_1：朱家角古镇 / 2026-07-28（7条，进度 97/120）
+2026-07-26 01:35:40,512 INFO 本轮已完成 60 次请求，主动冷却 20 秒以降低风控风险
+2026-07-26 01:36:00,966 ERROR 任务失败 collect_prices_20260726T012812257139_81efab47: 飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，以免加重限制；已完成场景可用相同快照标签续跑。 当前快照已安全保存 97/120 个场景；至少冷却 17 分钟后再续跑。
+2026-07-26 01:36:00,967 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 355, in collect_prices
+    payload = client.search_hotels(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\flyai.py", line 289, in search_hotels
+    raise FlyAIRiskControlError(
+shanghai_hotel_data.flyai.FlyAIRiskControlError: 飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，以免加重限制；已完成场景可用相同快照标签续跑。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 370, in collect_prices
+    raise FlyAIRiskControlError(
+shanghai_hotel_data.flyai.FlyAIRiskControlError: 飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，以免加重限制；已完成场景可用相同快照标签续跑。 当前快照已安全保存 97/120 个场景；至少冷却 17 分钟后再续跑。
+2026-07-26 01:57:05,007 INFO 开始任务 collect-prices (collect_prices_20260726T015705007806_537dc4a7)
+2026-07-26 01:57:05,451 ERROR 任务失败 collect_prices_20260726T015705007806_537dc4a7: 飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，以免加重限制；已完成场景可用相同快照标签续跑。 当前快照已安全保存 97/120 个场景；至少冷却 17 分钟后再续跑。
+2026-07-26 01:57:05,451 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 355, in collect_prices
+    payload = client.search_hotels(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\flyai.py", line 289, in search_hotels
+    raise FlyAIRiskControlError(
+shanghai_hotel_data.flyai.FlyAIRiskControlError: 飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，以免加重限制；已完成场景可用相同快照标签续跑。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 370, in collect_prices
+    raise FlyAIRiskControlError(
+shanghai_hotel_data.flyai.FlyAIRiskControlError: 飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，以免加重限制；已完成场景可用相同快照标签续跑。 当前快照已安全保存 97/120 个场景；至少冷却 17 分钟后再续跑。
+2026-07-26 01:57:14,306 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 330, in collect_prices
+    raise RuntimeError(
+RuntimeError: 上次请求触发飞猪AI服务端风控；为避免延长限制，请约 17 分钟后使用相同 --snapshot-label 续跑。
+2026-07-26 02:04:56,993 ERROR 命令执行失败
+Traceback (most recent call last):
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 297, in main
+    result = args.func(args)
+             ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\cli.py", line 151, in command_collect_prices
+    return collect_prices(
+           ^^^^^^^^^^^^^^^
+  File "D:\OneDrive\X-File\U\U2S3\JK\shanghai_hotel_project\src\shanghai_hotel_data\price_pipeline.py", line 330, in collect_prices
+    raise RuntimeError(
+RuntimeError: 上次请求触发飞猪AI服务端风控；为避免延长限制，请约 9 分钟后使用相同 --snapshot-label 续跑。
+2026-07-26 02:16:41,799 INFO 开始任务 collect-prices (collect_prices_20260726T021641799406_279fb3de)
+2026-07-26 02:16:43,210 INFO 完成 snapshot_1：朱家角古镇 / 2026-07-29（8条，进度 98/120）
+2026-07-26 02:16:49,460 INFO 完成 snapshot_1：朱家角古镇 / 2026-07-30（8条，进度 99/120）
+2026-07-26 02:16:55,697 INFO 完成 snapshot_1：朱家角古镇 / 2026-07-31（8条，进度 100/120）
+2026-07-26 02:17:02,097 INFO 完成 snapshot_1：朱家角古镇 / 2026-08-01（8条，进度 101/120）
+2026-07-26 02:17:08,470 INFO 完成 snapshot_1：朱家角古镇 / 2026-08-02（8条，进度 102/120）
+2026-07-26 02:17:14,809 INFO 完成 snapshot_1：朱家角古镇 / 2026-08-04（8条，进度 103/120）
+2026-07-26 02:17:21,197 INFO 完成 snapshot_1：朱家角古镇 / 2026-08-05（8条，进度 104/120）
+2026-07-26 02:17:27,599 INFO 完成 snapshot_1：朱家角古镇 / 2026-08-06（8条，进度 105/120）
+2026-07-26 02:17:33,867 INFO 完成 snapshot_1：朱家角古镇 / 2026-08-07（8条，进度 106/120）
+2026-07-26 02:17:40,278 INFO 完成 snapshot_1：朱家角古镇 / 2026-08-08（8条，进度 107/120）
+2026-07-26 02:17:40,279 INFO 本轮已完成 10 次请求，主动冷却 20 秒以降低风控风险
+2026-07-26 02:18:01,451 INFO 完成 snapshot_1：朱家角古镇 / 2026-08-09（6条，进度 108/120）
+2026-07-26 02:18:07,683 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-03（4条，进度 109/120）
+2026-07-26 02:18:13,805 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-04（4条，进度 110/120）
+2026-07-26 02:18:19,971 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-05（4条，进度 111/120）
+2026-07-26 02:18:26,060 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-06（4条，进度 112/120）
+2026-07-26 02:18:32,243 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-10（4条，进度 113/120）
+2026-07-26 02:18:38,420 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-11（4条，进度 114/120）
+2026-07-26 02:18:44,467 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-12（4条，进度 115/120）
+2026-07-26 02:18:50,592 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-13（4条，进度 116/120）
+2026-07-26 02:18:56,746 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-25（4条，进度 117/120）
+2026-07-26 02:18:56,747 INFO 本轮已完成 20 次请求，主动冷却 20 秒以降低风控风险
+2026-07-26 02:19:17,801 INFO 完成 snapshot_1：朱家角古镇 / 2026-09-26（3条，进度 118/120）
+2026-07-26 02:19:23,813 INFO 完成 snapshot_1：朱家角古镇 / 2026-10-01（3条，进度 119/120）
+2026-07-26 02:19:29,852 INFO 完成 snapshot_1：朱家角古镇 / 2026-10-04（3条，进度 120/120）
+2026-07-26 02:19:29,923 INFO 任务完成 collect_prices_20260726T021641799406_279fb3de
+2026-07-26 03:41:25,729 INFO 开始任务 test-flyai (test_flyai_20260726T034125729236_fbb8306d)
+2026-07-26 03:41:27,084 INFO 任务完成 test_flyai_20260726T034125729236_fbb8306d

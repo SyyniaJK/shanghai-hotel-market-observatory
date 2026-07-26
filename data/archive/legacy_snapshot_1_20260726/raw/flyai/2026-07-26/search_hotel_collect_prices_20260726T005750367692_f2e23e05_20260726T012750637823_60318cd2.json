@@ -1,0 +1,70 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_prices_20260726T005750367692_f2e23e05",
+  "collected_at": "2026-07-26T01:27:50+08:00",
+  "metadata": {
+    "attraction_id": "SH_DISNEY",
+    "attraction_name": "上海迪士尼度假区",
+    "checkin_date": "2026-09-03",
+    "checkout_date": "2026-09-04",
+    "snapshot_label": "snapshot_1"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "上海市浦东新区求新路55弄1号",
+          "brandName": "雅诗阁",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2026-01-01",
+          "detailUrl": "https://a.feizhu.com/4QzLgI",
+          "interestsPoi": "近中科路(地铁站)",
+          "latitude": "31.180025",
+          "longitude": "121.607074",
+          "mainPic": "https://img.alicdn.com/imgextra/i4/6000000006130/O1CN01YxMxyC1v9b0lKXGBC_!!6000000006130-0-hotel.jpg",
+          "name": "上海张江达社lyf酒店",
+          "price": "¥628",
+          "rate": null,
+          "shId": "89638276",
+          "star": "高档型"
+        },
+        {
+          "address": "中科路2648号",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2016",
+          "detailUrl": "https://a.feizhu.com/45XGvE",
+          "interestsPoi": "近张江路(地铁站)",
+          "latitude": "31.18999",
+          "longitude": "121.63689",
+          "mainPic": "https://img.alicdn.com/imgextra/i4/6000000000176/O1CN01sOU7vs1DAeqBTMPny_!!6000000000176-0-hotel.jpg",
+          "name": "漫庭酒店(上海张江路地铁站店)",
+          "price": "¥460",
+          "rate": null,
+          "shId": "52421213",
+          "star": "经济型"
+        },
+        {
+          "address": "上海市浦东新区周祝公路2096号。",
+          "brandName": "菲住",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2026-02-06",
+          "detailUrl": "https://a.feizhu.com/0kNZwV",
+          "interestsPoi": "近上海市六灶中学",
+          "latitude": "31.114198",
+          "longitude": "121.688558",
+          "mainPic": "https://img.alicdn.com/imgextra/i4/6000000000584/O1CN01a8hnWK1GBWRbxl7Lv_!!6000000000584-2-hotel.png",
+          "name": "上海尚朵酒店(国际旅游度假区店)",
+          "price": "¥179",
+          "rate": null,
+          "shId": "50192981",
+          "star": "经济型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}

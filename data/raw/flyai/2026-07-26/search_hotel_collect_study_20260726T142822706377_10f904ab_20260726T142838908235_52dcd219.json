@@ -1,0 +1,105 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_study_20260726T142822706377_10f904ab",
+  "collected_at": "2026-07-26T14:28:38+08:00",
+  "metadata": {
+    "study_label": "cross_section_2026_summer",
+    "query_block": "sort_distance_asc",
+    "query_sort": "distance_asc",
+    "hotel_stars_filter": "",
+    "attraction_id": "SH_ZHUJIAJIAO",
+    "attraction_name": "朱家角古镇",
+    "checkin_date": "2026-09-26",
+    "checkout_date": "2026-09-27"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "青舟路303号，近华民路",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2015",
+          "detailUrl": "https://a.feizhu.com/2DmFHb",
+          "interestsPoi": "近汇金路(地铁站)",
+          "latitude": "31.150803",
+          "longitude": "121.138054",
+          "mainPic": "https://img.alicdn.com/imgextra/i4/6000000007921/O1CN013WcpQJ28NsN27198L_!!6000000007921-2-hotel.png",
+          "name": "上海夏阳湖皇冠假日酒店",
+          "price": "¥1046",
+          "rate": null,
+          "shId": "10077524",
+          "star": "豪华型"
+        },
+        {
+          "address": "上海市青浦区公园路339弄8号（农工商对面）。",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2013",
+          "detailUrl": "https://a.feizhu.com/4L4wuX",
+          "interestsPoi": "近上海青浦",
+          "latitude": "31.14854",
+          "longitude": "121.120638",
+          "mainPic": "https://img.alicdn.com/imgextra/i2/6000000007867/O1CN01HRNJKD27z8xiFgv8I_!!6000000007867-2-hotel.png",
+          "name": "上海东浪宾馆",
+          "price": "¥100",
+          "rate": null,
+          "shId": "50015338",
+          "star": "经济型"
+        },
+        {
+          "address": "上海青浦区青昆路588号4号楼",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2026-01-21",
+          "detailUrl": "https://a.feizhu.com/36vKxU",
+          "interestsPoi": "近逸菲多肉家园",
+          "latitude": "31.123265",
+          "longitude": "121.11352",
+          "mainPic": "https://img.alicdn.com/imgextra/i3/6000000004162/O1CN01l9PBSN1gcFYhVyY42_!!6000000004162-0-hotel.jpg",
+          "name": "上海金尊酒店（青浦区青昆路店）",
+          "price": "¥269",
+          "rate": null,
+          "shId": "89613007",
+          "star": "经济型"
+        },
+        {
+          "address": "江苏省苏州市昆山市淀山湖镇双永路999号",
+          "brandName": "万豪",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2025-05-29",
+          "detailUrl": "https://a.feizhu.com/1szxLM",
+          "interestsPoi": "近苏州淀山湖",
+          "latitude": "31.144078",
+          "longitude": "121.0198385",
+          "mainPic": "https://img.alicdn.com/imgextra/i2/6000000001188/O1CN01QwaWbx1Ke9bn12pf9_!!6000000001188-0-hotel.jpg",
+          "name": "昆山淀山湖雅乐轩酒店",
+          "price": "¥407",
+          "rate": null,
+          "shId": "85921001",
+          "star": "高档型"
+        },
+        {
+          "address": "沪青平公路6888号东方绿舟5号门",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2017",
+          "detailUrl": "https://a.feizhu.com/1VSqRt",
+          "interestsPoi": "近东方绿舟",
+          "latitude": "31.111479",
+          "longitude": "121.01326",
+          "mainPic": "https://img.alicdn.com/imgextra/i3/O1CN01yuHC7d1j5gFSnR4ak_!!4611686018427384209-0-fliggy_content_upload_image.jpg",
+          "name": "上海东方绿舟度假村",
+          "price": "¥698",
+          "rate": null,
+          "shId": "10077506",
+          "star": "高档型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}

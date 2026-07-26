@@ -61,5 +61,5 @@ def load_project_config() -> dict[str, Any]:
 
 
 def ensure_data_directories() -> None:
-    for name in ("raw", "interim", "processed", "quarantine", "logs"):
+    for name in ("raw", "interim", "processed", "quarantine", "logs", "archive"):
         (DATA_DIR / name).mkdir(parents=True, exist_ok=True)

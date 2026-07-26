@@ -1,0 +1,244 @@
+{
+  "source": "amap",
+  "operation": "smoke_test",
+  "run_id": "test_amap_20260725T221307521933_02d185e6",
+  "collected_at": "2026-07-25T22:13:07+08:00",
+  "metadata": {
+    "keyword": "上海博物馆",
+    "city": "310000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "100",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B00157917M",
+        "pcode": "310000",
+        "keytag": "博物馆",
+        "type": "科教文化服务;博物馆;博物馆",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/c85f62de31fa215354b4afe15c8b23e9"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/6b1c45d09ba86c01bf61e5465a9c5285"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/f36e04004d90841916f9f486402658ac"
+          }
+        ],
+        "building": [],
+        "typecode": "140100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "黄浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63723500",
+        "id": "B001535BBC",
+        "tag": [],
+        "entr_location": "121.476108,31.227555",
+        "adcode": "310101",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "淮海路",
+        "childtype": "301",
+        "atag": [],
+        "name": "上海博物馆(人民广场馆)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010012_50303",
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一 全天关闭（节假日除外），周二至周日 09:00-17:00 最晚进入16:00，每日日场限流8000人，分时段预约。",
+          "rating": "4.7",
+          "open_time": "09:00-17:00"
+        },
+        "recommend": "3",
+        "discount_num": "0",
+        "gridcode": "4621637810",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 09:14:54",
+        "website": "www.shanghaimuseum.net",
+        "address": "人民大道201号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.475480,31.228231",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "博物馆",
+        "type": "科教文化服务;博物馆;博物馆",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0FFI2885X/comment/content_media_external_file_100001021_1764335838680_37939158.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0FFI2885X/comment/content_media_external_file_1000062015_ss__1766972696507_39640228.jpg"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/2c5581201f3a7b2d2471efb48e44b0c0"
+          }
+        ],
+        "building": [],
+        "typecode": "140100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "黄浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-23299999",
+        "id": "B0FFI2885X",
+        "tag": [],
+        "entr_location": "121.470703,31.231337",
+        "adcode": "310101",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "淮海路",
+        "childtype": [],
+        "atag": [],
+        "name": "上海市历史博物馆",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "全年 周二-周日 09:00-17:00开放 最晚进入16:00；全年 周一 全天不开放；元旦节,春节,清明节,劳动节,端午节,中秋节,国庆节 09:00-17:00开放 最晚进入16:00",
+          "rating": "4.7",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621637722",
+        "shopinfo": "0",
+        "alias": "上海革命历史博物馆",
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 21:53:40",
+        "website": [],
+        "address": "南京西路325号(人民广场地铁站11号口步行200米)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.470891,31.230594",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "博物馆",
+        "type": "科教文化服务;博物馆;博物馆",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/fb4720a4ed79a46e0000003288770356?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/54f94812aca7e3990000003288778011?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/6e29f152bb5069eb0000003141652503?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "140100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-20729999",
+        "id": "B0FFIFP90V",
+        "tag": [],
+        "entr_location": "121.540135,31.218988",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "上海博物馆(东馆)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "全年 周一, 周三-周日 10:00-18:00开放 最晚进入17:00；全年 周二 全天不开放；元旦节,春节,清明节,劳动节,端午节,中秋节,国庆节 10:00-18:00开放 最晚进入17:00",
+          "rating": "4.8",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621646310",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 09:01:37",
+        "website": [],
+        "address": "世纪大道1952号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.538745,31.219913",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

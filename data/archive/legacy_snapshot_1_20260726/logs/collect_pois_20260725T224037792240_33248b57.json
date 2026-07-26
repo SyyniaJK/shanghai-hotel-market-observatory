@@ -1,0 +1,13 @@
+{
+  "run_id": "collect_pois_20260725T224037792240_33248b57",
+  "operation": "collect-pois",
+  "started_at": "2026-07-25T22:40:37+08:00",
+  "finished_at": "2026-07-25T22:40:42+08:00",
+  "status": "success",
+  "success_count": 60,
+  "empty_count": 0,
+  "error_count": 0,
+  "retry_count": 0,
+  "duration_seconds": 4.521,
+  "error_message": null
+}

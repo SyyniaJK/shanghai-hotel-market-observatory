@@ -14,30 +14,39 @@ from .settings import DATA_DIR
 TABLE_FILES = {
     "attractions": "attractions.csv",
     "hotels": "hotels.csv",
+    "search_exposures": "search_exposures.csv",
     "search_observations": "search_observations.csv",
-    "search_changes": "search_changes.csv",
     "attraction_date_summary": "attraction_date_summary.csv",
+    "query_blocks": "query_blocks.csv",
 }
 EMPTY_COLUMNS = {
     "attractions": ["attraction_id", "attraction_name"],
     "hotels": ["hotel_id", "flyai_shid", "hotel_name"],
+    "search_exposures": [
+        "search_exposure_id",
+        "study_label",
+        "query_block",
+        "attraction_id",
+        "checkin_date",
+        "flyai_shid",
+    ],
     "search_observations": [
         "search_observation_id",
-        "snapshot_label",
+        "study_label",
         "attraction_id",
         "checkin_date",
         "flyai_shid",
-    ],
-    "search_changes": [
-        "attraction_id",
-        "checkin_date",
-        "flyai_shid",
-        "visibility_change",
     ],
     "attraction_date_summary": [
-        "snapshot_label",
+        "study_label",
         "attraction_id",
         "checkin_date",
+    ],
+    "query_blocks": [
+        "study_label",
+        "query_block",
+        "query_block_order",
+        "status",
     ],
     "collection_runs": [
         "run_id",
@@ -78,6 +87,7 @@ def _read_collection_runs() -> pd.DataFrame:
 
 
 def load_database(database_path: Path | None = None) -> dict[str, int | str]:
+    """Atomically rebuild the seven-table SQLite analytical database."""
     database_path = database_path or DATA_DIR / "shanghai_hotel_prices.sqlite"
     database_path.parent.mkdir(parents=True, exist_ok=True)
     temporary = database_path.with_name(f".{database_path.name}.tmp")
@@ -96,18 +106,35 @@ def load_database(database_path: Path | None = None) -> dict[str, int | str]:
                 frame.to_sql(table, connection, if_exists="replace", index=False)
             connection.executescript(
                 """
-                CREATE UNIQUE INDEX IF NOT EXISTS ux_attractions_id
+                CREATE UNIQUE INDEX ux_attractions_id
                     ON attractions(attraction_id);
-                CREATE UNIQUE INDEX IF NOT EXISTS ux_hotels_shid
+                CREATE UNIQUE INDEX ux_hotels_shid
                     ON hotels(flyai_shid);
-                CREATE UNIQUE INDEX IF NOT EXISTS ux_search_observation
-                    ON search_observations(
-                        snapshot_label, attraction_id, checkin_date, flyai_shid
+                CREATE UNIQUE INDEX ux_search_exposure
+                    ON search_exposures(
+                        study_label, query_block, attraction_id,
+                        checkin_date, flyai_shid
                     );
-                CREATE INDEX IF NOT EXISTS ix_search_observation_scene
-                    ON search_observations(attraction_id, checkin_date, snapshot_label);
-                CREATE INDEX IF NOT EXISTS ix_search_changes_scene
-                    ON search_changes(attraction_id, checkin_date, visibility_change);
+                CREATE UNIQUE INDEX ux_search_observation
+                    ON search_observations(
+                        study_label, attraction_id, checkin_date, flyai_shid
+                    );
+                CREATE UNIQUE INDEX ux_query_blocks
+                    ON query_blocks(study_label, query_block);
+                CREATE INDEX ix_search_exposure_scene
+                    ON search_exposures(
+                        study_label, attraction_id, checkin_date, query_block
+                    );
+                CREATE INDEX ix_search_observation_scene
+                    ON search_observations(
+                        study_label, attraction_id, checkin_date
+                    );
+                CREATE INDEX ix_search_observation_hotel
+                    ON search_observations(flyai_shid);
+                CREATE INDEX ix_attraction_date_summary_scene
+                    ON attraction_date_summary(
+                        study_label, attraction_id, checkin_date
+                    );
                 """
             )
             connection.commit()

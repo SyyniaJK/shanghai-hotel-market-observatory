@@ -45,6 +45,21 @@ def test_build_search_hotel_arguments_is_exact() -> None:
     ]
 
 
+def test_build_search_hotel_arguments_supports_sort_and_optional_stars() -> None:
+    arguments = build_search_hotel_arguments(
+        destination_name="上海",
+        poi_name="上海欢乐谷",
+        hotel_types="酒店",
+        sort="price_desc",
+        hotel_stars="4",
+        checkin_date="2099-10-01",
+        checkout_date="2099-10-02",
+    )
+
+    assert arguments[arguments.index("--sort") + 1] == "price_desc"
+    assert arguments[arguments.index("--hotel-stars") + 1] == "4"
+
+
 @pytest.mark.parametrize(
     ("raw", "expected"),
     [
@@ -273,7 +288,7 @@ def test_parameter_error_stops_without_retry(tmp_path: Path, monkeypatch) -> Non
     assert calls == 1
 
 
-def test_risk_control_error_stops_without_retry_and_explains_resume(
+def test_risk_control_is_exposed_to_orchestrator_without_client_retry(
     tmp_path: Path, monkeypatch
 ) -> None:
     bundle = (
@@ -304,7 +319,10 @@ def test_risk_control_error_stops_without_retry_and_explains_resume(
     monkeypatch.setattr(flyai.subprocess, "run", fake_run)
     client = FlyAIClient("key", project_root=tmp_path, node_executable="node")
 
-    with pytest.raises(FlyAIRiskControlError, match="不会自动重试.*相同快照标签"):
+    with pytest.raises(
+        FlyAIRiskControlError,
+        match="采集编排器将保存断点并按配置冷却后重试",
+    ):
         client.search_hotels(
             destination_name="上海",
             poi_name="外滩",

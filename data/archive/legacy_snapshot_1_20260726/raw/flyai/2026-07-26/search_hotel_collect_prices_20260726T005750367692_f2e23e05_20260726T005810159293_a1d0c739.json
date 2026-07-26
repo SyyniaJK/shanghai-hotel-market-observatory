@@ -1,0 +1,102 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_prices_20260726T005750367692_f2e23e05",
+  "collected_at": "2026-07-26T00:58:10+08:00",
+  "metadata": {
+    "attraction_id": "SH_BUND",
+    "attraction_name": "外滩-南京东路",
+    "checkin_date": "2026-08-06",
+    "checkout_date": "2026-08-07",
+    "snapshot_label": "snapshot_1"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "广秀路100号，近上海财经大学",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2015",
+          "detailUrl": "https://a.feizhu.com/1tRM9Z",
+          "interestsPoi": "近虹口足球场",
+          "latitude": "31.27973",
+          "longitude": "121.47964",
+          "mainPic": "https://img.alicdn.com/imgextra/i2/O1CN01A1AfwP1Ldz8TvnGhW_!!4611686018427381035-0-fliggy_content_upload_image.jpg",
+          "name": "上海博思大酒店",
+          "price": "¥439",
+          "rate": null,
+          "shId": "10098532",
+          "star": "舒适型"
+        },
+        {
+          "address": "上海杨浦区控江路2065号3楼",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2025-02-01",
+          "detailUrl": "https://a.feizhu.com/1v7hR2",
+          "interestsPoi": "近同济大学四平路校区",
+          "latitude": "31.271425",
+          "longitude": "121.507959",
+          "mainPic": "https://img.alicdn.com/imgextra/i3/6000000006018/O1CN01wbEbgf1uKIYu6wFdm_!!6000000006018-0-hotel.jpg",
+          "name": "上海闪点电竞酒店",
+          "price": "¥403",
+          "rate": null,
+          "shId": "84206004",
+          "star": "经济型"
+        },
+        {
+          "address": "上海徐汇区中山南二路1007号507室",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": null,
+          "detailUrl": "https://a.feizhu.com/12Pjgy",
+          "interestsPoi": "近上海体育场",
+          "latitude": "31.180701",
+          "longitude": "121.445766",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000002076/O1CN01xaoAg71RCrIunv7dU_!!6000000002076-0-hotel.jpg",
+          "name": "鹿町公寓(上海体育场店)",
+          "price": "¥1598",
+          "rate": null,
+          "shId": "84609014",
+          "star": " "
+        },
+        {
+          "address": "上海市浦东新区浦东大道1622号一，二，三层，1624-1636(双号)二，三层，1642-1652(双号)二，三层及1654-1662(双号)三层",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2026-03-20",
+          "detailUrl": "https://a.feizhu.com/3vy4nm",
+          "interestsPoi": "近民生路(地铁站)",
+          "latitude": "31.244428",
+          "longitude": "121.541868",
+          "mainPic": "https://img.alicdn.com/imgextra/i2/6000000008035/O1CN01rzA6B629E5XE27D85_!!6000000008035-0-hotel.jpg",
+          "name": "汉庭上海陆家嘴昌邑路地铁站酒店",
+          "price": "¥494",
+          "rate": null,
+          "shId": "90566051",
+          "star": "舒适型"
+        },
+        {
+          "address": "上海市闸北区闻喜路1039号。",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2005-01-01",
+          "detailUrl": "https://a.feizhu.com/0gcg1H",
+          "interestsPoi": "近彭浦新村(地铁站)",
+          "latitude": "31.307797",
+          "longitude": "121.445017",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000004745/O1CN01EN4bro1kvGRMbDitM_!!6000000004745-2-hotel.png",
+          "name": "上海好梦旅店",
+          "price": "¥183",
+          "rate": null,
+          "shId": "50305918",
+          "star": "经济型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}

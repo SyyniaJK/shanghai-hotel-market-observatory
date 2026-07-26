@@ -1,0 +1,13 @@
+{
+  "run_id": "test_flyai_20260726T120223520438_f72df9f1",
+  "operation": "test-flyai",
+  "started_at": "2026-07-26T12:02:23+08:00",
+  "finished_at": "2026-07-26T12:02:23+08:00",
+  "status": "failed",
+  "success_count": 0,
+  "empty_count": 0,
+  "error_count": 1,
+  "retry_count": 0,
+  "duration_seconds": 0.399,
+  "error_message": "飞猪AI服务端触发风控（HTTP 403）。采集编排器将保存断点并按配置冷却后重试。"
+}

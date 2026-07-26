@@ -1,0 +1,13 @@
+{
+  "run_id": "test_flyai_20260725T233426353128_7f9776b7",
+  "operation": "test-flyai",
+  "started_at": "2026-07-25T23:34:26+08:00",
+  "finished_at": "2026-07-25T23:34:33+08:00",
+  "status": "failed",
+  "success_count": 0,
+  "empty_count": 0,
+  "error_count": 1,
+  "retry_count": 2,
+  "duration_seconds": 7.042,
+  "error_message": "飞猪AI调用在重试后仍失败: 飞猪AI CLI退出码3221226505: oneyYuan\":null,\"decorationTime\":\"2026-02-06\",\"detailUrl\":\"https://a.feizhu.com/0g0miz\",\"interestsPoi\":\"近上海市六灶中学\",\"latitude\":\"31.114198\",\"longitude\":\"121.688558\",\"mainPic\":\"https://img.alicdn.com/imgextra/i4/6000000000584/O1CN01a8hnWK1GBWRbxl7Lv_!!6000000000584-2-hotel.png\",\"name\":\"上海尚朵酒店(国际旅游度假区店)\",\"price\":\"¥177\",\"rate\":null,\"shId\":\"50192981\",\"star\":\"经济型\"}]},\"message\":\"success\",\"status\":0,\"systemMessage\":null}\n\nAssertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\\win\\async.c, line 94"
+}

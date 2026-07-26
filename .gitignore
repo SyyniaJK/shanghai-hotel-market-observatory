@@ -5,14 +5,3 @@ __pycache__/
 *.py[cod]
 .env
 node_modules/
-data/raw/**
-data/interim/**
-data/processed/**
-data/quarantine/**
-data/logs/**
-data/*.sqlite
-!data/raw/.gitkeep
-!data/interim/.gitkeep
-!data/processed/.gitkeep
-!data/quarantine/.gitkeep
-!data/logs/.gitkeep

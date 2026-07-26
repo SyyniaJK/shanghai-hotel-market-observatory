@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-07-25T23:30:31+08:00",
+  "status": "needs_attention",
+  "counts": {
+    "attractions": 5,
+    "hotel_entities": 0,
+    "target_dates": 24,
+    "snapshots": 0,
+    "search_observations": 0,
+    "priced_observations": 0,
+    "search_changes": 0,
+    "formal_duplicates": 0,
+    "completed_query_contexts_by_snapshot": {}
+  },
+  "metrics": {
+    "snapshot_interval_hours": null,
+    "critical_field_completeness_percent": 0.0,
+    "price_visibility_percent": 0.0,
+    "forbidden_semantic_columns": []
+  },
+  "acceptance_criteria": {
+    "five_attractions": true,
+    "twenty_four_checkin_dates": true,
+    "two_snapshots": false,
+    "all_120_query_contexts_per_snapshot": false,
+    "snapshot_interval_between_22_and_26_hours": false,
+    "at_least_1000_search_observations": false,
+    "at_least_1000_priced_observations": false,
+    "critical_field_completeness_at_least_95_percent": false,
+    "formal_observation_duplicates_zero": true,
+    "all_checkin_dates_future_at_collection": false,
+    "no_room_inventory_or_checkout_semantic_columns": true
+  },
+  "interpretation": {
+    "price_basis": "flyai_search_display_price",
+    "top10_absence": "仅表示未进入本次Top 10，不能解释为售罄",
+    "payment_price": "展示价不代表结算价或最终支付价"
+  }
+}

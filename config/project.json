@@ -4,20 +4,64 @@
   "coordinate_system": "GCJ-02",
   "flyai_destination_name": "上海",
   "flyai_hotel_types": "酒店",
-  "flyai_sort": "distance_asc",
   "flyai_max_results_per_query": 10,
   "flyai_timeout_seconds": 60,
   "flyai_max_retries": 2,
-  "target_snapshot_count": 2,
-  "snapshot_interval_hours": 24,
-  "minimum_snapshot_interval_hours": 22,
-  "maximum_snapshot_interval_hours": 26,
+  "study_mode": "cross_section",
+  "default_study_label": "cross_section_2026_summer",
+  "target_priced_observations": 1500,
   "request_interval_seconds": 6.0,
   "request_batch_size": 10,
-  "request_batch_pause_seconds": 60.0,
+  "request_batch_pause_seconds": 30.0,
   "risk_control_cooldown_seconds": 1800.0,
   "currency": "CNY",
-  "snapshot_timezone": "Asia/Shanghai",
+  "query_blocks": [
+    {
+      "query_block": "sort_distance_asc",
+      "query_sort": "distance_asc",
+      "hotel_stars": ""
+    },
+    {
+      "query_block": "sort_rate_desc",
+      "query_sort": "rate_desc",
+      "hotel_stars": ""
+    },
+    {
+      "query_block": "sort_price_asc",
+      "query_sort": "price_asc",
+      "hotel_stars": ""
+    },
+    {
+      "query_block": "sort_price_desc",
+      "query_sort": "price_desc",
+      "hotel_stars": ""
+    },
+    {
+      "query_block": "sort_no_rank",
+      "query_sort": "no_rank",
+      "hotel_stars": ""
+    },
+    {
+      "query_block": "stars_1_2_distance_asc",
+      "query_sort": "distance_asc",
+      "hotel_stars": "1,2"
+    },
+    {
+      "query_block": "stars_3_distance_asc",
+      "query_sort": "distance_asc",
+      "hotel_stars": "3"
+    },
+    {
+      "query_block": "stars_4_distance_asc",
+      "query_sort": "distance_asc",
+      "hotel_stars": "4"
+    },
+    {
+      "query_block": "stars_5_distance_asc",
+      "query_sort": "distance_asc",
+      "hotel_stars": "5"
+    }
+  ],
   "attractions": [
     {
       "attraction_id": "SH_DISNEY",
@@ -43,6 +87,11 @@
       "attraction_id": "SH_HAICHANG",
       "name": "上海海昌海洋公园",
       "keyword": "上海海昌海洋公园"
+    },
+    {
+      "attraction_id": "SH_HAPPY_VALLEY",
+      "name": "上海欢乐谷",
+      "keyword": "上海欢乐谷"
     }
   ]
 }

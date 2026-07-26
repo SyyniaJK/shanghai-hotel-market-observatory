@@ -1,0 +1,13 @@
+{
+  "run_id": "collect_prices_20260726T012450153675_be2da78d",
+  "operation": "collect-prices",
+  "started_at": "2026-07-26T01:24:50+08:00",
+  "finished_at": "2026-07-26T01:27:53+08:00",
+  "status": "failed",
+  "success_count": 106,
+  "empty_count": 0,
+  "error_count": 1,
+  "retry_count": 0,
+  "duration_seconds": 183.094,
+  "error_message": ""
+}

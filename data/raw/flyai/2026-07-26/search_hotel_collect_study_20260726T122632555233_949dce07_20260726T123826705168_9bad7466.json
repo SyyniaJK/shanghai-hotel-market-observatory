@@ -1,0 +1,89 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_study_20260726T122632555233_949dce07",
+  "collected_at": "2026-07-26T12:38:26+08:00",
+  "metadata": {
+    "study_label": "cross_section_2026_summer",
+    "query_block": "sort_distance_asc",
+    "query_sort": "distance_asc",
+    "hotel_stars_filter": "",
+    "attraction_id": "SH_HAICHANG",
+    "attraction_name": "上海海昌海洋公园",
+    "checkin_date": "2026-09-27",
+    "checkout_date": "2026-09-28"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "上海浦东新区临港新片区泥城镇秋雨路557号, 中国",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2023-06-08",
+          "detailUrl": "https://a.feizhu.com/4TzSga",
+          "interestsPoi": "近泥城镇",
+          "latitude": "30.905135595765454",
+          "longitude": "121.81382313109593",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000004431/O1CN01QKjCU21ibS46HFeJA_!!6000000004431-2-hotel.png",
+          "name": "铂遇酒店(上海滴水湖临港宝龙广场店)",
+          "price": "¥235",
+          "rate": null,
+          "shId": "76944063",
+          "star": "经济型"
+        },
+        {
+          "address": "上海市浦东新区云端路1412号",
+          "brandName": "格林",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2023-03-01",
+          "detailUrl": "https://a.feizhu.com/2T3QqD",
+          "interestsPoi": "近临港万达广场(泥城店)",
+          "latitude": "30.889198986428823",
+          "longitude": "121.81728522423847",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000000542/O1CN01QmNySG1FsHlReNWQt_!!6000000000542-2-hotel.png",
+          "name": "格林豪泰上海浦东临港新城万达广场智选酒店",
+          "price": "¥294",
+          "rate": null,
+          "shId": "76054463",
+          "star": "经济型"
+        },
+        {
+          "address": "上海市浦东新区博盈路233号",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2024-08-27",
+          "detailUrl": "https://a.feizhu.com/0ue5sZ",
+          "interestsPoi": "近滨海森林公园",
+          "latitude": "30.951893",
+          "longitude": "121.924649",
+          "mainPic": "https://img.alicdn.com/imgextra/i2/6000000006874/O1CN019pNrAS20eLXy4mr3K_!!6000000006874-0-hotel.jpg",
+          "name": "上海临港东方明珠美居酒店",
+          "price": "¥450",
+          "rate": null,
+          "shId": "80696022",
+          "star": "高档型"
+        },
+        {
+          "address": "上海市浦东新区临港新片区杞青路688号",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2026-01-01",
+          "detailUrl": "https://a.feizhu.com/4Y0FSW",
+          "interestsPoi": "近上海海昌海洋公园",
+          "latitude": "30.914174",
+          "longitude": "121.907459",
+          "mainPic": "https://img.alicdn.com/imgextra/i3/6000000006951/O1CN01rxaB0c21DcCrUzaGl_!!6000000006951-0-hotel.jpg",
+          "name": "上海临港奕方酒店",
+          "price": "¥800",
+          "rate": null,
+          "shId": "90624002",
+          "star": "豪华型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}
