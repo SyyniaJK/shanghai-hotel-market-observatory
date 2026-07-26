@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:04+08:00",
+  "metadata": {
+    "flyai_shid": "10584696",
+    "keyword": "如家商旅(金标)-上海长风公园大渡河路地铁站店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "舒适型",
+        "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "酒店外观",
+            "url": "https://store.is.autonavi.com/showpic/b1c52e71e9387dc71327a9cdcf9f8492"
+          },
+          {
+            "provider": [],
+            "title": "封面",
+            "url": "https://store.is.autonavi.com/showpic/976905cdf09b7b74002563920b11be6a"
+          },
+          {
+            "provider": [],
+            "title": "家庭房",
+            "url": "https://store.is.autonavi.com/showpic/27d5acb5445e2a359e35033320dd8483"
+          }
+        ],
+        "building": [],
+        "typecode": "100105",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "普陀区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-52839800",
+        "id": "B0HU2KQDCL",
+        "tag": [],
+        "entr_location": "121.392069,31.231981",
+        "adcode": "310107",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "金沙江路",
+        "childtype": [],
+        "atag": [],
+        "name": "如家商旅酒店(上海长风公园大渡河路地铁站店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.4",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621637121",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:43:52",
+        "website": [],
+        "address": "中江路823号(13号线大渡河路站4号出口步行50米(长风公园地区)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.391667,31.231989",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

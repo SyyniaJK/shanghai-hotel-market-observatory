@@ -1,0 +1,85 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:20+08:00",
+  "metadata": {
+    "flyai_shid": "76054463",
+    "address": "上海市浦东新区云端路1412号 格林豪泰上海浦东临港新城万达广场智选酒店",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "3",
+    "geocodes": [
+      {
+        "formatted_address": "上海市浦东新区云端路1412弄浦东镇临港",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": "1412弄",
+        "number": [],
+        "location": "121.813135,30.898426",
+        "level": "兴趣点"
+      },
+      {
+        "formatted_address": "上海市浦东新区浦东镇南汇新城镇万达广场(上海周浦店)",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": [],
+        "number": [],
+        "location": "121.569542,31.114507",
+        "level": "兴趣点"
+      },
+      {
+        "formatted_address": "上海市浦东新区浦东镇临港新城镇",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": [],
+        "number": [],
+        "location": "121.894931,30.879422",
+        "level": "乡镇"
+      }
+    ]
+  }
+}

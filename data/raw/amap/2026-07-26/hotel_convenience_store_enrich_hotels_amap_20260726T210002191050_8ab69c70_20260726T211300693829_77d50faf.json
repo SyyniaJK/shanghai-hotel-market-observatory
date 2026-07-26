@@ -1,0 +1,90 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:13:00+08:00",
+  "metadata": {
+    "flyai_shid": "83584635",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0JK77RI9O",
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/133c4a10d2c70ec1c9a053695cecf2d0"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0L25BC1EE",
+        "tag": [],
+        "entr_location": "121.808479,30.890753",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": "320",
+        "atag": [],
+        "name": "美宜佳(LIN舍店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "346",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 09:00-21:00",
+          "rating": "4.0",
+          "open_time": "09:00-21:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621266422",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-03 12:03:55",
+        "website": [],
+        "address": "鸿音路2555号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.808475,30.890575",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

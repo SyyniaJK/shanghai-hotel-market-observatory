@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:21+08:00",
+  "metadata": {
+    "flyai_shid": "76267020",
+    "keyword": "柏曼酒店上海临港新城万达店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "快捷酒店",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "photos": [
+          {
+            "provider": [],
+            "title": "酒店外观",
+            "url": "https://store.is.autonavi.com/showpic/554e6b696e892703f9bf062874ae997b"
+          },
+          {
+            "provider": [],
+            "title": "外观",
+            "url": "https://store.is.autonavi.com/showpic/301d22e9be954c6dae928da9163f30f9"
+          },
+          {
+            "provider": [],
+            "title": "商务双床房",
+            "url": "https://store.is.autonavi.com/showpic/f8d34890fa6f3fa0cd0f8a6f59c6bb1a"
+          }
+        ],
+        "building": [],
+        "typecode": "100000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "19921614443",
+        "id": "B0J2477PX1",
+        "tag": [],
+        "entr_location": "121.81758,30.889062",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": [],
+        "atag": [],
+        "name": "柏曼酒店(上海滴水湖临港万达广场店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.8",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621266521",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:53:02",
+        "website": [],
+        "address": "云端路1422-1424号1楼",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.817692,30.889129",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

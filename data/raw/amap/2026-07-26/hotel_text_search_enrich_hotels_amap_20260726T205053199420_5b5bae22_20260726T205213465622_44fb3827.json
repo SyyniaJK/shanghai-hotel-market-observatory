@@ -1,0 +1,185 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:13+08:00",
+  "metadata": {
+    "flyai_shid": "71545410",
+    "keyword": "美时·度假酒店(上海国际旅游度假区店)",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "2",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "高档型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/1b2461a8008526d36ed5ed3bcfad9728"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/41fdef163425feeefa4fd0e033d4227b"
+          },
+          {
+            "provider": [],
+            "title": "晨曦·舒适双床房",
+            "url": "https://store.is.autonavi.com/showpic/fcca56d362778df39ba948689742e62f"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-58255508",
+        "id": "B0FFM1LG4X",
+        "tag": [],
+        "entr_location": "121.710513,31.109366",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "美时·海派风情酒店(上海国际旅游度假区店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.8",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621553602",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 10:16:17",
+        "website": [],
+        "address": "崇溪路111弄A3栋",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.710866,31.109116",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "高档型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/683d5719a7ad8a179ec36c3a7954b9fb"
+          },
+          {
+            "provider": [],
+            "title": "外观",
+            "url": "https://store.is.autonavi.com/showpic/eec890a1a19af699e0f98cc4e98792ca"
+          },
+          {
+            "provider": [],
+            "title": "童玩亲子房",
+            "url": "https://store.is.autonavi.com/showpic/eeb420c1ccec4d6e58f707aa7448ca16"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-58160506;021-58160606;18721833359",
+        "id": "B0G3HD4XEN",
+        "tag": [],
+        "entr_location": "121.71069,31.109395",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "美时·度假酒店(上海国际旅游度假区店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.6",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621553602",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 15:33:06",
+        "website": [],
+        "address": "崇溪路111弄绿都绣云里A2栋",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.710879,31.109099",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

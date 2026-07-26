@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search_relaxed",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:45+08:00",
+  "metadata": {
+    "flyai_shid": "51311699",
+    "keyword": "昆山悦晨宾馆",
+    "city": "310000",
+    "citylimit": false,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "320000",
+        "keytag": "经济型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "客房",
+            "url": "https://store.is.autonavi.com/showpic/57266b2e11057bb5eab7967fe0fbce63"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/7aaeae54a091a2fb7ac0d9d078009d37"
+          },
+          {
+            "provider": [],
+            "title": "标准间",
+            "url": "https://store.is.autonavi.com/showpic/0db72fbb7330976b0c0a0ba6c62daeee"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "0512",
+        "adname": "昆山市",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "0512-57483683;18913679933",
+        "id": "B0FFG6G157",
+        "tag": [],
+        "entr_location": "121.038188,31.181834",
+        "adcode": "320583",
+        "pname": "江苏省",
+        "biz_type": "hotel",
+        "cityname": "苏州市",
+        "postcode": [],
+        "business_area": "淀山湖镇",
+        "childtype": [],
+        "atag": [],
+        "name": "昆山悦晨宾馆",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.5",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621601320",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 05:11:59",
+        "website": [],
+        "address": "淀山湖镇淀兴路588号富贵广场1层",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.038357,31.181765",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

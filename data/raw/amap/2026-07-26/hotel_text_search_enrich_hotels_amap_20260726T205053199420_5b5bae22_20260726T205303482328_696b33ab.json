@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:53:03+08:00",
+  "metadata": {
+    "flyai_shid": "89361391",
+    "keyword": "毅雨商务酒店(上海临港新城南芦公路店)",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "酒店外观",
+            "url": "https://store.is.autonavi.com/showpic/b00dcfa62edf66f2d5010fe0e7d7f35f"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/694bcaead35488936b36d8ab449e0ac1"
+          },
+          {
+            "provider": [],
+            "title": "标准间",
+            "url": "https://store.is.autonavi.com/showpic/62486939140a3b4e2cccace911ff1300"
+          }
+        ],
+        "building": [],
+        "typecode": "100105",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-20963998",
+        "id": "B0FFGX20T0",
+        "tag": [],
+        "entr_location": "121.823736,30.905499",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": [],
+        "atag": [],
+        "name": "毅雨商务酒店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F014015_10548",
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.2",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621268522",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:29:22",
+        "website": [],
+        "address": "浦东新区泥城镇南芦公路1773号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.823721,30.905630",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

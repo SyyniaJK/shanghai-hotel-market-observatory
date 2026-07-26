@@ -2,6 +2,44 @@
   "city_name": "上海",
   "amap_adcode": "310000",
   "coordinate_system": "GCJ-02",
+  "amap_enrichment": {
+    "default_city": "310000",
+    "city_hints": {
+      "江苏省": "320000",
+      "昆山市": "320500",
+      "苏州市": "320500",
+      "太仓市": "320500"
+    },
+    "hotel_type": "100000",
+    "restaurant_type": "050000",
+    "convenience_store_type": "060200",
+    "metro_type": "150500",
+    "hotel_radius_m": 1000,
+    "restaurant_radius_m": 500,
+    "convenience_store_radius_m": 500,
+    "metro_count_radius_m": 1000,
+    "metro_max_search_radius_m": 5000,
+    "metro_search_radii_m": [
+      1000,
+      3000,
+      5000
+    ],
+    "around_max_records": 200,
+    "hotel_match_candidate_limit": 20,
+    "request_interval_seconds": 0.25,
+    "match_high_threshold": 0.8,
+    "match_medium_threshold": 0.62,
+    "match_high_name_threshold": 0.8,
+    "match_medium_name_threshold": 0.55,
+    "acceptable_geocode_levels": [
+      "兴趣点",
+      "门牌号",
+      "道路",
+      "住宅区",
+      "商务大厦",
+      "楼号"
+    ]
+  },
   "flyai_destination_name": "上海",
   "flyai_hotel_types": "酒店",
   "flyai_max_results_per_query": 10,

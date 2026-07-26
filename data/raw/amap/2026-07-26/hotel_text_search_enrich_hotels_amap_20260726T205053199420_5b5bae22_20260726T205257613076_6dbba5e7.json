@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:57+08:00",
+  "metadata": {
+    "flyai_shid": "88622178",
+    "keyword": "贝壳上海市浦东新区迪士尼康桥地铁站酒店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/7f3898572a35bd098eccc1f8be38f058"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/70db9676062eda7d36a267df5570c0c8"
+          },
+          {
+            "provider": [],
+            "title": "高级双床房",
+            "url": "https://store.is.autonavi.com/showpic/37658369ea418828169a5207b54138f2"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0LBLLI5VI",
+        "tag": [],
+        "entr_location": "121.575194,31.128383",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "康桥",
+        "childtype": [],
+        "atag": [],
+        "name": "贝壳酒店(上海市浦东新区迪士尼康桥地铁站店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.8",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621545610",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:28:54",
+        "website": [],
+        "address": "康桥镇康沈路1011号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.575297,31.128418",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

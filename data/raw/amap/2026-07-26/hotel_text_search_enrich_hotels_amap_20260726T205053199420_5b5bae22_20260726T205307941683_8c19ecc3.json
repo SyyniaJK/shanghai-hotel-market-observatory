@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:53:07+08:00",
+  "metadata": {
+    "flyai_shid": "90258142",
+    "keyword": "滴水湖雅悦酒店（上海老芦公路店）",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "度假酒店",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/b09786398f738a64367b7484d7a1b5fe"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/ac06c664811e5d1cf16d438f67e38cd5"
+          },
+          {
+            "provider": [],
+            "title": "豪华大床房",
+            "url": "https://store.is.autonavi.com/showpic/c761a7f418c7df0a760a6820f5715f9c"
+          }
+        ],
+        "building": [],
+        "typecode": "100000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "18321413963",
+        "id": "B0MGFD4DEP",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": [],
+        "atag": [],
+        "name": "滴水湖雅悦酒店(上海老芦公路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.8",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621367900",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:56:36",
+        "website": [],
+        "address": "老芦公路848弄3楼",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.866325,30.976225",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

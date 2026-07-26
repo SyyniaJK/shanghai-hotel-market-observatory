@@ -137,6 +137,47 @@ def load_database(database_path: Path | None = None) -> dict[str, int | str]:
                     );
                 """
             )
+            hotel_columns = {
+                str(row[1])
+                for row in connection.execute("PRAGMA table_info(hotels)")
+            }
+            observation_columns = {
+                str(row[1])
+                for row in connection.execute(
+                    "PRAGMA table_info(search_observations)"
+                )
+            }
+            if "amap_hotel_poi_id" in hotel_columns:
+                connection.execute(
+                    "CREATE INDEX ix_hotels_amap_poi "
+                    "ON hotels(amap_hotel_poi_id)"
+                )
+            if "business_area" in hotel_columns:
+                connection.execute(
+                    "CREATE INDEX ix_hotels_business_area "
+                    "ON hotels(business_area)"
+                )
+            if "attraction_distance_km" in observation_columns:
+                connection.execute(
+                    "CREATE INDEX ix_search_observation_attraction_distance "
+                    "ON search_observations(attraction_distance_km)"
+                )
+            database_counts = {
+                table: int(
+                    connection.execute(
+                        f'SELECT COUNT(*) FROM "{table}"'
+                    ).fetchone()[0]
+                )
+                for table in tables
+            }
+            expected_counts = {
+                table: len(frame) for table, frame in tables.items()
+            }
+            if database_counts != expected_counts:
+                raise RuntimeError(
+                    "SQLite加载后行数与CSV/运行日志不一致："
+                    f"expected={expected_counts}, actual={database_counts}"
+                )
             connection.commit()
         finally:
             connection.close()
@@ -151,4 +192,5 @@ def load_database(database_path: Path | None = None) -> dict[str, int | str]:
     }
     result["database_tables"] = len(tables)
     result["database_path"] = str(database_path)
+    result["database_validation_passed"] = True
     return result

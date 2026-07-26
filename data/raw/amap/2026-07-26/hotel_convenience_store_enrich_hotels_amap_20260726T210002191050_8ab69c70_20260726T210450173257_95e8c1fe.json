@@ -1,0 +1,172 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:04:50+08:00",
+  "metadata": {
+    "flyai_shid": "50258198",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "2",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "白酒",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/dac5e32bb752101d0eed57a8f7bf2bbb"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/3fb6b39323a7846021de7fe123c48eee"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/0fb4bc54a07fb6d44713e4122b10b219"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0HUZYJKGS",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "贝昊烟酒店(万家新天地综合商业区店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "22",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 07:00-22:30",
+          "rating": "4.1",
+          "open_time": "07:00-22:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621653301",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-12 17:51:54",
+        "website": [],
+        "address": "川沙新镇德川路377号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.669815,31.191970",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/c037a6bdb559cea5a036ab294999125b"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/4ea35f5c29b7797f2686eae280d84ec4"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/4b9165354a1e8da21b515f18da4ce1de"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13918654236",
+        "id": "B00157HKRV",
+        "tag": [],
+        "entr_location": "121.670122,31.192895",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "惠云便利店(万家新天地综合商业区店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010014_60705",
+        "distance": "77",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 07:00-24:00",
+          "rating": "3.9",
+          "open_time": "07:00-24:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621653301",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-13 13:57:09",
+        "website": [],
+        "address": "荣川路160号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.670148,31.192812",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

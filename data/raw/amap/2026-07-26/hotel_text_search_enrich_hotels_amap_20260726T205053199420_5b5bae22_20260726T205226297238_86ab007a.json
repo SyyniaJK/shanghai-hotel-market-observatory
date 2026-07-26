@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:26+08:00",
+  "metadata": {
+    "flyai_shid": "76716063",
+    "keyword": "创电竞Lite酒店（上海青浦万达茂店）",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "photos": [
+          {
+            "provider": [],
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/349890522116a6dcacadf7cf48a15e59"
+          },
+          {
+            "provider": [],
+            "title": "臻享上分·高级电竞双床房",
+            "url": "https://store.is.autonavi.com/showpic/1c7e79f1de9297ba5ce22d8e330552d2"
+          },
+          {
+            "provider": [],
+            "title": "臻享上分·电竞双人房【i7+32G+4060Ti显卡+赛用170HZ显示器】",
+            "url": "https://store.is.autonavi.com/showpic/cd921987e54f0671712378d7d53200eb"
+          }
+        ],
+        "building": [],
+        "typecode": "100000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0JKA4JH8T",
+        "tag": [],
+        "entr_location": "121.079883,31.136250",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "创电竞Lite酒店(上海青浦万达茂店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.7",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621506611",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 03:42:39",
+        "website": [],
+        "address": "青泰路与大盈浦路交叉口西北80米",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.079967,31.136172",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

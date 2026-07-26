@@ -1,0 +1,312 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:00:36+08:00",
+  "metadata": {
+    "flyai_shid": "10077524",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "4",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFFFKZ76",
+        "pcode": "310000",
+        "keytag": "咖啡",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/7b0db620ddccbe9ff42ce59100617216?operate=original?operate=original?operate=original?operate=original"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/f2baa29b3d38fbba0000002888600349?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/1dbfd725f65611e10000002888596277?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "18918932659",
+        "id": "B0LUP5YWY3",
+        "tag": "杨枝甘露,生椰拿铁",
+        "entr_location": [],
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "富绅国际",
+        "childtype": "202",
+        "atag": "杨枝甘露,生椰拿铁",
+        "name": "库迪咖啡(富绅商业中心店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "192",
+        "importance": [],
+        "biz_ext": {
+          "cost": "9.00",
+          "opentime2": "周一至周日 07:00-20:00",
+          "rating": "4.1",
+          "open_time": "07:00-20:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518100",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-16 16:23:38",
+        "website": [],
+        "address": "公园东路1289号富绅商业中心1层18A19号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.137699,31.152380",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/2bacf9a482d265020000002977934985?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0JKDS5U2L/comment/a0541852-3df2-4497-8a6e-3c2d921c7bda.png"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/23395112d1b9c52c5ca991dc92434d1f"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "17701836503",
+        "id": "B0JKDS5U2L",
+        "tag": [],
+        "entr_location": "121.137584,31.153859",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "富绅国际",
+        "childtype": [],
+        "atag": [],
+        "name": "全家便利店(复旦大学附属中山医院青浦分院店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "346",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:00-19:00",
+          "rating": "4.1",
+          "open_time": "06:00-19:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518110",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-02 13:33:08",
+        "website": [],
+        "address": "公园东路1158号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.137744,31.153842",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/595ec0ce5f0ee9fddf0904c2912531fb"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0LKVL6HXN",
+        "tag": [],
+        "entr_location": "121.137144,31.154756",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "云湖便民商店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "425",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": "2.9",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518110",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-03-30 20:07:54",
+        "website": [],
+        "address": "公园东路与华浦路交叉口东北160米",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.137525,31.154525",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B001556Z87",
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/ca5a1135196fec61d60318f6a7aee1b1"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/a8dcef95aa92c8c3723857e23af1474d"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/58e564da431c702de24762c17dad8dc8"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13524003373",
+        "id": "B0J3ULV1IA",
+        "tag": [],
+        "entr_location": "121.135716,31.154327",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "320",
+        "atag": [],
+        "name": "超选便利店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "488",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 08:00-23:00",
+          "rating": "3.9",
+          "open_time": "08:00-23:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518012",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-11 12:36:37",
+        "website": [],
+        "address": "公园东路1688弄24号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.135795,31.154520",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

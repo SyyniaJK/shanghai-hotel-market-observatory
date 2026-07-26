@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:03+08:00",
+  "metadata": {
+    "flyai_shid": "61129213",
+    "keyword": "上海九亭虹桥国展希尔顿欢朋酒店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "高档型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "封面图",
+            "url": "https://store.is.autonavi.com/showpic/d6eaa29fb051594858a162b037a236c0"
+          },
+          {
+            "provider": [],
+            "title": "外观",
+            "url": "https://store.is.autonavi.com/showpic/42c0d920282f85c54b4ae4eed12223e5"
+          },
+          {
+            "provider": [],
+            "title": "豪华双床房",
+            "url": "https://store.is.autonavi.com/showpic/64c8f2735c26af2716d6f62df450e70f"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-64828888",
+        "id": "B0FFKPXH21",
+        "tag": [],
+        "entr_location": "121.303199,31.132139",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "九亭",
+        "childtype": [],
+        "atag": [],
+        "name": "上海九亭虹桥国展希尔顿欢朋酒店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.8",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621525420",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 05:52:04",
+        "website": [],
+        "address": "九亭镇九泾路18号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.302917,31.132347",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

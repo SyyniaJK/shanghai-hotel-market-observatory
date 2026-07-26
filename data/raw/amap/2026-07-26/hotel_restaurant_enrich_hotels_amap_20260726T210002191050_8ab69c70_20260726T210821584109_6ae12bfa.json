@@ -1,0 +1,161 @@
+{
+  "source": "amap",
+  "operation": "hotel_restaurant",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:08:21+08:00",
+  "metadata": {
+    "flyai_shid": "57138095",
+    "radius_m": 500,
+    "types": "050000",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "33",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "小吃快餐",
+        "type": "餐饮服务;餐饮相关场所;餐饮相关",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0FFKY86DQ/comment/content_media_external_file_338_1765766246407_07191099.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0FFKY86DQ/comment/content_media_external_file_338_1765766246406_66479899.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/f53a244b4b01bf8566c52a267dc288b9"
+          }
+        ],
+        "building": [],
+        "typecode": "050000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "15801860930",
+        "id": "B0FFKY86DQ",
+        "tag": "烤猪蹄,小酥肉,炸串,臭豆腐",
+        "entr_location": "121.155465,31.16196",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": "烤猪蹄,小酥肉,炸串,臭豆腐",
+        "name": "黑色经典长沙臭豆腐(青浦宝龙广场店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "497",
+        "importance": [],
+        "biz_ext": {
+          "cost": "19.00",
+          "opentime2": "周一至周日 07:00-22:00",
+          "rating": "3.7",
+          "open_time": "07:00-22:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621519211",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-19 14:22:08",
+        "website": [],
+        "address": "赵巷镇崧雅路158弄47号(汇金路地铁站1号口步行330米)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.155153,31.162019",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "小吃快餐",
+        "type": "餐饮服务;中餐厅;中餐厅",
+        "photos": [],
+        "building": [],
+        "typecode": "050100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0LDUCHEW9",
+        "tag": "鸡汤饭",
+        "entr_location": "121.15531366623368,31.162015554065224",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": "鸡汤饭",
+        "name": "文昌松茸鸡汤饭(宝龙店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "498",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": "1.5",
+          "open_time": [],
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621519211",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-27 08:11:35",
+        "website": [],
+        "address": "崧泉路与盈港东路交叉口西北80米",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.155125,31.162025",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

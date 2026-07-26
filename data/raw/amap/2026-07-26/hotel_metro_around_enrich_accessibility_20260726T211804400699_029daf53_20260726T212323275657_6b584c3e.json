@@ -1,0 +1,246 @@
+{
+  "source": "amap",
+  "operation": "hotel_metro_around",
+  "run_id": "enrich_accessibility_20260726T211804400699_029daf53",
+  "collected_at": "2026-07-26T21:23:23+08:00",
+  "metadata": {
+    "flyai_shid": "90258142",
+    "radius_m": 3000,
+    "types": "150500",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "3",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "BV10027135",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016611/comment/ef9721dbe1ba98aceef8c9b0859ba5b4_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016611/comment/550080C3_5ABA_404A_A9A4_E0546FEE6E11_L0_001_1206_1879_1742805690606_94027482.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016611/comment/b2550eb00547a5ff5f186dc7d7de97e8_2048_2048_80.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188",
+        "id": "BX10016611",
+        "tag": [],
+        "entr_location": "121.851597,30.958957",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "书院地铁站1号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "2370",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621365800",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:04:50",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.850811,30.959600",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "地铁站",
+        "type": "交通设施服务;地铁站;地铁站",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/b0fb099d88f1025048410dd4eb7241ab"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10027135/comment/7969CE78_662D_45B1_8485_A9342E117326_L0_001_1147_88_1748615352328_03840898.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BV10027135/comment/content_media_external_file_100012038_1768436297572_83533454.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150500",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188",
+        "id": "BV10027135",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "书院(地铁站)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "2416",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621365800",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-24 07:05:19",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.850520,30.959264",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "BV10027135",
+        "pcode": "310000",
+        "keytag": "地铁站出入口",
+        "type": "交通设施服务;地铁站;出入口",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/a7bb8ff4c2aeb700c114d0667a74613a"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016610/comment/content_media_external_file_870_ss__1765468950535_82267241.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/BX10016610/comment/ea28a67919d5f687892a7827cf4cdd1f_2048_2048_80.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "150501",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-63189188",
+        "id": "BX10016610",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "107",
+        "atag": [],
+        "name": "书院地铁站2号口",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "2456",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": [],
+          "rating": [],
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621365800",
+        "shopinfo": "2",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-23 11:04:49",
+        "website": [],
+        "address": "16号线",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.850399,30.958897",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

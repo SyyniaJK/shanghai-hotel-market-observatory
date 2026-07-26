@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:44+08:00",
+  "metadata": {
+    "flyai_shid": "84609014",
+    "keyword": "鹿町公寓(上海体育场店)",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B001550C9E",
+        "pcode": "310000",
+        "keytag": "民宿",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "photos": [
+          {
+            "provider": [],
+            "title": "客房",
+            "url": "https://store.is.autonavi.com/showpic/c5746a72bdc5d0e30ecd3b716360c012"
+          },
+          {
+            "provider": [],
+            "title": "清新舒适投影大床房",
+            "url": "https://store.is.autonavi.com/showpic/e1be4b3d42559e411a647c807f03a12f"
+          },
+          {
+            "provider": [],
+            "title": "中古豪华大床房",
+            "url": "https://store.is.autonavi.com/showpic/a6511c13a816e0e008d7ea6d8ddb02ac"
+          }
+        ],
+        "building": [],
+        "typecode": "100000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "徐汇区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "17621856019",
+        "id": "B0L6FZAILH",
+        "tag": [],
+        "entr_location": "121.445577,31.180579",
+        "adcode": "310104",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "龙华",
+        "childtype": "202",
+        "atag": [],
+        "name": "鹿町公寓(上海体育场店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.2",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621631521",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:55:27",
+        "website": [],
+        "address": "枫林路街道中山南二路1007号中煌大厦507室",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.445766,31.180701",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

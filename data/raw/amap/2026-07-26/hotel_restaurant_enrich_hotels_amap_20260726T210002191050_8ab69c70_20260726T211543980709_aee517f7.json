@@ -1,0 +1,316 @@
+{
+  "source": "amap",
+  "operation": "hotel_restaurant",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:15:43+08:00",
+  "metadata": {
+    "flyai_shid": "88887450",
+    "radius_m": 500,
+    "types": "050000",
+    "page": 9
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "209",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFGAOM8Z",
+        "pcode": "310000",
+        "keytag": "小吃快餐",
+        "type": "餐饮服务;快餐厅;快餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0FFKIZYWP/comment/177081522536_1770815226252_92951618.jpg"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/35fbe5c71c5622b9b6ddeda013e3ebe9"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/e2c893bf8e0c892742030516aca9a6f1"
+          }
+        ],
+        "building": [],
+        "typecode": "050300",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-88888888",
+        "id": "B0FFKIZYWP",
+        "tag": "拉面,玉米,面点,炒饭,鸡翅",
+        "entr_location": [],
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "202",
+        "atag": "拉面,玉米,面点,炒饭,鸡翅",
+        "name": "味千拉面(青浦万达店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "270",
+        "importance": [],
+        "biz_ext": {
+          "cost": "40.00",
+          "opentime2": "周一至周日 10:00-22:00",
+          "rating": "4.1",
+          "open_time": "10:00-22:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621505621",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-02 20:27:33",
+        "website": [],
+        "address": "市淀山湖大道851号4楼A4017",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.082175,31.133125",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0FFMDRQB7",
+        "pcode": "310000",
+        "keytag": "中餐",
+        "type": "餐饮服务;中餐厅;中餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/9b25d7be665c64c30fdd973689deb296"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/8886c6985e748612c160de19e5c51cfe"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/f89648f7e9ae0d3bcd0a98154bee993b"
+          }
+        ],
+        "building": [],
+        "typecode": "050100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0MGCCF4JR",
+        "tag": [],
+        "entr_location": "121.083006,31.134428",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "202",
+        "atag": [],
+        "name": "椒锅锅",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "273",
+        "importance": [],
+        "biz_ext": {
+          "cost": "50.00",
+          "opentime2": [],
+          "rating": "3.7",
+          "open_time": [],
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621506601",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-15 17:10:46",
+        "website": [],
+        "address": "淀山湖大道881号万达茂负一楼(地铁口)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.083133,31.134253",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "东北菜",
+        "type": "餐饮服务;中餐厅;东北菜",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/865c7ed0241f52f10000002370268742?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/c0c9537d97d3299a0db65e9a632442e5"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/94ec470ac4d36d28d9510e7997c5c827"
+          }
+        ],
+        "building": [],
+        "typecode": "050113",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-69792708",
+        "id": "B0FFLDBEAV",
+        "tag": "双人餐,锅包肉,韭菜盒子,地三鲜,小鸡炖蘑菇,锅包肉",
+        "entr_location": "121.082843,31.133441",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": "双人餐,锅包肉,韭菜盒子,地三鲜,小鸡炖蘑菇,锅包肉",
+        "name": "东北灶(青浦万达店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "273",
+        "importance": [],
+        "biz_ext": {
+          "cost": "100.00",
+          "opentime2": "周一至周日 10:00-22:30",
+          "rating": "4.4",
+          "open_time": "10:00-22:30",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621506601",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 15:12:49",
+        "website": [],
+        "address": "淀山湖大道899弄1号B区4021A、4021B",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.082826,31.133702",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "茶点",
+        "type": "餐饮服务;餐饮相关场所;餐饮相关",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/1ce90532b86737083705ef251d6a2ec5"
+          }
+        ],
+        "building": [],
+        "typecode": "050000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0MAFASP3C",
+        "tag": "单人餐",
+        "entr_location": [],
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": "单人餐",
+        "name": "叽咕麻糍手作(青浦万达茂店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "273",
+        "importance": [],
+        "biz_ext": {
+          "cost": "26.00",
+          "opentime2": "周一至周日 09:00-22:00",
+          "rating": "3.9",
+          "open_time": "09:00-22:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621506601",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 10:06:54",
+        "website": [],
+        "address": "淀山湖大道890弄16号地下一层-1-011-3室(万达茂茂蜜集市德克士旁边)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.083154,31.134292",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

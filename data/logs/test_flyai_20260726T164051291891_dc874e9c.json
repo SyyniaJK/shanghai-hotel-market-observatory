@@ -1,0 +1,13 @@
+{
+  "run_id": "test_flyai_20260726T164051291891_dc874e9c",
+  "operation": "test-flyai",
+  "started_at": "2026-07-26T16:40:51+08:00",
+  "finished_at": "2026-07-26T16:40:53+08:00",
+  "status": "success",
+  "success_count": 8,
+  "empty_count": 0,
+  "error_count": 0,
+  "retry_count": 0,
+  "duration_seconds": 1.951,
+  "error_message": null
+}

@@ -1,0 +1,265 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:45+08:00",
+  "metadata": {
+    "flyai_shid": "84993003",
+    "keyword": "兴都酒店（上海松江北站店）",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "3",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "舒适型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/51dfad602cdb87cab8d11d6a342c3a3b"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/1c51363db8af1c379ab525259fb39636"
+          },
+          {
+            "provider": [],
+            "title": "270度观景棋牌套房",
+            "url": "https://store.is.autonavi.com/showpic/645305eba9b87749f97fdb5402611f54"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-37029666;15000499957",
+        "id": "B0L6LCBZU7",
+        "tag": [],
+        "entr_location": "121.243770,31.015382",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中山",
+        "childtype": [],
+        "atag": [],
+        "name": "兴都酒店(上海松江体育中心地铁站店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.8",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621411921",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 17:13:14",
+        "website": [],
+        "address": "沪松路13号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.243684,31.015396",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "舒适型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "客房",
+            "url": "https://store.is.autonavi.com/showpic/0da39f2ab6c1c7364d2a79379922f0e6"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/2b99ab705ff7eb3a280ffed749b172c0"
+          },
+          {
+            "provider": [],
+            "title": "豪华大床房B",
+            "url": "https://store.is.autonavi.com/showpic/2263ab820d6c1af1e2b28a6cedf89757"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "崇明区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-31779988;021-31781251;021-31779988,1",
+        "id": "B0FFI65E4E",
+        "tag": [],
+        "entr_location": "121.410523,31.643078",
+        "adcode": "310151",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "城桥",
+        "childtype": [],
+        "atag": [],
+        "name": "上海星都市花园酒店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.1",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4721337202",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:30:29",
+        "website": [],
+        "address": "高岛路1297号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.410824,31.643082",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0015371DA",
+        "pcode": "310000",
+        "keytag": "民宿",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/af4e3ee324b2874163daa0fb28aeeb53"
+          },
+          {
+            "provider": [],
+            "title": "怡居高级大床房",
+            "url": "https://store.is.autonavi.com/showpic/2dab9290290a7c52970a960e9151fdc0"
+          },
+          {
+            "provider": [],
+            "title": "怡居家庭房",
+            "url": "https://store.is.autonavi.com/showpic/fe3c7ebc2dbab6c1d9a5683e7782adf8"
+          }
+        ],
+        "building": [],
+        "typecode": "100000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "徐汇区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13061908088;+861056320612,52670164",
+        "id": "B0J0150D5P",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310104",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "龙华",
+        "childtype": "202",
+        "atag": [],
+        "name": "上海汇都怡居民宿(复旦大学附属肿瘤医院・徐家汇地铁站店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.6",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621632521",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:53:36",
+        "website": [],
+        "address": "南丹东路18号兴都大楼F4层",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.445737,31.190773",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

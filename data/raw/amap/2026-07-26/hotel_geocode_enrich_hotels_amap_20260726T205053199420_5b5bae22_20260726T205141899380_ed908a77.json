@@ -1,0 +1,63 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:51:41+08:00",
+  "metadata": {
+    "flyai_shid": "51214323",
+    "address": "上海市浦东新区老芦公路1423号 上海浙沪人家",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "2",
+    "geocodes": [
+      {
+        "formatted_address": "上海市浦东新区老芦公路1423号",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": "老芦公路",
+        "number": "1423号",
+        "location": "121.866351,30.923829",
+        "level": "门址"
+      },
+      {
+        "formatted_address": "上海市浦东新区老芦公路1423号",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": "老芦公路",
+        "number": [],
+        "location": "121.865296,30.922612",
+        "level": "门牌号"
+      }
+    ]
+  }
+}

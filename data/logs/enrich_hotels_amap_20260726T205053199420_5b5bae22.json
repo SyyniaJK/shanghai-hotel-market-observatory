@@ -1,0 +1,13 @@
+{
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "operation": "enrich-hotels-amap",
+  "started_at": "2026-07-26T20:50:53+08:00",
+  "finished_at": "2026-07-26T20:53:17+08:00",
+  "status": "success",
+  "success_count": 99,
+  "empty_count": 0,
+  "error_count": 0,
+  "retry_count": 0,
+  "duration_seconds": 144.377,
+  "error_message": null
+}

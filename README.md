@@ -1,19 +1,20 @@
-# 上海景区附近酒店搜索展示价与搜索可见性横截面研究
+# 上海景区周边酒店展示价格、搜索可见性与区位条件研究
 
-本项目使用高德 Web 服务确定 6 个上海景点，使用飞猪 AI 官方 Node CLI 搜索附近酒店，构建“景区—入住日期—酒店”横截面观测。研究对象是搜索展示价和 Top 10 搜索可见性，不再比较两次快照的时间变化。
+本项目使用高德 Web 服务确定 6 个上海景点，使用飞猪 AI 官方 Node CLI 搜索附近酒店，构建“景区—入住日期—酒店”横截面观测；随后用酒店名称和地址重新匹配高德酒店 POI，在统一的 GCJ-02 坐标中补充交通、商圈与周边环境变量。
 
 ## 研究设计
 
 - 6 个景区：上海迪士尼度假区、外滩—南京东路、豫园—城隍庙、朱家角古镇、上海海昌海洋公园、上海欢乐谷；
 - 42 个入住日期，覆盖近期普通日、普通对照日、节前、2026 年中秋、双节衔接工作日和国庆；
 - 每个完整采集块固定包含 `6 × 42 = 252` 个查询场景；
-- 查询块按距离、评分、低价、高价、综合排序及 1—5 星级分层依次执行；
+- 正式样本已完成距离升序和评分降序两个完整查询块；
 - 每完成一整块才清洗并判断：跨排序去重后有展示价格的正式观测达到 1500 条就停止；
-- 九块全部完成仍不足 1500 条时保留全部成果，报告标记为 `needs_attention` 并返回非零状态。
+- 当前基线为 3611 条有价正式观测、99 家酒店、6 个景点和 42 个入住日期；
+- 两个已完成块使用相同的 252 个研究场景，但当前酒店集合不重叠，因此没有跨排序正式重复。
 
 同一家酒店出现在不同景区或不同入住日期时继续保留；同一景区、日期、酒店跨排序重复出现时只生成一条正式观测。跨排序重复不会被当作新增样本。
 
-`display_price`统一解释为`flyai_search_display_price`。酒店未出现只表示未进入该查询策略的本次 Top 10，不能解释为售罄；展示价也不是结算价或最终支付价。本项目不研究房型、早餐、退改、库存或交通便利度。
+`display_price`统一解释为`flyai_search_display_price`。酒店未出现只表示未进入该查询策略的本次 Top 10，不能解释为售罄；展示价也不是结算价或最终支付价。本项目不研究房型、早餐、退改或库存。交通和区位变量只用于相关性分析，不作因果解释。
 
 ## Windows CMD 安装
 
@@ -82,9 +83,41 @@ hotel-data collect-study --study-label cross_section_2026_summer
 hotel-data clean
 hotel-data load-db
 hotel-data quality-report
+hotel-data build-analysis
 ```
 
 旧命令`collect-prices --snapshot-label ...`和两快照间隔逻辑已经移除。
+
+## 高德酒店与区位增强
+
+高德增强与飞猪采集使用独立断点，不会修改研究采集清单。推荐先小批量验证，再继续完整运行：
+
+```bat
+hotel-data enrich-hotels-amap --limit 5 --review-only
+hotel-data enrich-hotels-amap --review-only
+```
+
+打开`data\interim\amap_hotel_match_review.csv`，对`medium`、`low`和地理编码回退项填写：
+
+- `accept_1`、`accept_2`或`accept_3`：接受对应候选；
+- `accept_geocode`：接受达到规定精度的地址地理编码；
+- `reject`：确认无可靠匹配；
+- `review_note`：记录判断依据。
+
+需要长期保留或提交版本控制的人工决定可写入
+`data\interim\amap_hotel_match_decisions.csv`；它会覆盖临时候选展示表中的同酒店决定。
+
+完成复核后继续：
+
+```bat
+hotel-data enrich-hotels-amap
+hotel-data enrich-accessibility
+hotel-data clean
+hotel-data load-db
+hotel-data quality-report
+```
+
+第一条增强命令补充高德评分、商圈、酒店类型及酒店/餐饮/便利店周边计数；第二条命令补充最近地铁、1 公里地铁站数，并为每条正式观测计算酒店到对应景点的 GCJ-02 直线距离。命令均按`flyai_shid`保存断点，重跑会跳过已成功酒店；`--force`才会重新请求并消耗额外配额。
 
 ## 挂机、风控与续跑
 
@@ -104,18 +137,27 @@ data/raw/amap/                          高德原始响应
 data/raw/flyai/                         飞猪AI正式原始响应
 data/interim/study_runs/<label>.json    原子断点、计划哈希与采集块状态
 data/interim/search_exposures_raw.csv   已完成整块的原始曝光汇总
+data/interim/enrichment_runs/amap_hotel_enrichment.json
+                                        独立高德增强断点
+data/interim/amap_hotel_enrichment.csv  一酒店一行的高德增强主数据
+data/interim/amap_hotel_match_review.csv
+                                        候选匹配与人工复核表
+data/interim/amap_hotel_match_decisions.csv
+                                        稳定保存的人工复核决定
 data/processed/attractions.csv          6个景点
-data/processed/hotels.csv               以flyai_shid建立的酒店实体
+data/processed/hotels.csv               飞猪实体与高德酒店/交通/周边字段
 data/processed/search_exposures.csv     各查询块原始搜索曝光
-data/processed/search_observations.csv  跨排序去重后的正式观测
+data/processed/search_observations.csv  正式观测、提前期、周末与景点距离
 data/processed/attraction_date_summary.csv
 data/processed/query_blocks.csv
+data/processed/hotel_price_summary.csv
+                                        酒店价格波动分析视图
+data/processed/hotel_attraction_visibility_summary.csv
+                                        分查询块的酒店—景点可见性视图
 data/logs/overnight_*.log               每次夜间运行的独立日志
 data/logs/data_quality_report.*         验收报告
 data/shanghai_hotel_prices.sqlite       7张研究表
 ```
-
-首次正式运行前，现有 578 条旧数据仍保持原位；只有启动`collect-study`或`run-overnight`时才会归档，而且不会删除或参与新研究。`.env`不会移动。
 
 完整字段见[数据字典](docs/数据字典.md)，密钥和 API 设置见[API 从零入门教程](docs/API从零入门教程.md)，课程要求映射见[课程要求对应表](docs/课程要求对应表.md)。
 
@@ -128,4 +170,4 @@ python -m compileall -q src tests
 hotel-data status
 ```
 
-正式验收要求：6 个景区、42 个唯一未来入住日期、所有已启动采集块均完整完成 252 个场景、跨排序去重后有价观测不少于 1500、正式重复数为 0、关键字段完整率不少于 95%。
+正式样本验收要求：6 个景区、42 个唯一未来入住日期、所有已启动采集块均完整完成 252 个场景、有价正式观测不少于 1500、重复数为 0、关键字段完整率不少于 95%。高德增强另行披露酒店匹配覆盖率、置信度、评分/商圈非空率、跨城市酒店、人工复核数和周边搜索截断数。

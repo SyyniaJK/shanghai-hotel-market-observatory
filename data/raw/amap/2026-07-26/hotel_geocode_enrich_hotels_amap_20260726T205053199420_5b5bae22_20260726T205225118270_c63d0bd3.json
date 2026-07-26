@@ -1,0 +1,85 @@
+{
+  "source": "amap",
+  "operation": "hotel_geocode",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:25+08:00",
+  "metadata": {
+    "flyai_shid": "76595016",
+    "address": "上海市浦东新区川环南路359号 桔子上海国际旅游度假区川环南路酒店",
+    "city": "310000"
+  },
+  "payload": {
+    "status": "1",
+    "info": "OK",
+    "infocode": "10000",
+    "count": "3",
+    "geocodes": [
+      {
+        "formatted_address": "上海市浦东新区上海国际旅游度假区",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": [],
+        "number": [],
+        "location": "121.662689,31.150085",
+        "level": "住宅区"
+      },
+      {
+        "formatted_address": "上海市浦东新区川环南路359号",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": "川环南路",
+        "number": "359号",
+        "location": "121.706302,31.188284",
+        "level": "门址"
+      },
+      {
+        "formatted_address": "上海市浦东新区川环南路359号",
+        "country": "中国",
+        "province": "上海市",
+        "citycode": "021",
+        "city": "上海市",
+        "district": "浦东新区",
+        "township": [],
+        "neighborhood": {
+          "name": [],
+          "type": []
+        },
+        "building": {
+          "name": [],
+          "type": []
+        },
+        "adcode": "310115",
+        "street": "川环南路",
+        "number": [],
+        "location": "121.706395,31.188824",
+        "level": "门牌号"
+      }
+    ]
+  }
+}

@@ -10,9 +10,11 @@ from pathlib import Path
 
 import pandas as pd
 
+from .analysis import build_analysis_views
 from .amap import AmapClient, parse_pois
 from .cleaning import clean_search_data
 from .database import load_database
+from .enrichment import enrich_accessibility, enrich_hotels_amap
 from .flyai import FlyAIClient, parse_hotel_search_response
 from .poi_pipeline import collect_attractions
 from .price_pipeline import (
@@ -328,6 +330,32 @@ def command_quality(args: argparse.Namespace) -> dict[str, object]:
     return build_quality_report(study_label=args.study_label)
 
 
+def command_enrich_hotels_amap(args: argparse.Namespace) -> dict[str, object]:
+    return enrich_hotels_amap(
+        _amap_client(),
+        load_project_config(),
+        review_only=bool(args.review_only),
+        include_nearby=not bool(args.no_nearby),
+        force=bool(args.force),
+        limit=args.limit,
+        shids=args.shid,
+    )
+
+
+def command_enrich_accessibility(args: argparse.Namespace) -> dict[str, object]:
+    return enrich_accessibility(
+        _amap_client(),
+        load_project_config(),
+        force=bool(args.force),
+        limit=args.limit,
+        shids=args.shid,
+    )
+
+
+def command_build_analysis(args: argparse.Namespace) -> dict[str, object]:
+    return build_analysis_views()
+
+
 def command_status(args: argparse.Namespace) -> dict[str, object]:
     credentials = load_credentials()
     config = load_project_config()
@@ -342,6 +370,11 @@ def command_status(args: argparse.Namespace) -> dict[str, object]:
         "processed/search_observations.csv",
         "processed/attraction_date_summary.csv",
         "processed/query_blocks.csv",
+        "processed/hotel_price_summary.csv",
+        "processed/hotel_attraction_visibility_summary.csv",
+        "interim/amap_hotel_enrichment.csv",
+        "interim/amap_hotel_match_review.csv",
+        "interim/enrichment_runs/amap_hotel_enrichment.json",
         "shanghai_hotel_prices.sqlite",
     ):
         path = DATA_DIR / relative
@@ -460,6 +493,64 @@ def build_parser() -> argparse.ArgumentParser:
         help="研究标签；默认读取 project.json",
     )
     quality.set_defaults(func=command_quality)
+
+    enrich_hotels = subparsers.add_parser(
+        "enrich-hotels-amap",
+        help="匹配高德酒店POI并采集质量、商圈和周边POI字段",
+    )
+    enrich_hotels.add_argument(
+        "--review-only",
+        action="store_true",
+        help="只搜索候选并生成复核文件，不采集周边POI",
+    )
+    enrich_hotels.add_argument(
+        "--no-nearby",
+        action="store_true",
+        help="完成酒店匹配但暂不采集酒店、餐饮和便利店计数",
+    )
+    enrich_hotels.add_argument(
+        "--force",
+        action="store_true",
+        help="重新请求已处理酒店；会消耗额外高德配额",
+    )
+    enrich_hotels.add_argument(
+        "--limit",
+        type=int,
+        help="本次最多处理的酒店数，用于小批量验证",
+    )
+    enrich_hotels.add_argument(
+        "--shid",
+        action="append",
+        help="只处理指定 flyai_shid；可重复传入",
+    )
+    enrich_hotels.set_defaults(func=command_enrich_hotels_amap)
+
+    accessibility = subparsers.add_parser(
+        "enrich-accessibility",
+        help="采集地铁便利度并计算酒店到景点的高德直线距离",
+    )
+    accessibility.add_argument(
+        "--force",
+        action="store_true",
+        help="重新请求已处理酒店；会消耗额外高德配额",
+    )
+    accessibility.add_argument(
+        "--limit",
+        type=int,
+        help="本次最多处理的酒店数，用于小批量验证",
+    )
+    accessibility.add_argument(
+        "--shid",
+        action="append",
+        help="只处理指定 flyai_shid；可重复传入",
+    )
+    accessibility.set_defaults(func=command_enrich_accessibility)
+
+    analysis = subparsers.add_parser(
+        "build-analysis",
+        help="生成酒店价格波动与分查询块搜索可见性分析视图",
+    )
+    analysis.set_defaults(func=command_build_analysis)
 
     status = subparsers.add_parser(
         "status", help="查看凭证、运行时、采集计划和阶段文件状态"

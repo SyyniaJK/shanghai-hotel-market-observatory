@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-07-26T21:32:21+08:00",
+  "study_label": "cross_section_2026_summer",
+  "status": "passed",
+  "counts": {
+    "attractions": 6,
+    "target_dates": 42,
+    "started_query_blocks": 2,
+    "finalized_query_blocks": 2,
+    "search_exposures": 3611,
+    "search_observations": 3611,
+    "priced_observations": 3611,
+    "hotel_entities": 99,
+    "formal_observation_duplicates": 0,
+    "formal_exposure_duplicates": 0
+  },
+  "metrics": {
+    "target_priced_observations": 1500,
+    "cross_sort_duplicates": 0,
+    "cross_sort_duplicate_rate_percent": 0.0,
+    "critical_field_completeness_percent": 100.0,
+    "price_visibility_percent": 100.0,
+    "forbidden_semantic_columns": []
+  },
+  "query_block_progress": {
+    "cross_section_2026_summer/sort_distance_asc": {
+      "status": "finalized",
+      "completed_contexts": 252,
+      "expected_contexts": 252
+    },
+    "cross_section_2026_summer/sort_rate_desc": {
+      "status": "finalized",
+      "completed_contexts": 252,
+      "expected_contexts": 252
+    }
+  },
+  "amap_enrichment": {
+    "status": "passed",
+    "counts": {
+      "source_hotels": 99,
+      "matched_hotels": 92,
+      "high_confidence": 89,
+      "medium_confidence": 5,
+      "low_confidence": 4,
+      "unmatched": 1,
+      "manually_reviewed": 8,
+      "reused_poi_id_rows": 0,
+      "truncated_nearby_searches": 89,
+      "truncated_nearby_hotel_searches": 79,
+      "truncated_restaurant_searches": 86,
+      "truncated_convenience_store_searches": 36
+    },
+    "metrics": {
+      "match_coverage_percent": 92.93,
+      "high_confidence_rate_percent": 89.9,
+      "amap_rating_non_null_percent": 89.9,
+      "amap_rating_main_model_eligible": true,
+      "business_area_non_null_percent": 66.67,
+      "coordinate_valid_percent_of_matched": 100.0,
+      "nearby_search_truncation_percent": 89.9,
+      "negative_spatial_distances": 0,
+      "negative_nearby_counts": 0
+    },
+    "acceptance_criteria": {
+      "amap_hotel_match_coverage_at_least_90_percent": true,
+      "high_confidence_match_rate_at_least_80_percent": true,
+      "amap_poi_id_not_reused": true,
+      "matched_coordinates_valid": true,
+      "spatial_distances_non_negative": true,
+      "nearby_counts_non_negative": true
+    }
+  },
+  "acceptance_criteria": {
+    "six_configured_attractions": true,
+    "forty_two_unique_checkin_dates": true,
+    "all_started_query_blocks_complete_with_252_contexts": true,
+    "at_least_1500_deduplicated_priced_observations": true,
+    "formal_observation_duplicates_zero": true,
+    "formal_exposure_duplicates_zero": true,
+    "critical_field_completeness_at_least_95_percent": true,
+    "all_checkin_dates_future_at_collection": true,
+    "no_room_inventory_sold_out_or_checkout_semantics": true
+  },
+  "interpretation": {
+    "study_design": "single_wave_multi_strategy_cross_section",
+    "price_basis": "flyai_search_display_price",
+    "top10_absence": "仅表示未进入本次Top 10，不能解释为售罄",
+    "payment_price": "展示价不代表结算价或最终支付价",
+    "amap_spatial_distance": "高德增强距离均为GCJ-02坐标上的直线距离，不是步行路径距离",
+    "causal_boundary": "交通、区位与价格只支持相关性解释，不支持因果结论"
+  }
+}

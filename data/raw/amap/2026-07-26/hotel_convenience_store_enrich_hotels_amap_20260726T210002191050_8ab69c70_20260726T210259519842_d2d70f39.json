@@ -1,0 +1,94 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:02:59+08:00",
+  "metadata": {
+    "flyai_shid": "12650410",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "26",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/532fc6ab7be8be98eca58cf91b0335cb"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/1132b142e49a481a84789735ae79847c"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0FFM1OBD7",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中山",
+        "childtype": [],
+        "atag": [],
+        "name": "崧发食品店(暂停营业)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "106",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "06:00-23:45,仅供参考,实际以商家为准",
+          "rating": "2.4",
+          "open_time": "06:00-23:45"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621411800",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-26 12:00:33",
+        "website": [],
+        "address": "人乐小区南门旁",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.225515,31.010035",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

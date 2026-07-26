@@ -1,0 +1,395 @@
+{
+  "source": "amap",
+  "operation": "hotel_restaurant",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:00:34+08:00",
+  "metadata": {
+    "flyai_shid": "10077524",
+    "radius_m": 500,
+    "types": "050000",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "40",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "咖啡",
+        "type": "餐饮服务;咖啡厅;咖啡厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/query_pic?id=st1a318338-7770-4717-a3c2-d24271293e86&user=search&operate=original"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/6d6b7532ffa8ef2baa171ee54eab173f"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/b8fef83178be190842882b2a6d10af5a"
+          }
+        ],
+        "building": [],
+        "typecode": "050500",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "15206963010",
+        "id": "B0JKABHH25",
+        "tag": "奶酪,奶咖",
+        "entr_location": [],
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "富绅国际",
+        "childtype": [],
+        "atag": "奶酪,奶咖",
+        "name": "Tims天好咖啡(中山医院青浦分院店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "400",
+        "importance": [],
+        "biz_ext": {
+          "cost": "34.00",
+          "opentime2": "周一至周日 07:00-17:30",
+          "rating": "3.8",
+          "open_time": "07:00-17:30",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518110",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-02 16:46:36",
+        "website": [],
+        "address": "公园东路11158号门诊大厅正门东侧中药房旁",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.137689,31.154334",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0FFH55LUI",
+        "pcode": "310000",
+        "keytag": "餐饮服务,餐饮相关场所,餐饮相关",
+        "type": "餐饮服务;餐饮相关场所;餐饮相关",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/b12a6857fb1d59268232be95ac77bbe6"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/dc11b152da2cdbc1a5c39d738c7a35a6"
+          }
+        ],
+        "building": [],
+        "typecode": "050000",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-59775877",
+        "id": "B0KUTHB5X6",
+        "tag": [],
+        "entr_location": "121.136545,31.147581",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "富绅国际",
+        "childtype": "320",
+        "atag": [],
+        "name": "凤栖梧桐(夏阳湖国际花园东区店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "419",
+        "importance": [],
+        "biz_ext": {
+          "cost": "106.00",
+          "opentime2": "周一至周日 10:00-24:00",
+          "rating": "4.3",
+          "open_time": "10:00-24:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621517022",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-14 19:22:09",
+        "website": [],
+        "address": "青龙路57号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.136615,31.147405",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B001556Z87",
+        "pcode": "310000",
+        "keytag": "咖啡",
+        "type": "餐饮服务;咖啡厅;咖啡厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/78a55e2d3822a4cdf62fe71f3a2b2d41"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/56f3f3c49892ad11826a61586007f82b"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0H3SYJIKE/comment/46c8f3b408de69631c53eb66556586e7_2048_2048_80.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "050500",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "17717865410",
+        "id": "B0H13HL7B7",
+        "tag": "coffee",
+        "entr_location": "121.135846,31.154353",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "富绅国际",
+        "childtype": "320",
+        "atag": "coffee",
+        "name": "Neighborhood Coffee&Dessert Bar(公园大观吉富绅花园店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "488",
+        "importance": [],
+        "biz_ext": {
+          "cost": "40.00",
+          "opentime2": "周六至周日 09:30-17:30；周一至周五 08:30-17:30",
+          "rating": "4.6",
+          "open_time": "08:30-17:30",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518012",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-03 18:38:40",
+        "website": [],
+        "address": "公园东路1688弄23号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.135795,31.154520",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B001556Z87",
+        "pcode": "310000",
+        "keytag": "饮品",
+        "type": "餐饮服务;冷饮店;冷饮店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/691ee79f9558cf300000003294056584?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/4c9c1eaf375dc5980000003294042867?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/3acff6a7401cb4a00000003132020716?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "050700",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "17717039607",
+        "id": "B0HBY9KL60",
+        "tag": "果茶,生椰拿铁,麻薯,下午茶",
+        "entr_location": "121.135668,31.154314",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "320",
+        "atag": "果茶,生椰拿铁,麻薯,下午茶",
+        "name": "日尝(富绅店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "494",
+        "importance": [],
+        "biz_ext": {
+          "cost": "22.00",
+          "opentime2": "周一至周日 10:00-21:30",
+          "rating": "4.5",
+          "open_time": "10:00-21:30",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518012",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-03 11:59:32",
+        "website": [],
+        "address": "公园东路1688弄26号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.135616,31.154481",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B001556Z87",
+        "pcode": "310000",
+        "keytag": "轻食",
+        "type": "餐饮服务;中餐厅;特色/地方风味餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0LDHHJKRH/comment/20260321-4faabef02360c940c70c3e78-1rRd7hj97rmAQUe8zzwpXj.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0LDHHJKRH/comment/20260321-4faabef02360c940c70c3e78-2i7lkAnf4ql8r9J7wyVrns.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0LDHHJKRH/comment/46662BFA_5369_4928_B989_EAEF6CFC03B0_L0_001_1500_200_1762062673765_44464042.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "050118",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13761399198",
+        "id": "B0LDHHJKRH",
+        "tag": [],
+        "entr_location": "121.135624,31.154306",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "富绅国际",
+        "childtype": "320",
+        "atag": [],
+        "name": "UUmi食堂(公园大观吉富绅花园店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "494",
+        "importance": [],
+        "biz_ext": {
+          "cost": "58.00",
+          "opentime2": "周一至周日 09:00-20:00",
+          "rating": "4.3",
+          "open_time": "09:00-20:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518012",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-04 13:15:58",
+        "website": [],
+        "address": "公园东路1688弄27号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.135574,31.154462",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

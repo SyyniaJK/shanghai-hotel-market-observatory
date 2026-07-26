@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:48+08:00",
+  "metadata": {
+    "flyai_shid": "85921001",
+    "keyword": "昆山淀山湖雅乐轩酒店",
+    "city": "320500",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "320000",
+        "keytag": "高档型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/b5ee671b0247456b03bf75304e6b659f"
+          },
+          {
+            "provider": [],
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/6aba8b8c970293176e8a991a4a724642"
+          },
+          {
+            "provider": [],
+            "title": "城景乐巢双床客房",
+            "url": "https://store.is.autonavi.com/showpic/ad621a77ee69dbf2634890f7343fad59"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "0512",
+        "adname": "昆山市",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "0512-57591666",
+        "id": "B0H01LSZ3G",
+        "tag": [],
+        "entr_location": "121.019831,31.144340",
+        "adcode": "320583",
+        "pname": "江苏省",
+        "biz_type": "hotel",
+        "cityname": "苏州市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "昆山淀山湖雅乐轩酒店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.5",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621507101",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 14:13:32",
+        "website": [],
+        "address": "淀山湖镇双永路999号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.019752,31.144110",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

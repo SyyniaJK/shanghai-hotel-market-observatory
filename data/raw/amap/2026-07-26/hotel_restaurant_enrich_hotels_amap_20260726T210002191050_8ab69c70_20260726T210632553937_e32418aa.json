@@ -1,0 +1,320 @@
+{
+  "source": "amap",
+  "operation": "hotel_restaurant",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:06:32+08:00",
+  "metadata": {
+    "flyai_shid": "52338563",
+    "radius_m": 500,
+    "types": "050000",
+    "page": 7
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "170",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "中餐",
+        "type": "餐饮服务;中餐厅;中餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0L6GD8FDY/comment/content_media_external_file_1000012977_ss__1750255480685_75059778.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0L6GD8FDY/comment/content_media_external_file_1000012976_ss__1750255480683_99666464.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/3244b229c07a75f240bdb715cd86e600"
+          }
+        ],
+        "building": [],
+        "typecode": "050100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "15700017808",
+        "id": "B0L6GD8FDY",
+        "tag": [],
+        "entr_location": "121.207617,31.049479",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": [],
+        "atag": [],
+        "name": "一日三餐(暂停营业)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "60",
+        "importance": [],
+        "biz_ext": {
+          "cost": "22.00",
+          "opentime2": "周一至周日 09:30-23:00",
+          "rating": "3.8",
+          "open_time": "09:30-23:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415621",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 09:49:11",
+        "website": [],
+        "address": "成才路与勤学路交叉口南200米",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.207620,31.049603",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "云南菜",
+        "type": "餐饮服务;中餐厅;中餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/094ba2eba3b47ca1ef5f630caa0f8001"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/f17c531f3b3091e9e6a819b6d1dec837"
+          }
+        ],
+        "building": [],
+        "typecode": "050100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13331944544",
+        "id": "B0LAA5O39W",
+        "tag": "米线",
+        "entr_location": "121.207298,31.049903",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": [],
+        "atag": "米线",
+        "name": "小园米线·糯象·云南菜(大学城店)(暂停营业)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "92",
+        "importance": [],
+        "biz_ext": {
+          "cost": "59.00",
+          "opentime2": "周一至周日 09:00-22:00",
+          "rating": "4.4",
+          "open_time": "09:00-22:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415621",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 12:55:19",
+        "website": [],
+        "address": "文汇路678弄215号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.207275,31.049513",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0FFHP7LMI",
+        "pcode": "310000",
+        "keytag": "螺蛳粉",
+        "type": "餐饮服务;中餐厅;火锅店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/ccda864ddca75645e18ab3413ae4599b"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/7598b12f9e381b280929ab3540ce3155"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0JBPSAYKH/comment/2400b3b2b71dd7eb111849f442ceb1dc_2048_2048_80.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "050117",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "18717797281",
+        "id": "B0JBPSAYKH",
+        "tag": "米粉,螺蛳粉,双人餐",
+        "entr_location": [],
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": "202",
+        "atag": "米粉,螺蛳粉,双人餐",
+        "name": "茂掌柜螺蛳粉火锅(启源生活店)(装修中)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "341",
+        "importance": [],
+        "biz_ext": {
+          "cost": "34.00",
+          "opentime2": "周一至周日 10:30-23:00",
+          "rating": "3.8",
+          "open_time": "10:30-23:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415621",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-02 16:50:51",
+        "website": [],
+        "address": "广富林街道文汇路746号206室",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.204672,31.049530",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "小吃快餐",
+        "type": "餐饮服务;快餐厅;快餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B00156F2MZ/comment/f705983f32e128284430743b41ef15ae_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/47366f3b5a29d24250cce3a684e98880"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/0e48d8757e7803242449757a5af3e140"
+          }
+        ],
+        "building": [],
+        "typecode": "050300",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B00156F2MZ",
+        "tag": "盐酥鸡,鸡米花",
+        "entr_location": "121.203099,31.049371",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": [],
+        "atag": "盐酥鸡,鸡米花",
+        "name": "超级鸡车(文汇店)(暂停营业)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F012010_246257",
+        "distance": "495",
+        "importance": [],
+        "biz_ext": {
+          "cost": "19.00",
+          "opentime2": "周一至周日 10:00-23:00",
+          "rating": "4.0",
+          "open_time": "10:00-23:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415620",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-15 10:34:41",
+        "website": "www.super-gcar.com",
+        "address": "文汇路818-1号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.203059,31.049695",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

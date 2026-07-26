@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205526013596_37e343d6",
+  "collected_at": "2026-07-26T20:55:26+08:00",
+  "metadata": {
+    "flyai_shid": "70195014",
+    "keyword": "尚客优酒店上海松江区小昆山店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B00156GG7C",
+        "pcode": "310000",
+        "keytag": "经济型",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/34447b025482ac605346ccc0334620f3"
+          },
+          {
+            "provider": [],
+            "title": "智能豪华大床房",
+            "url": "https://store.is.autonavi.com/showpic/ba789f38852e8a7087d3a9b86927972d"
+          },
+          {
+            "provider": [],
+            "title": "温馨家庭房",
+            "url": "https://store.is.autonavi.com/showpic/af5cc8283cd8a877e8d96a925594480c"
+          }
+        ],
+        "building": [],
+        "typecode": "100100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-57762109;18964327397",
+        "id": "B0HU958U4E",
+        "tag": [],
+        "entr_location": "121.140263,31.033126",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": "202",
+        "atag": [],
+        "name": "尚客优酒店(上海松江小昆山店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": [],
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.6",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621413120",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:47:00",
+        "website": [],
+        "address": "昆港公路2100号秦安商业广场F1层",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.140339,31.033142",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

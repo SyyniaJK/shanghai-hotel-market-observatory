@@ -1,0 +1,105 @@
+{
+  "source": "amap",
+  "operation": "hotel_text_search",
+  "run_id": "enrich_hotels_amap_20260726T205053199420_5b5bae22",
+  "collected_at": "2026-07-26T20:52:17+08:00",
+  "metadata": {
+    "flyai_shid": "73281171",
+    "keyword": "上海青浦新城智选假日酒店",
+    "city": "310000",
+    "citylimit": true,
+    "types": "100000"
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "1",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "高档型",
+        "type": "住宿服务;宾馆酒店;四星级宾馆",
+        "photos": [
+          {
+            "provider": [],
+            "title": "Logo",
+            "url": "https://store.is.autonavi.com/showpic/63c7078078f4dcb290f654763595afcb"
+          },
+          {
+            "provider": [],
+            "title": "封面图",
+            "url": "https://store.is.autonavi.com/showpic/d628a389ab42f9ec976cb0329a210ea5"
+          },
+          {
+            "provider": [],
+            "title": "开放式大床套房",
+            "url": "https://store.is.autonavi.com/showpic/bc0719fc063cdf685b5e6fae8dd0a130"
+          }
+        ],
+        "building": [],
+        "typecode": "100103",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "青浦区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-39718999;021-39718999,1",
+        "id": "B0H2HSIB6X",
+        "tag": [],
+        "entr_location": "121.126199,31.158433",
+        "adcode": "310118",
+        "pname": "上海市",
+        "biz_type": "hotel",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "上海青浦新城智选假日酒店(洲际集团旗下)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "519",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "star": [],
+          "opentime2": [],
+          "rating": "4.6",
+          "lowest_price": [],
+          "hotel_ordering": "1",
+          "open_time": []
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621518020",
+        "shopinfo": "0",
+        "alias": "青浦摩都里智选假日酒店",
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 02:43:26",
+        "website": [],
+        "address": "盈港东路8999弄1号(17号线青浦新城地铁站2号口地铁上盖)",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.125563,31.158298",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

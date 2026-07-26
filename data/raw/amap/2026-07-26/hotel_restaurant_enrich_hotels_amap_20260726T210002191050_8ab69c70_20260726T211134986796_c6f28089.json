@@ -1,0 +1,316 @@
+{
+  "source": "amap",
+  "operation": "hotel_restaurant",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:11:34+08:00",
+  "metadata": {
+    "flyai_shid": "76887361",
+    "radius_m": 500,
+    "types": "050000",
+    "page": 2
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "34",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFGVLTFY",
+        "pcode": "310000",
+        "keytag": "面馆",
+        "type": "餐饮服务;中餐厅;中餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/8ed33bfb8c28b876d97dbf23501467fc"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/09f3887e2f80e47c951150ab97a8fe38"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/fbb314022ecae66bce8c797ff255ea93"
+          }
+        ],
+        "building": [],
+        "typecode": "050100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0JK5CCD2U",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "水芸路东片区",
+        "childtype": "202",
+        "atag": [],
+        "name": "惠记小面(昊坤国际大厦店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "478",
+        "importance": [],
+        "biz_ext": {
+          "cost": "19.00",
+          "opentime2": [],
+          "rating": "3.5",
+          "open_time": [],
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621277322",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-06-30 11:42:37",
+        "website": [],
+        "address": "山兰路527号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.924228,30.898374",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0FFGVLTFY",
+        "pcode": "310000",
+        "keytag": "川菜",
+        "type": "餐饮服务;中餐厅;四川菜(川菜)",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/c9daec44282c66a27affa58e5a6683d4"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0I36CAAIK/comment/1314A39A_97DF_455E_A16B_930F50A3F5D8_L0_001_1500_200_1772533782248_73119097.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0I36CAAIK/comment/95338EFA_971E_4D02_93DA_28B847C8E4F5_L0_001_2016_151_1772533782244_99784126.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "050102",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13681932516",
+        "id": "B0I36CAAIK",
+        "tag": "双人餐",
+        "entr_location": "121.924356,30.897762",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": "202",
+        "atag": "双人餐",
+        "name": "搓一顿川味居(昊坤国际大厦店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "486",
+        "importance": [],
+        "biz_ext": {
+          "cost": "57.00",
+          "opentime2": "周一至周日 10:00-21:30",
+          "rating": "4.3",
+          "open_time": "10:00-21:30",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621277322",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-22 18:42:34",
+        "website": [],
+        "address": "南汇新城镇山兰路523号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.924234,30.898305",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0K1YK4Z7R",
+        "pcode": "310000",
+        "keytag": "小吃快餐",
+        "type": "餐饮服务;中餐厅;清真菜馆",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/6d8669a00bacad9a014763af82aee089"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/b19f453f4d0545fcf60f95501c1b0958"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0LATU02K1/comment/content_media_external_file_1000085888_ss__1759646902822_30577763.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "050121",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "17609723500",
+        "id": "B0LATU02K1",
+        "tag": [],
+        "entr_location": "121.928159,30.904999",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中国(上海)自由贸易试验区临港新片区",
+        "childtype": "202",
+        "atag": [],
+        "name": "西北匠兰州纯汤牛肉面",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "488",
+        "importance": [],
+        "biz_ext": {
+          "cost": "37.00",
+          "opentime2": "周一至周日 08:30-22:00",
+          "rating": "4.3",
+          "open_time": "08:30-22:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621278410",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-04 07:34:44",
+        "website": [],
+        "address": "水芸路港城国贸中心832号1层",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.928221,30.904963",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B0JB163I9S",
+        "pcode": "310000",
+        "keytag": "中式快餐",
+        "type": "餐饮服务;快餐厅;快餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/7a454c6c2e80f089008412ebb2cda945"
+          }
+        ],
+        "building": [],
+        "typecode": "050300",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "19121377371",
+        "id": "B0KR5OSU3G",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "水芸路东片区",
+        "childtype": "202",
+        "atag": [],
+        "name": "壹盒团快餐店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "494",
+        "importance": [],
+        "biz_ext": {
+          "cost": "26.00",
+          "opentime2": "周一至周日 11:00-14:00,16:30-20:00",
+          "rating": "3.7",
+          "open_time": "11:00-14:00 16:30-20:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621277322",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-03 15:47:05",
+        "website": [],
+        "address": "申港大道158号昊坤国际大厦1号楼",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.924262,30.898238",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

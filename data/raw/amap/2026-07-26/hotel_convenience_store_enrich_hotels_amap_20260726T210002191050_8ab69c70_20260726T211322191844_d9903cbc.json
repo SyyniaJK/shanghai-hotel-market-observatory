@@ -1,0 +1,316 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:13:22+08:00",
+  "metadata": {
+    "flyai_shid": "84228294",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "4",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/9378ca798345f2ca25b8997224a9f45b"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B00156GO51/comment/74064368fe2e7ef75344613f8696a397_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/6ab4eb660be9e19f8df002f53fc053d1"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-58962713;021-58962732",
+        "id": "B00156GO51",
+        "tag": [],
+        "entr_location": "121.633346,31.222873",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "张江",
+        "childtype": [],
+        "atag": [],
+        "name": "全家便利店(龙东大道店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F010014_57217",
+        "distance": "150",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:00-21:30",
+          "rating": "4.0",
+          "open_time": "06:00-21:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621656021",
+        "shopinfo": "0",
+        "alias": "全家便利店(张东路)",
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-05 10:09:35",
+        "website": [],
+        "address": "龙东大道3000号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.633152,31.223144",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B001576NKZ",
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/9378ca798345f2ca25b8997224a9f45b"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/6a49bf7314940da3701f9303abc9dae0"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "4008200996",
+        "id": "B0G0F1A1NN",
+        "tag": [],
+        "entr_location": "121.637057,31.222791",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "张江",
+        "childtype": "202",
+        "atag": [],
+        "name": "全家便利店(龙东大道四店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "316",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:30-24:00",
+          "rating": "3.9",
+          "open_time": "06:30-24:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621656022",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-06 19:20:27",
+        "website": [],
+        "address": "龙东大道3000号张江集电港10号楼F1层",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.637117,31.222661",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0IGS41WD6/comment/44a47bcfa3a5dff7baad99954c398b31_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0IGS41WD6/comment/cc330c9b1974e8afa85dafd79c99cd47_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0IGS41WD6/comment/5c3865ff284a63bc8e83f7e9b48f7b4a_2048_2048_80.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0IGS41WD6",
+        "tag": [],
+        "entr_location": "121.633342,31.218494",
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "张江",
+        "childtype": [],
+        "atag": [],
+        "name": "全家便利店(张东路三店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "356",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 06:30-21:30",
+          "rating": "4.0",
+          "open_time": "06:30-21:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621656002",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 09:22:31",
+        "website": [],
+        "address": "张东路与丹桂路交叉口东南300米",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.633580,31.218765",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/33a9f9f70d497f8e156e078200b6f682"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/2ee86a66916a92d90000003170698023"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/8029deeeb7fc12a80000003170682414"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "浦东新区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "18950960545",
+        "id": "B0H3SML8TL",
+        "tag": [],
+        "entr_location": [],
+        "adcode": "310115",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "张江",
+        "childtype": [],
+        "atag": [],
+        "name": "LAWSON罗森(张江国创中心1期店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "420",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 08:00-21:30",
+          "rating": "3.0",
+          "open_time": "08:00-21:30"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621656011",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-25 18:11:28",
+        "website": [],
+        "address": "丹桂路与张东路交叉口西260米",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.629689,31.220788",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "run_id": "enrich_accessibility_20260726T205911318663_7fda286c",
+  "operation": "enrich-accessibility",
+  "started_at": "2026-07-26T20:59:11+08:00",
+  "finished_at": "2026-07-26T20:59:12+08:00",
+  "status": "success",
+  "success_count": 0,
+  "empty_count": 0,
+  "error_count": 0,
+  "retry_count": 0,
+  "duration_seconds": 0.759,
+  "error_message": null
+}

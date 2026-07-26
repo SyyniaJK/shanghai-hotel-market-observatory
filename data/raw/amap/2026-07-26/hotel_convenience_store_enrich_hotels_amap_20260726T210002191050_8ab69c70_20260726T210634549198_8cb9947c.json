@@ -1,0 +1,469 @@
+{
+  "source": "amap",
+  "operation": "hotel_convenience_store",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:06:34+08:00",
+  "metadata": {
+    "flyai_shid": "52338563",
+    "radius_m": 500,
+    "types": "060200",
+    "page": 1
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "6",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/33a9f9f70d497f8e156e078200b6f682"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/23303768d321debafb6bb995f5140eab"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/33845ea9ec7fe928230c831a14f75f8f"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-67799048;15221235762;4008206390",
+        "id": "B00154DTAB",
+        "tag": [],
+        "entr_location": "121.207458,31.049371",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": [],
+        "atag": [],
+        "name": "LAWSON罗森(松江大学城1号店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F012010_133922",
+        "distance": "73",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 00:00-24:00",
+          "rating": "4.1",
+          "open_time": "24小时营业"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415621",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-04 02:38:14",
+        "website": [],
+        "address": "文汇路672号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.207480,31.049541",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0L3H79X8N/comment/content_media_external_file_100049925_1773118822672_58725398.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/f11e3c36c46cdd2f0000002348556432?type=pic"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0L3H79X8N/comment/content_media_external_file_100049925_1773118822674_25630292.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "15601930034",
+        "id": "B0L3H79X8N",
+        "tag": [],
+        "entr_location": "121.207562,31.049891",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": [],
+        "atag": [],
+        "name": "木瓜商店",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "73",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 09:30-22:00",
+          "rating": "4.0",
+          "open_time": "09:30-22:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415621",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-18 10:25:09",
+        "website": [],
+        "address": "成才路与勤学路交叉口南180米",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.207557,31.049809",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B00155LCG4",
+        "pcode": "310000",
+        "keytag": "日杂店",
+        "type": "购物服务;超级市场;超市|购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/4558bd3c99d9af6ed9a8f6198195b32e"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/e092bfe964816e1ebc50a310ea786117"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/5e1fe382cf958bd92c42a2c5d7a171f5"
+          }
+        ],
+        "building": [],
+        "typecode": "060400|060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": [],
+        "id": "B0FFG2T3EC",
+        "tag": [],
+        "entr_location": "121.206698,31.049732",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": "202",
+        "atag": [],
+        "name": "学生超市(文汇路店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F012010_250290;252904",
+        "distance": "173",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 08:00-23:00",
+          "rating": "4.0",
+          "open_time": "08:00-23:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415621",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-04-23 19:44:17",
+        "website": [],
+        "address": "文汇路716弄28号樱花广场F1层",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.206454,31.049764",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": "B00155LCG4",
+        "pcode": "310000",
+        "keytag": "面包",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店|餐饮服务;糕饼店;糕饼店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0H6PAO80V/comment/6c1736c5d6e52965829ce6118dbd5933_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0H6PAO80V/comment/content_media_external_file_1000015325_ss__1765114836154_77237254.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B0H6PAO80V/comment/6ECFF377_8A86_40ED_97F4_AE656DB50CE8_L0_001_1500_200_1767753837126_57823636.jpg"
+          }
+        ],
+        "building": [],
+        "typecode": "060200|050800",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13601685619;18321255075",
+        "id": "B0H6PAO80V",
+        "tag": "菠萝包,猪排,黄油",
+        "entr_location": "121.206112,31.049370",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": "202",
+        "atag": "菠萝包,猪排,黄油",
+        "name": "星乐饼家(樱花广场店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "214",
+        "importance": [],
+        "biz_ext": {
+          "cost": "16.00",
+          "opentime2": "周一至周日 10:00-22:00",
+          "rating": "4.4",
+          "open_time": "10:00-22:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415621",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-12 02:03:44",
+        "website": [],
+        "address": "文汇路716弄28号樱花广场F1层",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.205998,31.049604",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "便利店",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/9378ca798345f2ca25b8997224a9f45b"
+          },
+          {
+            "title": [],
+            "url": "https://aos-comment.amap.com/B00156F2RS/comment/c8525a49b5a208acbec1ed68e5fd014f_2048_2048_80.jpg"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/59ba96c774d893b80000002975030333?type=pic"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-38760312;021-57842071;15317304456",
+        "id": "B00156F2RS",
+        "tag": [],
+        "entr_location": "121.20314099999999,31.049482",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "方松",
+        "childtype": [],
+        "atag": [],
+        "name": "全家便利店(文汇路三店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F012010_246259",
+        "distance": "495",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 00:00-24:00",
+          "rating": "4.4",
+          "open_time": "24小时营业"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415620",
+        "shopinfo": "1",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-06 17:39:18",
+        "website": [],
+        "address": "文汇路818号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.203053,31.049603",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "电脑销售",
+        "type": "购物服务;便民商店/便利店;便民商店/便利店",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/11327cb377d7de2f108bfd060e2f5b53"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/48d1148a99b42caf98840a2bfb7df905"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/2adbf0f01e2cfd12e1c7e90513894079"
+          }
+        ],
+        "building": [],
+        "typecode": "060200",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "13817274818",
+        "id": "B00155LCXQ",
+        "tag": [],
+        "entr_location": "121.203323,31.049875",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": [],
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": [],
+        "childtype": [],
+        "atag": [],
+        "name": "登灵超市(三期店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F012010_215794",
+        "distance": "496",
+        "importance": [],
+        "biz_ext": {
+          "cost": [],
+          "opentime2": "周一至周日 07:30-23:00",
+          "rating": "4.3",
+          "open_time": "07:30-23:00"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621415620",
+        "shopinfo": "0",
+        "alias": "登灵超市(聚才路)",
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-04 18:21:23",
+        "website": [],
+        "address": "文汇路818号",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.203057,31.049788",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

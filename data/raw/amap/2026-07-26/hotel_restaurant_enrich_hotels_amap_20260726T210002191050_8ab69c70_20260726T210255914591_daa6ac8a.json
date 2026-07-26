@@ -1,0 +1,166 @@
+{
+  "source": "amap",
+  "operation": "hotel_restaurant",
+  "run_id": "enrich_hotels_amap_20260726T210002191050_8ab69c70",
+  "collected_at": "2026-07-26T21:02:55+08:00",
+  "metadata": {
+    "flyai_shid": "12650410",
+    "radius_m": 500,
+    "types": "050000",
+    "page": 9
+  },
+  "payload": {
+    "suggestion": {
+      "keywords": [],
+      "cities": []
+    },
+    "count": "187",
+    "infocode": "10000",
+    "pois": [
+      {
+        "parent": "B0FFGNKQ4G",
+        "pcode": "310000",
+        "keytag": "小吃快餐",
+        "type": "餐饮服务;快餐厅;快餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/82f5f78244f7ac52b56471048c804dc7"
+          },
+          {
+            "title": [],
+            "url": "http://store.is.autonavi.com/showpic/260c90db379f23f2b9909e3f4ae3ea56"
+          }
+        ],
+        "building": [],
+        "typecode": "050300",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "021-57816698",
+        "id": "B00155NL0T",
+        "tag": "酱爆猪肝",
+        "entr_location": "121.222828,31.005659",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中山中路",
+        "childtype": "324",
+        "atag": "酱爆猪肝",
+        "name": "王记小吃馆(华亭老街店)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": "H51F012010_216729",
+        "distance": "498",
+        "importance": [],
+        "biz_ext": {
+          "cost": "86.00",
+          "opentime2": "周一至周日 11:00-20:00",
+          "rating": "4.0",
+          "open_time": "11:00-20:00",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621410712",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-02 21:47:41",
+        "website": [],
+        "address": "中山中路520弄14号华亭老街",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.222557,31.005520",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      },
+      {
+        "parent": [],
+        "pcode": "310000",
+        "keytag": "烤串",
+        "type": "餐饮服务;中餐厅;中餐厅",
+        "photos": [
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/dd1a96316def8f0131fa4a11bdd669ac"
+          },
+          {
+            "title": [],
+            "url": "https://store.is.autonavi.com/showpic/26df968870afac55c64c4eb70c418d92"
+          }
+        ],
+        "building": [],
+        "typecode": "050100",
+        "poiweight": [],
+        "citycode": "021",
+        "adname": "松江区",
+        "children": [],
+        "featured_reviews_remake": [],
+        "tel": "17737595560",
+        "id": "B0LKY75EMV",
+        "tag": "油边,青椒,西葫芦,五花肉,烤串,肥肠,羊排,生蚝",
+        "entr_location": "121.222831,31.005661",
+        "adcode": "310117",
+        "pname": "上海市",
+        "biz_type": "diner",
+        "cityname": "上海市",
+        "postcode": [],
+        "business_area": "中山",
+        "childtype": [],
+        "atag": "油边,青椒,西葫芦,五花肉,烤串,肥肠,羊排,生蚝",
+        "name": "远涛大油边(西林南路店)(暂停营业)",
+        "shopid": [],
+        "favorite_num": [],
+        "navi_poiid": [],
+        "distance": "496",
+        "importance": [],
+        "biz_ext": {
+          "cost": "67.00",
+          "opentime2": "周一至周日 17:30-02:30",
+          "rating": "3.5",
+          "open_time": "17:30-02:30",
+          "meal_ordering": "0"
+        },
+        "recommend": "0",
+        "discount_num": "0",
+        "gridcode": "4621410712",
+        "shopinfo": "0",
+        "alias": [],
+        "event": [],
+        "indoor_map": "0",
+        "email": [],
+        "timestamp": "2026-07-26 05:23:04",
+        "website": [],
+        "address": "中山中路520弄14号华亭老街",
+        "space_num": [],
+        "match": "0",
+        "indoor_data": {
+          "cmsid": [],
+          "truefloor": [],
+          "cpid": [],
+          "floor": []
+        },
+        "exit_location": [],
+        "location": "121.222925,31.005425",
+        "groupbuy_num": "0",
+        "featured_reviews": []
+      }
+    ],
+    "status": "1",
+    "info": "OK"
+  }
+}

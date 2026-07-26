@@ -7,6 +7,11 @@ from typing import Any
 
 import pandas as pd
 
+from .enrichment import (
+    ENRICHMENT_MASTER_RELATIVE,
+    HOTEL_ENRICHMENT_COLUMNS,
+    merge_enrichment_into_frames,
+)
 from .price_pipeline import EXPOSURE_COLUMNS
 from .settings import DATA_DIR
 from .utils import stable_hash
@@ -505,6 +510,30 @@ def clean_search_data(*, study_label: str | None = None) -> dict[str, Any]:
     exposures, quarantine, stats = clean_search_exposure_frame(source)
     observations = build_canonical_observations(exposures)
     hotels = build_hotels(observations)
+    enrichment_path = DATA_DIR / ENRICHMENT_MASTER_RELATIVE
+    enrichment = (
+        pd.read_csv(enrichment_path, dtype={"flyai_shid": "string"})
+        if enrichment_path.exists()
+        else pd.DataFrame(columns=HOTEL_ENRICHMENT_COLUMNS)
+    )
+    attractions_path = DATA_DIR / "processed" / "attractions.csv"
+    attractions = (
+        pd.read_csv(attractions_path)
+        if attractions_path.exists()
+        else pd.DataFrame()
+    )
+    (
+        hotels,
+        observations,
+        exposures,
+        enrichment_stats,
+    ) = merge_enrichment_into_frames(
+        hotels,
+        observations,
+        exposures,
+        attractions,
+        enrichment,
+    )
     summary = build_attraction_date_summary(observations)
     query_blocks = build_query_blocks(exposures, observations)
 
@@ -562,4 +591,5 @@ def clean_search_data(*, study_label: str | None = None) -> dict[str, Any]:
         "hotel_entities": selected_hotels,
         "summary_rows": len(summary),
         "query_blocks": len(query_blocks),
+        "enrichment": enrichment_stats,
     }
