@@ -26,6 +26,10 @@ from .price_pipeline import (
     validate_study_label,
 )
 from .quality import build_quality_report
+from .research import run_research_analysis
+from .result_validation import validate_research_results
+from .stage_de import run_stage_de
+from .web_export import export_web_data
 from .settings import (
     CredentialError,
     DATA_DIR,
@@ -35,17 +39,10 @@ from .settings import (
     load_project_config,
 )
 from .storage import RunTracker, configure_logging, save_raw_json
-from .utils import compact_timestamp
+from .utils import compact_timestamp, configure_console_encoding
 
 
 LOGGER = logging.getLogger("shanghai_hotel_data")
-
-
-def _configure_console_encoding() -> None:
-    for stream in (sys.stdout, sys.stderr):
-        reconfigure = getattr(stream, "reconfigure", None)
-        if callable(reconfigure):
-            reconfigure(encoding="utf-8", errors="replace")
 
 
 def _json_print(value: object) -> None:
@@ -356,6 +353,22 @@ def command_build_analysis(args: argparse.Namespace) -> dict[str, object]:
     return build_analysis_views()
 
 
+def command_research_analysis(args: argparse.Namespace) -> dict[str, object]:
+    return run_research_analysis(stage=args.stage)
+
+
+def command_validate_results(args: argparse.Namespace) -> dict[str, object]:
+    return validate_research_results()
+
+
+def command_export_web_data(args: argparse.Namespace) -> dict[str, object]:
+    return export_web_data()
+
+
+def command_complete_stage_de(args: argparse.Namespace) -> dict[str, object]:
+    return run_stage_de()
+
+
 def command_status(args: argparse.Namespace) -> dict[str, object]:
     credentials = load_credentials()
     config = load_project_config()
@@ -372,6 +385,15 @@ def command_status(args: argparse.Namespace) -> dict[str, object]:
         "processed/query_blocks.csv",
         "processed/hotel_price_summary.csv",
         "processed/hotel_attraction_visibility_summary.csv",
+        "analysis/analysis_manifest.json",
+        "analysis/research_findings.md",
+        "analysis/chart_catalog.csv",
+        "analysis/model_fit_summary.csv",
+        "analysis/result_validation_report.json",
+        "analysis/validated_research_findings.json",
+        "analysis/sensitivity_check_summary.csv",
+        "web/metadata.json",
+        "web/overview.json",
         "interim/amap_hotel_enrichment.csv",
         "interim/amap_hotel_match_review.csv",
         "interim/enrichment_runs/amap_hotel_enrichment.json",
@@ -552,6 +574,36 @@ def build_parser() -> argparse.ArgumentParser:
     )
     analysis.set_defaults(func=command_build_analysis)
 
+    research = subparsers.add_parser(
+        "research-analysis",
+        help="Run the stage A-C research analysis and generate the first nine figures",
+    )
+    research.add_argument(
+        "--stage",
+        choices=["all", "prepare", "eda", "price-models", "visibility"],
+        default="all",
+        help="Analysis stage to run; defaults to the full workflow",
+    )
+    research.set_defaults(func=command_research_analysis)
+
+    validation = subparsers.add_parser(
+        "validate-results",
+        help="Run the 12 stage-D sensitivity checks and validate conclusions",
+    )
+    validation.set_defaults(func=command_validate_results)
+
+    web_export = subparsers.add_parser(
+        "export-web-data",
+        help="Export the strict stage-E JSON data package under data/web",
+    )
+    web_export.set_defaults(func=command_export_web_data)
+
+    stage_de = subparsers.add_parser(
+        "complete-stage-de",
+        help="Run stage D validation, final figures, and stage E JSON export",
+    )
+    stage_de.set_defaults(func=command_complete_stage_de)
+
     status = subparsers.add_parser(
         "status", help="查看凭证、运行时、采集计划和阶段文件状态"
     )
@@ -560,7 +612,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
-    _configure_console_encoding()
+    configure_console_encoding()
     parser = build_parser()
     args = parser.parse_args(argv)
     ensure_data_directories()

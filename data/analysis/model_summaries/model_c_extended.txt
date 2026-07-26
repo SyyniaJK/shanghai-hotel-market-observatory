@@ -1,0 +1,29 @@
+推断说明：每个酒店—景区的计划日期已展开为二元可见性试验；标准误按酒店聚类。样本仅含至少出现过一次的酒店。
+
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:            was_visible   No. Observations:                 3948
+Model:                            GLM   Df Residuals:                     3936
+Model Family:                Binomial   Df Model:                           11
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -1689.6
+Date:                Sun, 26 Jul 2026   Deviance:                       3379.1
+Time:                        23:15:49   Pearson chi2:                 4.06e+03
+No. Iterations:                     6   Pseudo R-squ. (CS):             0.2073
+Covariance Type:              cluster                                         
+==============================================================================================================
+                                                 coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------
+Intercept                                     -7.2705      5.551     -1.310      0.190     -18.151       3.610
+C(attraction_id)[T.SH_DISNEY]                  1.9583      0.831      2.357      0.018       0.330       3.586
+C(attraction_id)[T.SH_HAICHANG]                0.2045      0.782      0.262      0.794      -1.327       1.736
+C(attraction_id)[T.SH_HAPPY_VALLEY]            0.5910      0.844      0.700      0.484      -1.063       2.245
+C(attraction_id)[T.SH_YUYUAN]                  1.9168      0.815      2.353      0.019       0.320       3.513
+C(attraction_id)[T.SH_ZHUJIAJIAO]              0.7167      0.654      1.096      0.273      -0.566       1.999
+C(reference_query_block)[T.sort_rate_desc]     1.9204      0.558      3.444      0.001       0.828       3.013
+log_median_display_price                       0.7330      0.413      1.774      0.076      -0.077       1.543
+amap_rating                                    0.1820      0.988      0.184      0.854      -1.754       2.118
+log1p_attraction_distance                      0.6511      0.524      1.243      0.214      -0.376       1.678
+log1p_nearest_metro_distance                   0.1651      0.285      0.579      0.563      -0.394       0.724
+metro_station_count_1km                       -0.1707      0.181     -0.941      0.347      -0.526       0.185
+==============================================================================================================

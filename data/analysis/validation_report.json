@@ -1,0 +1,173 @@
+{
+  "status": "passed",
+  "checks": {
+    "five_research_questions": true,
+    "formal_observations_3611": true,
+    "formal_key_unique": true,
+    "prices_positive": true,
+    "twelve_chart_contracts": true,
+    "ten_final_core_figures": true,
+    "seven_successful_models": true,
+    "all_model_designs_full_rank": true,
+    "model_b_vif_below_5": true,
+    "twelve_sensitivity_checks_completed": true,
+    "sensitivity_model_designs_full_rank": true,
+    "web_json_package_valid": true,
+    "rating_claim_downgraded": true,
+    "price_visibility_excluded_from_main_story": true,
+    "manifest_excludes_transient_logs": true,
+    "all_images_exist_and_have_sufficient_resolution": true
+  },
+  "manual_visual_qa_confirmed": true,
+  "image_checks": [
+    {
+      "chart_id": "01_data_coverage_and_poi_completeness",
+      "exists": true,
+      "width": 2504,
+      "height": 1210,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "02_overall_price_distribution",
+      "exists": true,
+      "width": 2147,
+      "height": 1279,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "03_attraction_price_boxplot",
+      "exists": true,
+      "width": 2147,
+      "height": 1209,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "04_attraction_date_price_curves",
+      "exists": true,
+      "width": 2862,
+      "height": 1603,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "05_date_group_price_premium",
+      "exists": true,
+      "width": 2147,
+      "height": 1157,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "06_hotel_factor_price_relationships",
+      "exists": true,
+      "width": 2876,
+      "height": 1040,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "07_search_visibility_and_rank_volatility",
+      "exists": true,
+      "width": 2682,
+      "height": 1332,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "08_price_visibility_relationship",
+      "exists": true,
+      "width": 2058,
+      "height": 1243,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "09_hotel_attraction_map",
+      "exists": true,
+      "width": 2020,
+      "height": 1597,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "10_attraction_price_by_query_block",
+      "exists": true,
+      "width": 2147,
+      "height": 1244,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "11_date_effect_sensitivity",
+      "exists": true,
+      "width": 2860,
+      "height": 1103,
+      "sufficient_resolution": true
+    },
+    {
+      "chart_id": "12_price_factor_sensitivity",
+      "exists": true,
+      "width": 3040,
+      "height": 1773,
+      "sufficient_resolution": true
+    }
+  ],
+  "web_validation": {
+    "status": "passed",
+    "schema_version": "1.0.0",
+    "files_validated": 10,
+    "files": [
+      {
+        "filename": "overview.json",
+        "size_bytes": 1880,
+        "sha256": "d63eef395d6d29d8e4b2bf07abcd100f84b42a88f081f5f75f4dce2a2f2b9dd1"
+      },
+      {
+        "filename": "price_by_attraction_date.json",
+        "size_bytes": 121685,
+        "sha256": "c25a9e871a306f1191543c492cc96aaf1d87315be70dd2c33491bfa71497f365"
+      },
+      {
+        "filename": "price_by_date_group.json",
+        "size_bytes": 3871,
+        "sha256": "9333fe605874ae4cf2ea9ce77f09bc7c9c8b983313fcab05f10534ee9f9c5fb0"
+      },
+      {
+        "filename": "hotel_profiles.json",
+        "size_bytes": 153856,
+        "sha256": "3294fc12921367050328f52c25e77feab1507fb64f944f472589dac4a1b30b7a"
+      },
+      {
+        "filename": "hotel_map.json",
+        "size_bytes": 67684,
+        "sha256": "7e05b53f0c35ed27da3f46de2cf364e9fec3974b7c63487e453d03bfd387469c"
+      },
+      {
+        "filename": "visibility.json",
+        "size_bytes": 83768,
+        "sha256": "326668d944eaeff4d90c0422e998483b8e473e9f7f24d79413135e9414137b56"
+      },
+      {
+        "filename": "model_price_coefficients.json",
+        "size_bytes": 6161,
+        "sha256": "7f5f5eea13b9f1e2e11a6a0ff0e95457164c1c9222cbae4879d2e09783b5514e"
+      },
+      {
+        "filename": "model_visibility_coefficients.json",
+        "size_bytes": 3530,
+        "sha256": "fb2f7f97cb1ff59d64e3771c4f5286b57d4586ae2878ab857e1022707a2daa53"
+      },
+      {
+        "filename": "quality_summary.json",
+        "size_bytes": 7543,
+        "sha256": "e217f0c2ad771c524271e68647a393e1d7337cf2ca1285ca0ea715a530fa550e"
+      },
+      {
+        "filename": "metadata.json",
+        "size_bytes": 4409,
+        "sha256": "ccbcc1dd67d0b728203eec754054ae46ee3f0ce685fc328907411436e4ce233d"
+      }
+    ]
+  },
+  "important_boundaries": [
+    "展示价不是结算价或最终支付价。",
+    "未进入Top 10不能解释为售罄。",
+    "两个查询块酒店集合无交集，块间比较不具有因果含义。",
+    "高德空间与酒店属性变量只用于相关性分析。",
+    "POI计数对不完整记录是返回下界。",
+    "可见性样本只包含至少出现过一次的酒店。"
+  ]
+}

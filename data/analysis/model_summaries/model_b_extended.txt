@@ -1,0 +1,37 @@
+推断说明：固定效应参数较多，整体联合F检验不作为研究结论；关注预先指定系数及按酒店聚类的稳健区间。
+
+                               OLS Regression Results                               
+====================================================================================
+Dep. Variable:     log_median_display_price   R-squared:                       0.713
+Model:                                  OLS   Adj. R-squared:                  0.675
+Method:                       Least Squares   F-statistic:                     27.29
+Date:                      Sun, 26 Jul 2026   Prob (F-statistic):           8.79e-23
+Time:                              23:15:49   Log-Likelihood:                -37.838
+No. Observations:                        94   AIC:                             99.68
+Df Residuals:                            82   BIC:                             130.2
+Df Model:                                11                                         
+Covariance Type:                    cluster                                         
+==============================================================================================================
+                                                 coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------
+Intercept                                      0.8637      1.065      0.811      0.417      -1.223       2.951
+C(attraction_id)[T.SH_DISNEY]                 -0.0317      0.186     -0.170      0.865      -0.396       0.333
+C(attraction_id)[T.SH_HAICHANG]               -0.1561      0.195     -0.801      0.423      -0.538       0.226
+C(attraction_id)[T.SH_HAPPY_VALLEY]           -0.0144      0.240     -0.060      0.952      -0.485       0.456
+C(attraction_id)[T.SH_YUYUAN]                  0.0919      0.071      1.291      0.197      -0.048       0.231
+C(attraction_id)[T.SH_ZHUJIAJIAO]             -0.0092      0.208     -0.044      0.965      -0.417       0.399
+C(reference_query_block)[T.sort_rate_desc]    -0.1324      0.091     -1.454      0.146      -0.311       0.046
+star_level_order                               0.3415      0.056      6.089      0.000       0.232       0.451
+amap_rating                                    0.9360      0.181      5.181      0.000       0.582       1.290
+log1p_attraction_distance                     -0.0695      0.115     -0.604      0.546      -0.295       0.156
+log1p_nearest_metro_distance                   0.0172      0.049      0.353      0.724      -0.078       0.113
+metro_station_count_1km                        0.1016      0.049      2.071      0.038       0.005       0.198
+==============================================================================
+Omnibus:                        6.090   Durbin-Watson:                   1.861
+Prob(Omnibus):                  0.048   Jarque-Bera (JB):                9.000
+Skew:                          -0.169   Prob(JB):                       0.0111
+Kurtosis:                       4.478   Cond. No.                         211.
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)

@@ -1,0 +1,30 @@
+{
+  "overall_assessment": "share_with_caveats",
+  "analysis_as_of": "2026-07-26",
+  "sensitivity_checks_completed": 12,
+  "checks_passed": 9,
+  "checks_with_caveats": 3,
+  "all_model_designs_full_rank": true,
+  "claims_with_evidence": 5,
+  "removed_or_downgraded_claims": [
+    {
+      "claim": "上海欢乐谷稳定为最低价景区",
+      "action": "downgraded",
+      "reason": "评分排序块中最低中位价景区为上海海昌海洋公园。"
+    },
+    {
+      "claim": "高德评分与价格稳定正相关",
+      "action": "removed_from_headline",
+      "reason": "评分排序块内评分系数接近零且方向转负。"
+    }
+  ],
+  "output_files": [
+    "sensitivity_check_summary.csv",
+    "sensitivity_coefficients.csv",
+    "sensitivity_model_fits.csv",
+    "robustness_claim_matrix.csv",
+    "claim_evidence_matrix.csv",
+    "validated_research_findings.json",
+    "validated_research_findings.md"
+  ]
+}

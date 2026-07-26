@@ -1,0 +1,144 @@
+推断说明：固定效应参数较多，整体联合F检验不作为研究结论；关注预先指定系数及按酒店聚类的稳健区间。
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      log_display_price   R-squared:                       0.932
+Model:                            OLS   Adj. R-squared:                  0.929
+Method:                 Least Squares   F-statistic:                     4811.
+Date:                Sun, 26 Jul 2026   Prob (F-statistic):          1.10e-118
+Time:                        23:15:49   Log-Likelihood:                 1099.8
+No. Observations:                3611   AIC:                            -1962.
+Df Residuals:                    3492   BIC:                            -1225.
+Df Model:                         118                                         
+Covariance Type:              cluster                                         
+===============================================================================================================================================
+                                                                                  coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                       6.8692      0.002   4351.377      0.000       6.866       6.872
+C(analysis_group, Treatment(reference='near_term'))[T.holiday_bridge]           0.0484      0.039      1.236      0.216      -0.028       0.125
+C(analysis_group, Treatment(reference='near_term'))[T.mid_autumn_holiday]       0.1223      0.043      2.850      0.004       0.038       0.206
+C(analysis_group, Treatment(reference='near_term'))[T.national_day_holiday]     0.2081      0.046      4.521      0.000       0.118       0.298
+C(analysis_group, Treatment(reference='near_term'))[T.ordinary_control]         0.0264      0.032      0.824      0.410      -0.036       0.089
+C(analysis_group, Treatment(reference='near_term'))[T.pre_holiday]              0.0472      0.035      1.350      0.177      -0.021       0.116
+C(hotel_attraction_pair)[T.10051339::SH_BUND]                                  -0.4440      0.045     -9.770      0.000      -0.533      -0.355
+C(hotel_attraction_pair)[T.10051339::SH_YUYUAN]                                -0.4026      0.022    -18.525      0.000      -0.445      -0.360
+C(hotel_attraction_pair)[T.10077506::SH_ZHUJIAJIAO]                            -0.4504      0.020    -22.249      0.000      -0.490      -0.411
+C(hotel_attraction_pair)[T.10077524::SH_ZHUJIAJIAO]                            -0.3607      0.022    -16.205      0.000      -0.404      -0.317
+C(hotel_attraction_pair)[T.10077591::SH_BUND]                                  -1.2051      0.020    -59.365      0.000      -1.245      -1.165
+C(hotel_attraction_pair)[T.10077591::SH_YUYUAN]                                -1.1969      0.020    -59.928      0.000      -1.236      -1.158
+C(hotel_attraction_pair)[T.10083305::SH_BUND]                                  -0.3977      0.045     -8.751      0.000      -0.487      -0.309
+C(hotel_attraction_pair)[T.10083305::SH_YUYUAN]                                -0.1288      0.022     -5.789      0.000      -0.172      -0.085
+C(hotel_attraction_pair)[T.10098532::SH_BUND]                                  -0.7773      0.000  -2954.267      0.000      -0.778      -0.777
+C(hotel_attraction_pair)[T.10109433::SH_ZHUJIAJIAO]                            -1.6409      0.022    -73.724      0.000      -1.684      -1.597
+C(hotel_attraction_pair)[T.10584696::SH_BUND]                                  -1.2812      0.045    -28.195      0.000      -1.370      -1.192
+C(hotel_attraction_pair)[T.10584696::SH_YUYUAN]                                -0.9995      0.022    -44.908      0.000      -1.043      -0.956
+C(hotel_attraction_pair)[T.12636742::SH_DISNEY]                                -2.2832      0.020   -112.475      0.000      -2.323      -2.243
+C(hotel_attraction_pair)[T.12636852::SH_DISNEY]                                -1.8329      0.022    -82.353      0.000      -1.877      -1.789
+C(hotel_attraction_pair)[T.12650410::SH_HAPPY_VALLEY]                          -2.1320      0.020   -105.023      0.000      -2.172      -2.092
+C(hotel_attraction_pair)[T.50015338::SH_ZHUJIAJIAO]                            -2.3259      0.022   -104.500      0.000      -2.369      -2.282
+C(hotel_attraction_pair)[T.50034246::SH_ZHUJIAJIAO]                            -2.0910   4.91e-14  -4.26e+13      0.000      -2.091      -2.091
+C(hotel_attraction_pair)[T.50060266::SH_BUND]                                  -1.4276      0.022    -64.144      0.000      -1.471      -1.384
+C(hotel_attraction_pair)[T.50113743::SH_BUND]                                  -0.7987      0.045    -17.578      0.000      -0.888      -0.710
+C(hotel_attraction_pair)[T.50113743::SH_YUYUAN]                                -0.4566      0.022    -20.514      0.000      -0.500      -0.413
+C(hotel_attraction_pair)[T.50192754::SH_BUND]                                  -0.6983      0.022    -31.376      0.000      -0.742      -0.655
+C(hotel_attraction_pair)[T.50192754::SH_YUYUAN]                                -0.6983      0.022    -31.376      0.000      -0.742      -0.655
+C(hotel_attraction_pair)[T.50192814::SH_ZHUJIAJIAO]                            -1.9387      0.020    -95.504      0.000      -1.979      -1.899
+C(hotel_attraction_pair)[T.50192981::SH_DISNEY]                                -1.6961      0.022    -76.203      0.000      -1.740      -1.652
+C(hotel_attraction_pair)[T.50194271::SH_ZHUJIAJIAO]                            -1.7412      0.001  -3033.194      0.000      -1.742      -1.740
+C(hotel_attraction_pair)[T.50194273::SH_HAPPY_VALLEY]                          -2.0685      0.022    -92.939      0.000      -2.112      -2.025
+C(hotel_attraction_pair)[T.50258198::SH_DISNEY]                                -1.6759      0.020    -82.559      0.000      -1.716      -1.636
+C(hotel_attraction_pair)[T.50305918::SH_BUND]                                  -1.5696      0.000  -7954.255      0.000      -1.570      -1.569
+C(hotel_attraction_pair)[T.50323541::SH_ZHUJIAJIAO]                            -2.3418   4.84e-14  -4.84e+13      0.000      -2.342      -2.342
+C(hotel_attraction_pair)[T.50323601::SH_DISNEY]                                -3.3664      0.022   -153.735      0.000      -3.409      -3.323
+C(hotel_attraction_pair)[T.51131052::SH_DISNEY]                                -1.0812      0.022    -48.577      0.000      -1.125      -1.038
+C(hotel_attraction_pair)[T.51205121::SH_DISNEY]                                -2.0191      0.020    -99.465      0.000      -2.059      -1.979
+C(hotel_attraction_pair)[T.51214323::SH_HAICHANG]                              -1.6867   5.17e-14  -3.26e+13      0.000      -1.687      -1.687
+C(hotel_attraction_pair)[T.51301232::SH_DISNEY]                                -1.5036   7.04e-14  -2.14e+13      0.000      -1.504      -1.504
+C(hotel_attraction_pair)[T.51311699::SH_ZHUJIAJIAO]                            -2.0507   4.92e-14  -4.17e+13      0.000      -2.051      -2.051
+C(hotel_attraction_pair)[T.51365563::SH_HAPPY_VALLEY]                          -2.1007   6.82e-14  -3.08e+13      0.000      -2.101      -2.101
+C(hotel_attraction_pair)[T.51365563::SH_ZHUJIAJIAO]                            -2.1007   5.79e-14  -3.63e+13      0.000      -2.101      -2.101
+C(hotel_attraction_pair)[T.52338563::SH_HAPPY_VALLEY]                          -1.6083   5.77e-14  -2.79e+13      0.000      -1.608      -1.608
+C(hotel_attraction_pair)[T.53234849::SH_HAICHANG]                              -1.9545   7.61e-14  -2.57e+13      0.000      -1.955      -1.955
+C(hotel_attraction_pair)[T.53491058::SH_HAPPY_VALLEY]                          -1.1398      0.020    -56.148      0.000      -1.180      -1.100
+C(hotel_attraction_pair)[T.54896079::SH_HAPPY_VALLEY]                          -0.9567      0.018    -54.663      0.000      -0.991      -0.922
+C(hotel_attraction_pair)[T.55095003::SH_DISNEY]                                -0.8183      0.022    -37.346      0.000      -0.861      -0.775
+C(hotel_attraction_pair)[T.55337372::SH_YUYUAN]                                -1.4650   5.11e-14  -2.87e+13      0.000      -1.465      -1.465
+C(hotel_attraction_pair)[T.55953047::SH_HAPPY_VALLEY]                          -1.4742      0.022    -66.910      0.000      -1.517      -1.431
+C(hotel_attraction_pair)[T.56069097::SH_BUND]                                  -0.5161      0.022    -23.187      0.000      -0.560      -0.472
+C(hotel_attraction_pair)[T.56069097::SH_YUYUAN]                                -0.5189      0.022    -23.314      0.000      -0.563      -0.475
+C(hotel_attraction_pair)[T.56078483::SH_YUYUAN]                                -1.0693      0.000  -4064.168      0.000      -1.070      -1.069
+C(hotel_attraction_pair)[T.57138095::SH_HAPPY_VALLEY]                          -1.7089      0.022    -78.263      0.000      -1.752      -1.666
+C(hotel_attraction_pair)[T.59026009::SH_HAPPY_VALLEY]                          -2.1180      0.022    -95.159      0.000      -2.162      -2.074
+C(hotel_attraction_pair)[T.60610205::SH_DISNEY]                                -1.9823    8.5e-14  -2.33e+13      0.000      -1.982      -1.982
+C(hotel_attraction_pair)[T.61129213::SH_HAPPY_VALLEY]                          -0.7832      0.022    -35.190      0.000      -0.827      -0.740
+C(hotel_attraction_pair)[T.62117231::SH_HAICHANG]                              -1.5561      0.022    -69.915      0.000      -1.600      -1.512
+C(hotel_attraction_pair)[T.62472500::SH_HAICHANG]                              -2.1900   5.85e-14  -3.75e+13      0.000      -2.190      -2.190
+C(hotel_attraction_pair)[T.63353043::SH_BUND]                                  -0.5388      0.022    -24.207      0.000      -0.582      -0.495
+C(hotel_attraction_pair)[T.63353043::SH_YUYUAN]                                -0.5388      0.022    -24.207      0.000      -0.582      -0.495
+C(hotel_attraction_pair)[T.65667145::SH_DISNEY]                                -1.6243      0.022    -72.979      0.000      -1.668      -1.581
+C(hotel_attraction_pair)[T.69373033::SH_DISNEY]                                -0.8894      0.022    -40.593      0.000      -0.932      -0.846
+C(hotel_attraction_pair)[T.70195014::SH_HAPPY_VALLEY]                          -1.6089      0.022    -72.289      0.000      -1.653      -1.565
+C(hotel_attraction_pair)[T.71545410::SH_DISNEY]                                -1.8475      0.018   -105.556      0.000      -1.882      -1.813
+C(hotel_attraction_pair)[T.71843183::SH_ZHUJIAJIAO]                            -1.2146      0.022    -54.570      0.000      -1.258      -1.171
+C(hotel_attraction_pair)[T.72841251::SH_HAPPY_VALLEY]                          -0.4705      0.022    -21.286      0.000      -0.514      -0.427
+C(hotel_attraction_pair)[T.73185012::SH_HAICHANG]                              -1.7630   4.83e-14  -3.65e+13      0.000      -1.763      -1.763
+C(hotel_attraction_pair)[T.73281171::SH_ZHUJIAJIAO]                            -0.9321      0.022    -41.879      0.000      -0.976      -0.888
+C(hotel_attraction_pair)[T.76054463::SH_HAICHANG]                              -1.2133      0.020    -59.193      0.000      -1.254      -1.173
+C(hotel_attraction_pair)[T.76267020::SH_HAICHANG]                              -1.2451   6.86e-14  -1.82e+13      0.000      -1.245      -1.245
+C(hotel_attraction_pair)[T.76595016::SH_DISNEY]                                -0.7766      0.022    -34.891      0.000      -0.820      -0.733
+C(hotel_attraction_pair)[T.76716063::SH_ZHUJIAJIAO]                            -1.1030      0.022    -49.556      0.000      -1.147      -1.059
+C(hotel_attraction_pair)[T.76855089::SH_HAICHANG]                              -1.6512      0.022    -74.189      0.000      -1.695      -1.608
+C(hotel_attraction_pair)[T.76887361::SH_HAICHANG]                              -1.2111      0.022    -54.414      0.000      -1.255      -1.167
+C(hotel_attraction_pair)[T.76906137::SH_ZHUJIAJIAO]                            -0.1775      0.020     -8.746      0.000      -0.217      -0.138
+C(hotel_attraction_pair)[T.76944063::SH_HAICHANG]                              -1.6282      0.022    -74.826      0.000      -1.671      -1.586
+C(hotel_attraction_pair)[T.78618064::SH_DISNEY]                                -1.0650      0.022    -47.849      0.000      -1.109      -1.021
+C(hotel_attraction_pair)[T.80293001::SH_HAPPY_VALLEY]                          -1.4273   4.83e-14  -2.95e+13      0.000      -1.427      -1.427
+C(hotel_attraction_pair)[T.80696022::SH_HAICHANG]                              -0.8807      0.022    -39.568      0.000      -0.924      -0.837
+C(hotel_attraction_pair)[T.80700142::SH_ZHUJIAJIAO]                            -1.2672      0.022    -56.935      0.000      -1.311      -1.224
+C(hotel_attraction_pair)[T.81311004::SH_HAPPY_VALLEY]                          -1.5133      0.022    -67.990      0.000      -1.557      -1.470
+C(hotel_attraction_pair)[T.81529468::SH_ZHUJIAJIAO]                            -1.1255      0.022    -50.570      0.000      -1.169      -1.082
+C(hotel_attraction_pair)[T.82060018::SH_ZHUJIAJIAO]                            -1.3393      0.022    -60.591      0.000      -1.383      -1.296
+C(hotel_attraction_pair)[T.83437074::SH_HAPPY_VALLEY]                          -0.3530      0.022    -15.861      0.000      -0.397      -0.309
+C(hotel_attraction_pair)[T.83584635::SH_HAICHANG]                              -0.8113      0.022    -36.450      0.000      -0.855      -0.768
+C(hotel_attraction_pair)[T.84206004::SH_BUND]                                  -1.0009      0.000  -3804.168      0.000      -1.001      -1.000
+C(hotel_attraction_pair)[T.84228294::SH_DISNEY]                                -0.8671      0.022    -38.958      0.000      -0.911      -0.823
+C(hotel_attraction_pair)[T.84609014::SH_BUND]                                   0.0173      0.000     36.429      0.000       0.016       0.018
+C(hotel_attraction_pair)[T.84993003::SH_HAPPY_VALLEY]                          -1.2589   5.14e-14  -2.45e+13      0.000      -1.259      -1.259
+C(hotel_attraction_pair)[T.85055815::SH_HAPPY_VALLEY]                          -1.7929      0.000  -6814.303      0.000      -1.793      -1.792
+C(hotel_attraction_pair)[T.85082665::SH_HAPPY_VALLEY]                          -0.8723      0.022    -39.190      0.000      -0.916      -0.829
+C(hotel_attraction_pair)[T.85921001::SH_ZHUJIAJIAO]                            -0.8701      0.022    -39.094      0.000      -0.914      -0.827
+C(hotel_attraction_pair)[T.86730093::SH_HAICHANG]                              -1.2279      0.000  -4666.903      0.000      -1.228      -1.227
+C(hotel_attraction_pair)[T.87260191::SH_BUND]                                  -1.8858      0.022    -84.728      0.000      -1.929      -1.842
+C(hotel_attraction_pair)[T.87260191::SH_YUYUAN]                                -1.8858      0.022    -84.728      0.000      -1.929      -1.842
+C(hotel_attraction_pair)[T.87732024::SH_HAICHANG]                              -0.9479   5.06e-14  -1.87e+13      0.000      -0.948      -0.948
+C(hotel_attraction_pair)[T.88235345::SH_HAPPY_VALLEY]                          -0.9900      0.023    -43.404      0.000      -1.035      -0.945
+C(hotel_attraction_pair)[T.88241881::SH_DISNEY]                                -0.8405      0.022    -37.763      0.000      -0.884      -0.797
+C(hotel_attraction_pair)[T.88441918::SH_BUND]                                  -1.0320      0.000  -3922.204      0.000      -1.032      -1.031
+C(hotel_attraction_pair)[T.88622178::SH_DISNEY]                                -1.6042      0.022    -72.078      0.000      -1.648      -1.561
+C(hotel_attraction_pair)[T.88811292::SH_HAICHANG]                              -0.6717      0.022    -30.180      0.000      -0.715      -0.628
+C(hotel_attraction_pair)[T.88887450::SH_ZHUJIAJIAO]                            -1.2047      0.022    -54.126      0.000      -1.248      -1.161
+C(hotel_attraction_pair)[T.89061001::SH_BUND]                                  -0.6689      0.022    -30.055      0.000      -0.713      -0.625
+C(hotel_attraction_pair)[T.89061001::SH_YUYUAN]                                -0.6689      0.022    -30.055      0.000      -0.713      -0.625
+C(hotel_attraction_pair)[T.89284096::SH_YUYUAN]                                 0.7725      0.022     34.706      0.000       0.729       0.816
+C(hotel_attraction_pair)[T.89361391::SH_HAICHANG]                              -2.0324   5.11e-14  -3.98e+13      0.000      -2.032      -2.032
+C(hotel_attraction_pair)[T.89538079::SH_BUND]                                  -1.7470      0.023    -77.281      0.000      -1.791      -1.703
+C(hotel_attraction_pair)[T.89538079::SH_YUYUAN]                                -1.7552      0.022    -78.860      0.000      -1.799      -1.712
+C(hotel_attraction_pair)[T.89613007::SH_ZHUJIAJIAO]                            -1.3540      0.019    -70.141      0.000      -1.392      -1.316
+C(hotel_attraction_pair)[T.89761638::SH_BUND]                                  -0.5156      0.022    -23.168      0.000      -0.559      -0.472
+C(hotel_attraction_pair)[T.89761638::SH_YUYUAN]                                -0.5156      0.022    -23.168      0.000      -0.559      -0.472
+C(hotel_attraction_pair)[T.90258142::SH_HAICHANG]                              -1.5536      0.022    -69.802      0.000      -1.597      -1.510
+C(hotel_attraction_pair)[T.90521136::SH_DISNEY]                                -0.8966      0.022    -40.283      0.000      -0.940      -0.853
+C(hotel_attraction_pair)[T.90560067::SH_BUND]                                  -2.0407      0.022    -91.690      0.000      -2.084      -1.997
+C(hotel_attraction_pair)[T.90560067::SH_YUYUAN]                                -2.0383      0.022    -92.215      0.000      -2.082      -1.995
+C(hotel_attraction_pair)[T.90566051::SH_BUND]                                  -0.8915      0.022    -40.637      0.000      -0.934      -0.848
+C(hotel_attraction_pair)[T.90624002::SH_HAICHANG]                              -0.0866      0.022     -3.893      0.000      -0.130      -0.043
+is_weekend_numeric                                                             -0.0223      0.006     -4.037      0.000      -0.033      -0.011
+==============================================================================
+Omnibus:                      679.285   Durbin-Watson:                   1.844
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             2481.352
+Skew:                           0.907   Prob(JB):                         0.00
+Kurtosis:                       6.634   Cond. No.                         189.
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)

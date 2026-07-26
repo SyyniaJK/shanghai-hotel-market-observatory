@@ -1,0 +1,370 @@
+{
+  "analysis_version": "1.0.0",
+  "validation_as_of": "2026-07-26",
+  "overall_assessment": "share_with_caveats",
+  "completed_sensitivity_checks": 12,
+  "questions": [
+    {
+      "claim_id": "RQ1",
+      "question": "6个上海景区周边酒店的展示价格水平和分布有何差异？",
+      "validated_conclusion": "豫园—城隍庙在总体样本及两个查询块中均为中位价最高景区；最低价景区随查询块变化，因此不再把“上海欢乐谷最低”作为稳定结论。",
+      "status": "retain_with_caveat",
+      "evidence": {
+        "overall": [
+          {
+            "attraction_name": "豫园-城隍庙",
+            "observations": 611,
+            "hotels": 17,
+            "median_price": 552.0
+          },
+          {
+            "attraction_name": "外滩-南京东路",
+            "observations": 496,
+            "hotels": 20,
+            "median_price": 407.0
+          },
+          {
+            "attraction_name": "朱家角古镇",
+            "observations": 663,
+            "hotels": 20,
+            "median_price": 294.0
+          },
+          {
+            "attraction_name": "上海海昌海洋公园",
+            "observations": 515,
+            "hotels": 18,
+            "median_price": 290.0
+          },
+          {
+            "attraction_name": "上海迪士尼度假区",
+            "observations": 706,
+            "hotels": 19,
+            "median_price": 278.0
+          },
+          {
+            "attraction_name": "上海欢乐谷",
+            "observations": 620,
+            "hotels": 19,
+            "median_price": 243.0
+          }
+        ],
+        "by_query_block": [
+          {
+            "reference_query_block": "sort_distance_asc",
+            "attraction_name": "上海迪士尼度假区",
+            "observations": 306,
+            "hotels": 9,
+            "median_price": 179.0
+          },
+          {
+            "reference_query_block": "sort_distance_asc",
+            "attraction_name": "上海欢乐谷",
+            "observations": 256,
+            "hotels": 9,
+            "median_price": 183.0
+          },
+          {
+            "reference_query_block": "sort_distance_asc",
+            "attraction_name": "朱家角古镇",
+            "observations": 258,
+            "hotels": 10,
+            "median_price": 269.0
+          },
+          {
+            "reference_query_block": "sort_distance_asc",
+            "attraction_name": "上海海昌海洋公园",
+            "observations": 215,
+            "hotels": 8,
+            "median_price": 294.0
+          },
+          {
+            "reference_query_block": "sort_distance_asc",
+            "attraction_name": "外滩-南京东路",
+            "observations": 85,
+            "hotels": 10,
+            "median_price": 414.0
+          },
+          {
+            "reference_query_block": "sort_distance_asc",
+            "attraction_name": "豫园-城隍庙",
+            "observations": 200,
+            "hotels": 7,
+            "median_price": 629.0
+          },
+          {
+            "reference_query_block": "sort_rate_desc",
+            "attraction_name": "上海海昌海洋公园",
+            "observations": 300,
+            "hotels": 10,
+            "median_price": 290.0
+          },
+          {
+            "reference_query_block": "sort_rate_desc",
+            "attraction_name": "朱家角古镇",
+            "observations": 405,
+            "hotels": 10,
+            "median_price": 297.0
+          },
+          {
+            "reference_query_block": "sort_rate_desc",
+            "attraction_name": "上海欢乐谷",
+            "observations": 364,
+            "hotels": 10,
+            "median_price": 312.0
+          },
+          {
+            "reference_query_block": "sort_rate_desc",
+            "attraction_name": "上海迪士尼度假区",
+            "observations": 400,
+            "hotels": 10,
+            "median_price": 333.0
+          },
+          {
+            "reference_query_block": "sort_rate_desc",
+            "attraction_name": "外滩-南京东路",
+            "observations": 411,
+            "hotels": 10,
+            "median_price": 407.0
+          },
+          {
+            "reference_query_block": "sort_rate_desc",
+            "attraction_name": "豫园-城隍庙",
+            "observations": 411,
+            "hotels": 10,
+            "median_price": 509.0
+          }
+        ]
+      },
+      "required_caveat": "景区酒店集合不同，属于分布比较。"
+    },
+    {
+      "claim_id": "RQ2",
+      "question": "普通日期、节前、中秋和国庆等日期组的展示价格是否存在差异？",
+      "validated_conclusion": "同一酒店—景区内部，国庆约高23.1%，中秋约高13.0%，周末约低2.2%；方向在查询块、异常值和标准误规格中稳定。",
+      "status": "retain",
+      "evidence": {
+        "clustered_model_terms": {
+          "national_day": {
+            "check_id": "D12",
+            "spec_id": "d12_date_clustered",
+            "outcome": "log_display_price",
+            "canonical_term": "national_day",
+            "model_term": "C(analysis_group, Treatment(reference='near_term'))[T.national_day_holiday]",
+            "estimate": 0.20805351431863203,
+            "std_error": 0.04601533440045725,
+            "ci_low": 0.11786511615716883,
+            "ci_high": 0.29824191248009524,
+            "p_value": 6.1433358544352495e-06,
+            "direction": "positive",
+            "effect_pct": 23.127905884572165,
+            "effect_ci_low_pct": 12.509234435316706,
+            "effect_ci_high_pct": 34.74877225509925,
+            "effect_scale_note": "相对参照组的百分比变化",
+            "n_obs": 3611,
+            "n_hotels": 99,
+            "covariance": "cluster"
+          },
+          "mid_autumn": {
+            "check_id": "D12",
+            "spec_id": "d12_date_clustered",
+            "outcome": "log_display_price",
+            "canonical_term": "mid_autumn",
+            "model_term": "C(analysis_group, Treatment(reference='near_term'))[T.mid_autumn_holiday]",
+            "estimate": 0.12227415454333247,
+            "std_error": 0.04289599734201704,
+            "ci_low": 0.03819954467205319,
+            "ci_high": 0.20634876441461175,
+            "p_value": 0.0043653385122002005,
+            "direction": "positive",
+            "effect_pct": 13.006387146061261,
+            "effect_ci_low_pct": 3.893852684322918,
+            "effect_ci_high_pct": 22.918182412658574,
+            "effect_scale_note": "相对参照组的百分比变化",
+            "n_obs": 3611,
+            "n_hotels": 99,
+            "covariance": "cluster"
+          },
+          "weekend": {
+            "check_id": "D12",
+            "spec_id": "d12_date_clustered",
+            "outcome": "log_display_price",
+            "canonical_term": "weekend",
+            "model_term": "is_weekend_numeric",
+            "estimate": -0.02230437126618713,
+            "std_error": 0.0055252071037377015,
+            "ci_low": -0.03313357819663789,
+            "ci_high": -0.011475164335736374,
+            "p_value": 5.4176231107759236e-05,
+            "direction": "negative",
+            "effect_pct": -2.2057467859363467,
+            "effect_ci_low_pct": -3.259067383535952,
+            "effect_ci_high_pct": -1.140957575710011,
+            "effect_scale_note": "相对参照组的百分比变化",
+            "n_obs": 3611,
+            "n_hotels": 99,
+            "covariance": "cluster"
+          }
+        }
+      },
+      "required_caveat": "单轮未来入住日截面，不是连续调价历史。"
+    },
+    {
+      "claim_id": "RQ3",
+      "question": "星级、高德评分、酒店类型和商圈与酒店典型展示价格有何关联？",
+      "validated_conclusion": "星级序位与价格的正关联稳定，主规格每提高一级约高40.7%；高德评分存在查询块异质性：距离排序块系数1.082，评分排序块系数-0.081，不再作为稳定摘要结论。",
+      "status": "retain_star_downgrade_rating",
+      "evidence": {
+        "star_main": {
+          "check_id": "D06",
+          "spec_id": "d06_with_query_block_control",
+          "outcome": "log_median_display_price",
+          "canonical_term": "star_level",
+          "model_term": "star_level_order",
+          "estimate": 0.3414988998288773,
+          "std_error": 0.05608433460841604,
+          "ci_low": 0.23157562389948858,
+          "ci_high": 0.45142217575826604,
+          "p_value": 1.1360057978485469e-09,
+          "direction": "positive",
+          "effect_pct": 40.70550453038777,
+          "effect_ci_low_pct": 26.058465330019477,
+          "effect_ci_high_pct": 57.0544187835379,
+          "effect_scale_note": "星级序位增加一级",
+          "n_obs": 94,
+          "n_hotels": 82,
+          "covariance": "cluster"
+        },
+        "rating_distance_block": {
+          "check_id": "D05",
+          "spec_id": "d05_hotel_sort_distance_asc",
+          "outcome": "log_median_display_price",
+          "canonical_term": "amap_rating",
+          "model_term": "amap_rating",
+          "estimate": 1.0820537977631752,
+          "std_error": 0.14431880015303572,
+          "ci_low": 0.7991941471711916,
+          "ci_high": 1.3649134483551588,
+          "p_value": 6.496542462244931e-14,
+          "direction": "positive",
+          "effect_pct": 11.427657176057249,
+          "effect_ci_low_pct": 8.31997741975008,
+          "effect_ci_high_pct": 14.624495679419347,
+          "effect_scale_note": "高德评分增加0.1分",
+          "n_obs": 46,
+          "n_hotels": 41,
+          "covariance": "cluster"
+        },
+        "rating_score_block": {
+          "check_id": "D05",
+          "spec_id": "d05_hotel_sort_rate_desc",
+          "outcome": "log_median_display_price",
+          "canonical_term": "amap_rating",
+          "model_term": "amap_rating",
+          "estimate": -0.0810481400083436,
+          "std_error": 0.44677777938151975,
+          "ci_low": -0.9567164966889042,
+          "ci_high": 0.794620216672217,
+          "p_value": 0.8560489621114131,
+          "direction": "negative",
+          "effect_pct": -0.8072058547860417,
+          "effect_ci_low_pct": -9.12376404929136,
+          "effect_ci_high_pct": 8.27044394391061,
+          "effect_scale_note": "高德评分增加0.1分",
+          "n_obs": 48,
+          "n_hotels": 41,
+          "covariance": "cluster"
+        }
+      },
+      "required_caveat": "酒店属性只作相关性解释。"
+    },
+    {
+      "claim_id": "RQ4",
+      "question": "景点距离、最近地铁距离和1公里地铁站数量与价格、搜索可见性有何关联？",
+      "validated_conclusion": "景区距离和最近地铁距离没有稳定多变量关联；地铁站数量主规格约高10.7%，但显著性随异常值和商圈规格变化，属于边界证据；可见性模型5个关注变量中有0个达到5%阈值。",
+      "status": "retain_as_null_and_borderline",
+      "evidence": {
+        "metro_station_main": {
+          "check_id": "D06",
+          "spec_id": "d06_with_query_block_control",
+          "outcome": "log_median_display_price",
+          "canonical_term": "metro_station_count",
+          "model_term": "metro_station_count_1km",
+          "estimate": 0.10155701840211254,
+          "std_error": 0.04903280134653671,
+          "ci_low": 0.005454493701793517,
+          "ci_high": 0.19765954310243156,
+          "p_value": 0.03833957570077696,
+          "direction": "positive",
+          "effect_pct": 10.689302986453342,
+          "effect_ci_low_pct": 0.5469396536049498,
+          "effect_ci_high_pct": 21.85474603042865,
+          "effect_scale_note": "1公里内地铁站增加一个",
+          "n_obs": 94,
+          "n_hotels": 82,
+          "covariance": "cluster"
+        },
+        "visibility_significant_terms": 0
+      },
+      "required_caveat": "空间变量非因果；可见性样本不含从未出现酒店。"
+    },
+    {
+      "claim_id": "RQ5",
+      "question": "两个查询块的样本结构、价格分布、返回规模和搜索可见性有何差异？",
+      "validated_conclusion": "两个查询块均完成252个场景且酒店集合无交集；块间价格、酒店数和返回规模差异是采样结构差异，不能解释为排序效果。",
+      "status": "retain_as_design_limitation",
+      "evidence": {
+        "query_blocks": [
+          {
+            "reference_query_block": "sort_distance_asc",
+            "observations": 1320,
+            "hotels": 48,
+            "attractions": 6,
+            "dates": 42,
+            "minimum_price": 35.0,
+            "median_price": 269.0,
+            "mean_price": 356.6810606060606,
+            "maximum_price": 1876.0,
+            "planned_contexts": 252,
+            "mean_hotels_per_context": 5.238095238095238,
+            "hotel_overlap_with_other_blocks": 0
+          },
+          {
+            "reference_query_block": "sort_rate_desc",
+            "observations": 2291,
+            "hotels": 51,
+            "attractions": 6,
+            "dates": 42,
+            "minimum_price": 89.0,
+            "median_price": 331.0,
+            "mean_price": 393.77608031427326,
+            "maximum_price": 2519.0,
+            "planned_contexts": 252,
+            "mean_hotels_per_context": 9.091269841269842,
+            "hotel_overlap_with_other_blocks": 0
+          }
+        ]
+      },
+      "required_caveat": "排序方式与酒店身份完全混杂。"
+    }
+  ],
+  "removed_or_downgraded_claims": [
+    {
+      "claim": "上海欢乐谷稳定为最低价景区",
+      "action": "downgraded",
+      "reason": "评分排序块中最低中位价景区为上海海昌海洋公园。"
+    },
+    {
+      "claim": "高德评分与价格稳定正相关",
+      "action": "removed_from_headline",
+      "reason": "评分排序块内评分系数接近零且方向转负。"
+    }
+  ],
+  "required_caveats": [
+    "展示价不是结算价或最终支付价。",
+    "未进入Top 10不能解释为售罄。",
+    "两个查询块酒店集合无交集，块间比较不具有因果含义。",
+    "高德空间与酒店属性变量只用于相关性分析。",
+    "POI计数对不完整记录是返回下界。",
+    "可见性样本只包含至少出现过一次的酒店。"
+  ]
+}

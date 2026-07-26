@@ -1,0 +1,12 @@
+﻿field,grain,non_null_count,row_count,coverage_rate
+display_price,正式观测,3611,3611,1.0
+attraction_distance_km,正式观测,3332,3611,0.9227360841872058
+amap_hotel_longitude,酒店,92,99,0.9292929292929293
+amap_rating,酒店,89,99,0.898989898989899
+business_area,酒店,66,99,0.6666666666666666
+hotel_typecode,酒店,89,99,0.898989898989899
+nearest_metro_distance_m,酒店,89,99,0.898989898989899
+metro_station_count_1km,酒店,92,99,0.9292929292929293
+nearby_hotel_count_1km,酒店,92,99,0.9292929292929293
+restaurant_count_500m,酒店,92,99,0.9292929292929293
+convenience_store_count_500m,酒店,92,99,0.9292929292929293

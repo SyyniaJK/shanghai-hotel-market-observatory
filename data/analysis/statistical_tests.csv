@@ -1,0 +1,3 @@
+﻿test_id,research_question,method,grain,statistic,p_value,n,caveat
+rq1_attraction_price_kruskal,1,Kruskal-Wallis,酒店—景区中位展示价,13.71049699517264,0.01755681642347095,113,酒店可能在多个景区出现，检验作为描述性证据
+rq2_date_group_premium_kruskal,2,Kruskal-Wallis,酒店—景区—入住日期相对近期基准溢价,231.8384919540612,4.3163416689845466e-48,3611,重复酒店观测不独立，主结论以酒店固定效应模型为准
