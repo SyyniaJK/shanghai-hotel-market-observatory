@@ -1,0 +1,13 @@
+{
+  "run_id": "collect_study_20260726T142822706377_10f904ab",
+  "operation": "collect-study",
+  "started_at": "2026-07-26T14:28:22+08:00",
+  "finished_at": "2026-07-26T14:33:56+08:00",
+  "status": "failed",
+  "success_count": 253,
+  "empty_count": 0,
+  "error_count": 1,
+  "retry_count": 0,
+  "duration_seconds": 333.381,
+  "error_message": ""
+}

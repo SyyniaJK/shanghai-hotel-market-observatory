@@ -1,0 +1,105 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_study_20260726T122632555233_949dce07",
+  "collected_at": "2026-07-26T12:32:13+08:00",
+  "metadata": {
+    "study_label": "cross_section_2026_summer",
+    "query_block": "sort_distance_asc",
+    "query_sort": "distance_asc",
+    "hotel_stars_filter": "",
+    "attraction_id": "SH_DISNEY",
+    "attraction_name": "上海迪士尼度假区",
+    "checkin_date": "2026-10-01",
+    "checkout_date": "2026-10-02"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "上海市浦东新区御青路315-317号",
+          "brandName": "首旅如家",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2023-01-01",
+          "detailUrl": "https://a.feizhu.com/3hznsL",
+          "interestsPoi": "近御桥(地铁站)",
+          "latitude": "31.1575568",
+          "longitude": "121.572697",
+          "mainPic": "https://img.alicdn.com/imgextra/i3/6000000005227/O1CN01KoKrcp1oU1Fgoo3lp_!!6000000005227-0-hotel.jpg",
+          "name": "如家-上海新国际博览中心御桥地铁站店",
+          "price": "¥383",
+          "rate": null,
+          "shId": "51131052",
+          "star": "经济型"
+        },
+        {
+          "address": "张江镇川北公路3045号。",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2018-12-01",
+          "detailUrl": "https://a.feizhu.com/232rai",
+          "interestsPoi": "近广兰路(地铁站)",
+          "latitude": "31.206594",
+          "longitude": "121.61251",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000007837/O1CN01xeg9kB27lOaw3MTkY_!!6000000007837-0-hotel.jpg",
+          "name": "上海天府商务旅店",
+          "price": "¥169",
+          "rate": null,
+          "shId": "12636852",
+          "star": "经济型"
+        },
+        {
+          "address": "浦东新区横沔新镇川周公路3059号。",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2014",
+          "detailUrl": "https://a.feizhu.com/2UHjUk",
+          "interestsPoi": "近秀沿路(地铁站)",
+          "latitude": "31.138725",
+          "longitude": "121.609041",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/O1CN01vwPqfk1FrpPd2nFUm_!!4611686018427380253-0-fliggy_content_upload_image.jpg",
+          "name": "上海新源旅馆",
+          "price": "¥35",
+          "rate": null,
+          "shId": "50323601",
+          "star": "经济型"
+        },
+        {
+          "address": "上海市浦东新区唐龙路730号",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2021",
+          "detailUrl": "https://a.feizhu.com/2N9F3e",
+          "interestsPoi": "近唐镇(地铁站)",
+          "latitude": "31.2205",
+          "longitude": "121.654",
+          "mainPic": "https://img.alicdn.com/imgextra/i2/6000000004442/O1CN01u5zdxg1igUDromLbI_!!6000000004442-0-hotel.jpg",
+          "name": "全季上海唐镇地铁站酒店",
+          "price": "¥377",
+          "rate": null,
+          "shId": "69373033",
+          "star": "舒适型"
+        },
+        {
+          "address": "上海市浦东新区周祝公路2096号。",
+          "brandName": "菲住",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2026-02-06",
+          "detailUrl": "https://a.feizhu.com/02PpKa",
+          "interestsPoi": "近上海市六灶中学",
+          "latitude": "31.114198",
+          "longitude": "121.688558",
+          "mainPic": "https://img.alicdn.com/imgextra/i4/6000000000584/O1CN01a8hnWK1GBWRbxl7Lv_!!6000000000584-2-hotel.png",
+          "name": "上海尚朵酒店(国际旅游度假区店)",
+          "price": "¥175",
+          "rate": null,
+          "shId": "50192981",
+          "star": "经济型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}

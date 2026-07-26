@@ -71,8 +71,9 @@ def build_search_hotel_arguments(
     checkout_date: date | str,
     hotel_types: str = "酒店",
     sort: str = "distance_asc",
+    hotel_stars: str = "",
 ) -> list[str]:
-    return [
+    arguments = [
         "search-hotel",
         "--dest-name",
         str(destination_name),
@@ -87,6 +88,9 @@ def build_search_hotel_arguments(
         "--check-out-date",
         str(checkout_date),
     ]
+    if str(hotel_stars).strip():
+        arguments.extend(["--hotel-stars", str(hotel_stars).strip()])
+    return arguments
 
 
 def parse_cny_price(value: Any) -> float | None:
@@ -178,6 +182,7 @@ def parse_hotel_search_response(payload: dict[str, Any]) -> tuple[list[dict[str,
                 "score": to_float(item.get("score")),
                 "score_description": str(item.get("scoreDesc") or "").strip(),
                 "review_text": str(item.get("review") or "").strip(),
+                "interests_poi": str(item.get("interestsPoi") or "").strip(),
                 "longitude": to_float(item.get("longitude")),
                 "latitude": to_float(item.get("latitude")),
                 "detail_url": str(item.get("detailUrl") or "").strip(),
@@ -245,12 +250,14 @@ class FlyAIClient:
         checkout_date: date | str,
         hotel_types: str = "酒店",
         sort: str = "distance_asc",
+        hotel_stars: str = "",
     ) -> dict[str, Any]:
         command = self._command_prefix() + build_search_hotel_arguments(
             destination_name=destination_name,
             poi_name=poi_name,
             hotel_types=hotel_types,
             sort=sort,
+            hotel_stars=hotel_stars,
             checkin_date=checkin_date,
             checkout_date=checkout_date,
         )
@@ -287,8 +294,8 @@ class FlyAIClient:
                     lowered = combined.lower()
                     if any(marker in lowered for marker in RISK_CONTROL_MARKERS):
                         raise FlyAIRiskControlError(
-                            "飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，"
-                            "以免加重限制；已完成场景可用相同快照标签续跑。"
+                            "飞猪AI服务端触发风控（HTTP 403）。"
+                            "采集编排器将保存断点并按配置冷却后重试。"
                         )
                     if any(marker in lowered for marker in FATAL_ERROR_MARKERS):
                         raise FlyAIFatalError(str(error))
@@ -316,8 +323,8 @@ class FlyAIClient:
                     marker in lowered_serialized for marker in RISK_CONTROL_MARKERS
                 ):
                     raise FlyAIRiskControlError(
-                        "飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，"
-                        "以免加重限制；已完成场景可用相同快照标签续跑。"
+                        "飞猪AI服务端触发风控（HTTP 403）。"
+                        "采集编排器将保存断点并按配置冷却后重试。"
                     )
                 if any(
                     marker in lowered_serialized for marker in FATAL_ERROR_MARKERS

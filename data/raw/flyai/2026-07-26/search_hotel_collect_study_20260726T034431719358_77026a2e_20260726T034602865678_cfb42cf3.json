@@ -1,0 +1,41 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_study_20260726T034431719358_77026a2e",
+  "collected_at": "2026-07-26T03:46:02+08:00",
+  "metadata": {
+    "study_label": "cross_section_2026_summer",
+    "query_block": "sort_distance_asc",
+    "query_sort": "distance_asc",
+    "hotel_stars_filter": "",
+    "attraction_id": "SH_BUND",
+    "attraction_name": "外滩-南京东路",
+    "checkin_date": "2026-08-16",
+    "checkout_date": "2026-08-17"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "上海市浦东新区浦东大道1622号一，二，三层，1624-1636(双号)二，三层，1642-1652(双号)二，三层及1654-1662(双号)三层",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2026-03-20",
+          "detailUrl": "https://a.feizhu.com/20cVHT",
+          "interestsPoi": null,
+          "latitude": "31.244428",
+          "longitude": "121.541868",
+          "mainPic": "https://img.alicdn.com/imgextra/i2/6000000008035/O1CN01rzA6B629E5XE27D85_!!6000000008035-0-hotel.jpg",
+          "name": "汉庭上海陆家嘴昌邑路地铁站酒店",
+          "price": "¥369",
+          "rate": null,
+          "shId": "90566051",
+          "star": "舒适型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}

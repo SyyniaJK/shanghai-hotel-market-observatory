@@ -1,0 +1,13 @@
+{
+  "run_id": "collect_prices_20260726T015705007806_537dc4a7",
+  "operation": "collect-prices",
+  "started_at": "2026-07-26T01:57:05+08:00",
+  "finished_at": "2026-07-26T01:57:05+08:00",
+  "status": "failed",
+  "success_count": 0,
+  "empty_count": 0,
+  "error_count": 1,
+  "retry_count": 0,
+  "duration_seconds": 0.443,
+  "error_message": "飞猪AI服务端触发风控（HTTP 403）。本次不会自动重试，以免加重限制；已完成场景可用相同快照标签续跑。 当前快照已安全保存 97/120 个场景；至少冷却 17 分钟后再续跑。"
+}

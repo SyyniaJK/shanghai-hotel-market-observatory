@@ -1,0 +1,105 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_study_20260726T122632555233_949dce07",
+  "collected_at": "2026-07-26T13:16:49+08:00",
+  "metadata": {
+    "study_label": "cross_section_2026_summer",
+    "query_block": "sort_distance_asc",
+    "query_sort": "distance_asc",
+    "hotel_stars_filter": "",
+    "attraction_id": "SH_HAPPY_VALLEY",
+    "attraction_name": "上海欢乐谷",
+    "checkin_date": "2026-10-07",
+    "checkout_date": "2026-10-08"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "上海市青浦区沪青平公路1923号",
+          "brandName": "希尔顿",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2025-01-20",
+          "detailUrl": "https://a.feizhu.com/0vuhK4",
+          "interestsPoi": "近蟠祥路·国家会计学院(地铁站)",
+          "latitude": "31.166273",
+          "longitude": "121.276696",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000003067/O1CN01blCmoz1YWjn73ITLI_!!6000000003067-0-hotel.jpg",
+          "name": "上海大虹桥灿辉希尔顿酒店",
+          "price": "¥638",
+          "rate": null,
+          "shId": "83437074",
+          "star": "豪华型"
+        },
+        {
+          "address": "崧润路1163号 【 青浦城区 】",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2019",
+          "detailUrl": "https://a.feizhu.com/41FpMq",
+          "interestsPoi": "近汇金路(地铁站)",
+          "latitude": "31.165456",
+          "longitude": "121.158353",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000007850/O1CN01el12AH27rMDsQr4Aj_!!6000000007850-2-hotel.png",
+          "name": "上海如意宾馆",
+          "price": "¥238",
+          "rate": null,
+          "shId": "57138095",
+          "star": "经济型"
+        },
+        {
+          "address": "上海 松江区 新松江路1109号",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2019-02-01",
+          "detailUrl": "https://a.feizhu.com/2NPOyN",
+          "interestsPoi": "近南部阳光翠庭",
+          "latitude": "31.038465",
+          "longitude": "121.215099",
+          "mainPic": "https://img.alicdn.com/imgextra/i4/6000000001872/O1CN01HfppSZ1PhQNk4lylI_!!6000000001872-0-hotel.jpg",
+          "name": "青季酒店(上海松江大学城店)",
+          "price": "¥279",
+          "rate": null,
+          "shId": "55953047",
+          "star": "经济型"
+        },
+        {
+          "address": "上海市松江区江学路810弄10号",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2019",
+          "detailUrl": "https://a.feizhu.com/2726Vk",
+          "interestsPoi": "近东鼎购物中心",
+          "latitude": "31.038143",
+          "longitude": "121.212791",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/6000000005874/O1CN01IjVQTP1tGLbRFjxOX_!!6000000005874-2-hotel.png",
+          "name": "99优选酒店(上海松江大学城江学路店)",
+          "price": "¥129",
+          "rate": null,
+          "shId": "59026009",
+          "star": "经济型"
+        },
+        {
+          "address": "上海松江区文涵路850号。",
+          "brandName": "菲住",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2018",
+          "detailUrl": "https://a.feizhu.com/0SvLcg",
+          "interestsPoi": "近松江大学城",
+          "latitude": "31.039167",
+          "longitude": "121.18624",
+          "mainPic": "https://img.alicdn.com/imgextra/i4/O1CN01J0t61d1vKaWtbUsEx_!!4611686018427385866-0-fliggy_content_upload_image.jpg",
+          "name": "上海四叶草宾馆",
+          "price": "¥129",
+          "rate": null,
+          "shId": "50194273",
+          "star": "经济型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}

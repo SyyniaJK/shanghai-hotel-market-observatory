@@ -1,0 +1,89 @@
+{
+  "source": "flyai",
+  "operation": "search_hotel",
+  "run_id": "collect_study_20260726T122632555233_949dce07",
+  "collected_at": "2026-07-26T13:20:58+08:00",
+  "metadata": {
+    "study_label": "cross_section_2026_summer",
+    "query_block": "sort_distance_asc",
+    "query_sort": "distance_asc",
+    "hotel_stars_filter": "",
+    "attraction_id": "SH_YUYUAN",
+    "attraction_name": "豫园-城隍庙",
+    "checkin_date": "2026-09-19",
+    "checkout_date": "2026-09-20"
+  },
+  "payload": {
+    "data": {
+      "itemList": [
+        {
+          "address": "淮海中路935号，近茂名路",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2019-01-01",
+          "detailUrl": "https://a.feizhu.com/0RUSyY",
+          "interestsPoi": "近静安寺",
+          "latitude": "31.216894",
+          "longitude": "121.459624",
+          "mainPic": "https://img.alicdn.com/imgextra/i3/O1CN01NV8PHD1QAjvLooUa7_!!4611686018427381648-0-fliggy_content_upload_image.jpg",
+          "name": "上海美臣大酒店",
+          "price": "¥629",
+          "rate": null,
+          "shId": "10051339",
+          "star": "三星级"
+        },
+        {
+          "address": "东大名路1191号。",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2018-01-01",
+          "detailUrl": "https://a.feizhu.com/2WYRR0",
+          "interestsPoi": "近陆家嘴",
+          "latitude": "31.252247",
+          "longitude": "121.510574",
+          "mainPic": "https://img.alicdn.com/imgextra/i3/6000000000074/O1CN01AO1Oez1CPwRbEz913_!!6000000000074-2-hotel.png",
+          "name": "桔子水晶上海北外滩酒店",
+          "price": "¥644",
+          "rate": null,
+          "shId": "50113743",
+          "star": "高档型"
+        },
+        {
+          "address": "普陀区中江路823号",
+          "brandName": "首旅如家",
+          "commissionMoneyYuan": null,
+          "decorationTime": "2021-01-01",
+          "detailUrl": "https://a.feizhu.com/206uvv",
+          "interestsPoi": "近环球港",
+          "latitude": "31.231437",
+          "longitude": "121.392368",
+          "mainPic": "https://img.alicdn.com/imgextra/i4/6000000003507/O1CN01RevAGZ1bmG8dYR3qK_!!6000000003507-2-hotel.png",
+          "name": "如家商旅(金标)-上海长风公园大渡河路地铁站店",
+          "price": "¥356",
+          "rate": null,
+          "shId": "10584696",
+          "star": "舒适型"
+        },
+        {
+          "address": "梅花路1108号 ，近芳甸路。",
+          "brandName": null,
+          "commissionMoneyYuan": null,
+          "decorationTime": "2011",
+          "detailUrl": "https://a.feizhu.com/40bRdX",
+          "interestsPoi": "近上海新国际博览中心",
+          "latitude": "31.20988",
+          "longitude": "121.561706",
+          "mainPic": "https://img.alicdn.com/imgextra/i1/O1CN01O0cM2I24Miutk5Rss_!!4611686018427387089-0-fliggy_content_upload_image.jpg",
+          "name": "上海喜玛拉雅酒店",
+          "price": "¥853",
+          "rate": null,
+          "shId": "10083305",
+          "star": "豪华型"
+        }
+      ]
+    },
+    "message": "success",
+    "status": 0,
+    "systemMessage": null
+  }
+}

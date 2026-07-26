@@ -1,0 +1,13 @@
+{
+  "run_id": "test_amap_20260725T231728292937_371449e5",
+  "operation": "test-amap",
+  "started_at": "2026-07-25T23:17:28+08:00",
+  "finished_at": "2026-07-25T23:17:28+08:00",
+  "status": "success",
+  "success_count": 3,
+  "empty_count": 0,
+  "error_count": 0,
+  "retry_count": 0,
+  "duration_seconds": 0.444,
+  "error_message": null
+}

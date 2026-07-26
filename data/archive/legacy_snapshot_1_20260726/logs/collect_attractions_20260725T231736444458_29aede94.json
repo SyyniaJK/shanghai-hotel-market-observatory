@@ -1,0 +1,13 @@
+{
+  "run_id": "collect_attractions_20260725T231736444458_29aede94",
+  "operation": "collect-attractions",
+  "started_at": "2026-07-25T23:17:36+08:00",
+  "finished_at": "2026-07-25T23:17:38+08:00",
+  "status": "success",
+  "success_count": 5,
+  "empty_count": 0,
+  "error_count": 0,
+  "retry_count": 0,
+  "duration_seconds": 2.223,
+  "error_message": null
+}

@@ -15,7 +15,14 @@ from .cleaning import clean_search_data
 from .database import load_database
 from .flyai import FlyAIClient, parse_hotel_search_response
 from .poi_pipeline import collect_attractions
-from .price_pipeline import collect_prices, load_target_dates, validate_future_dates
+from .price_pipeline import (
+    archive_legacy_data,
+    collect_study,
+    load_query_blocks,
+    load_target_dates,
+    validate_future_dates,
+    validate_study_label,
+)
 from .quality import build_quality_report
 from .settings import (
     CredentialError,
@@ -26,6 +33,7 @@ from .settings import (
     load_project_config,
 )
 from .storage import RunTracker, configure_logging, save_raw_json
+from .utils import compact_timestamp
 
 
 LOGGER = logging.getLogger("shanghai_hotel_data")
@@ -56,6 +64,77 @@ def _flyai_client() -> FlyAIClient:
     )
 
 
+def _default_study_label(config: dict[str, object]) -> str:
+    return validate_study_label(
+        str(config.get("default_study_label", "cross_section_2026_summer"))
+    )
+
+
+def _local_flyai_bundle() -> Path:
+    return (
+        PROJECT_ROOT
+        / "node_modules"
+        / "@fly-ai"
+        / "flyai-cli"
+        / "dist"
+        / "flyai-bundle.cjs"
+    )
+
+
+def _runtime_preflight(*, require_amap: bool) -> dict[str, bool]:
+    credentials = load_credentials()
+    if require_amap:
+        credentials.require_amap()
+    credentials.require_flyai()
+    node_ready = bool(shutil.which("node"))
+    flyai_ready = _local_flyai_bundle().exists()
+    if not node_ready:
+        raise RuntimeError("找不到 node.exe，请先安装 Node.js 18 或更高版本。")
+    if not flyai_ready:
+        raise RuntimeError(
+            "缺少项目本地飞猪AI CLI，请先在项目目录运行 npm.cmd install。"
+        )
+    return {
+        "node_on_path": node_ready,
+        "project_local_flyai_cli_installed": flyai_ready,
+        "amap_key_configured": bool(credentials.amap_key),
+        "flyai_api_key_configured": bool(credentials.flyai_api_key),
+    }
+
+
+def _attractions_ready(config: dict[str, object]) -> bool:
+    path = DATA_DIR / "processed" / "attractions.csv"
+    if not path.exists():
+        return False
+    try:
+        frame = pd.read_csv(path, dtype=str)
+    except (OSError, pd.errors.ParserError):
+        return False
+    expected = {
+        str(item["attraction_id"])
+        for item in config.get("attractions", [])
+        if isinstance(item, dict) and item.get("attraction_id")
+    }
+    actual = (
+        set(frame["attraction_id"].dropna().astype(str))
+        if "attraction_id" in frame
+        else set()
+    )
+    return len(frame) == len(expected) == 6 and actual == expected
+
+
+def _enable_overnight_log(study_label: str) -> Path:
+    path = (
+        DATA_DIR
+        / "logs"
+        / f"overnight_{study_label}_{compact_timestamp()}.log"
+    )
+    handler = logging.FileHandler(path, encoding="utf-8")
+    handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
+    logging.getLogger().addHandler(handler)
+    return path
+
+
 def command_test_amap(args: argparse.Namespace) -> dict[str, object]:
     client = _amap_client()
     config = load_project_config()
@@ -75,7 +154,7 @@ def command_test_amap(args: argparse.Namespace) -> dict[str, object]:
         tracker.record.success_count = len(pois)
         return {
             "ok": bool(pois),
-            "message": "高德Key有效，测试响应已保存且未记录Key。",
+            "message": "高德Key有效；测试响应已保存，日志中不记录Key。",
             "results": [
                 {
                     "name": row["name_raw"],
@@ -108,7 +187,8 @@ def command_test_flyai(args: argparse.Namespace) -> dict[str, object]:
             destination_name=str(config.get("flyai_destination_name", "上海")),
             poi_name=str(attraction["name"]),
             hotel_types=str(config.get("flyai_hotel_types", "酒店")),
-            sort=str(config.get("flyai_sort", "distance_asc")),
+            sort="distance_asc",
+            hotel_stars="",
             checkin_date=checkin.isoformat(),
             checkout_date=checkout.isoformat(),
         )
@@ -119,6 +199,8 @@ def command_test_flyai(args: argparse.Namespace) -> dict[str, object]:
             run_id=tracker.run_id,
             metadata={
                 "test_only": True,
+                "query_sort": "distance_asc",
+                "hotel_stars_filter": "",
                 "attraction_id": attraction["attraction_id"],
                 "checkin_date": checkin.isoformat(),
                 "checkout_date": checkout.isoformat(),
@@ -133,9 +215,9 @@ def command_test_flyai(args: argparse.Namespace) -> dict[str, object]:
             "ok": ready,
             "ready_for_bulk_collection": ready,
             "message": (
-                "飞猪AI Key、项目本地CLI、JSON结构和展示价格字段均验证通过。"
+                "飞猪AI Key、本地CLI、JSON结构和展示价格字段均验证通过。"
                 if ready
-                else "调用已完成，但没有解析到带展示价格的酒店；暂不要开始批量采集。"
+                else "调用完成，但没有解析到带展示价格的酒店；暂不要开始批量采集。"
             ),
             "attraction": attraction["name"],
             "checkin_date": checkin.isoformat(),
@@ -146,14 +228,91 @@ def command_test_flyai(args: argparse.Namespace) -> dict[str, object]:
         }
 
 
-def command_collect_prices(args: argparse.Namespace) -> dict[str, object]:
+def _legacy_data_present() -> bool:
+    return any(
+        path.exists()
+        for path in (
+            DATA_DIR / "interim" / "search_observations_raw.csv",
+            DATA_DIR / "interim" / "flyai_runs",
+            DATA_DIR / "processed" / "search_changes.csv",
+        )
+    )
+
+
+def _prepare_new_study(config: dict[str, object]) -> dict[str, object]:
+    archive_result = archive_legacy_data()
+    ensure_data_directories()
+    attractions_collected = False
+    if not _attractions_ready(config):
+        collect_attractions(_amap_client(), config)
+        attractions_collected = True
+    return {
+        "archive": archive_result,
+        "attractions_collected": attractions_collected,
+    }
+
+
+def command_collect_study(args: argparse.Namespace) -> dict[str, object]:
+    config = load_project_config()
+    study_label = validate_study_label(
+        args.study_label or _default_study_label(config)
+    )
+    require_amap = not _attractions_ready(config) or _legacy_data_present()
+    runtime = _runtime_preflight(require_amap=require_amap)
+    preparation = _prepare_new_study(config)
+    if preparation["archive"]["archived"]:
+        configure_logging(args.verbose)
     dates = Path(args.target_dates).resolve() if args.target_dates else None
-    return collect_prices(
+    result = collect_study(
         _flyai_client(),
-        load_project_config(),
-        snapshot_label=args.snapshot_label,
+        config,
+        study_label=study_label,
         target_dates_path=dates,
     )
+    return {
+        **result,
+        "runtime": runtime,
+        "preparation": preparation,
+    }
+
+
+def command_run_overnight(args: argparse.Namespace) -> dict[str, object]:
+    config = load_project_config()
+    study_label = validate_study_label(
+        args.study_label or _default_study_label(config)
+    )
+    require_amap = not _attractions_ready(config) or _legacy_data_present()
+    runtime = _runtime_preflight(require_amap=require_amap)
+    preparation = _prepare_new_study(config)
+    if preparation["archive"]["archived"]:
+        configure_logging(args.verbose)
+    overnight_log = _enable_overnight_log(study_label)
+    LOGGER.info("夜间采集日志：%s", overnight_log)
+    collection = collect_study(
+        _flyai_client(),
+        config,
+        study_label=study_label,
+    )
+    cleaned = clean_search_data()
+    database = load_database()
+    quality = build_quality_report(study_label=study_label)
+    target_met = (
+        int(cleaned["canonical_priced_observations"])
+        >= int(config.get("target_priced_observations", 1500))
+    )
+    exit_code = 0 if target_met and quality["status"] == "passed" else 3
+    return {
+        "study_label": study_label,
+        "status": "passed" if exit_code == 0 else "needs_attention",
+        "runtime": runtime,
+        "preparation": preparation,
+        "collection": collection,
+        "cleaning": cleaned,
+        "database": database,
+        "quality_report_status": quality["status"],
+        "overnight_log": str(overnight_log),
+        "_exit_code": exit_code,
+    }
 
 
 def command_clean(args: argparse.Namespace) -> dict[str, object]:
@@ -166,21 +325,23 @@ def command_load_db(args: argparse.Namespace) -> dict[str, int | str]:
 
 
 def command_quality(args: argparse.Namespace) -> dict[str, object]:
-    return build_quality_report()
+    return build_quality_report(study_label=args.study_label)
 
 
 def command_status(args: argparse.Namespace) -> dict[str, object]:
     credentials = load_credentials()
     config = load_project_config()
     target_dates = load_target_dates()
+    blocks = load_query_blocks(config)
     files: dict[str, dict[str, int | bool]] = {}
     for relative in (
         "processed/attractions.csv",
-        "interim/search_observations_raw.csv",
+        "interim/search_exposures_raw.csv",
+        "processed/search_exposures.csv",
         "processed/hotels.csv",
         "processed/search_observations.csv",
-        "processed/search_changes.csv",
         "processed/attraction_date_summary.csv",
+        "processed/query_blocks.csv",
         "shanghai_hotel_prices.sqlite",
     ):
         path = DATA_DIR / relative
@@ -188,24 +349,27 @@ def command_status(args: argparse.Namespace) -> dict[str, object]:
             "exists": path.exists(),
             "size_bytes": path.stat().st_size if path.exists() else 0,
         }
-    labels: list[str] = []
-    raw_path = DATA_DIR / "interim" / "search_observations_raw.csv"
-    if raw_path.exists():
-        try:
-            frame = pd.read_csv(raw_path, usecols=["snapshot_label"], dtype=str)
-            labels = sorted(frame["snapshot_label"].dropna().unique().tolist())
-        except (OSError, ValueError, pd.errors.ParserError):
-            labels = []
+    manifests: dict[str, object] = {}
+    manifest_dir = DATA_DIR / "interim" / "study_runs"
+    if manifest_dir.exists():
+        for path in sorted(manifest_dir.glob("*.json")):
+            try:
+                value = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                continue
+            block_values = list((value.get("blocks") or {}).values())
+            manifests[path.stem] = {
+                "status": value.get("status"),
+                "completed_blocks": sum(
+                    item.get("status") == "finalized" for item in block_values
+                ),
+                "canonical_priced_observations": value.get(
+                    "canonical_priced_observations", 0
+                ),
+                "risk_control_events": value.get("risk_control_events", 0),
+            }
+    expected_contexts = len(config["attractions"]) * len(target_dates)
     max_per_query = int(config.get("flyai_max_results_per_query", 10))
-    expected_queries = len(config["attractions"]) * len(target_dates)
-    local_bundle = (
-        PROJECT_ROOT
-        / "node_modules"
-        / "@fly-ai"
-        / "flyai-cli"
-        / "dist"
-        / "flyai-bundle.cjs"
-    )
     return {
         "credentials": {
             "amap_key_configured": bool(credentials.amap_key),
@@ -213,24 +377,20 @@ def command_status(args: argparse.Namespace) -> dict[str, object]:
         },
         "runtime": {
             "node_on_path": bool(shutil.which("node")),
-            "project_local_flyai_cli_installed": local_bundle.exists(),
+            "project_local_flyai_cli_installed": _local_flyai_bundle().exists(),
         },
         "collection_plan": {
+            "study_mode": "single_wave_multi_strategy_cross_section",
+            "default_study_label": _default_study_label(config),
             "attractions": len(config["attractions"]),
             "target_dates": len(target_dates),
-            "target_snapshots": int(config["target_snapshot_count"]),
-            "queries_per_snapshot": expected_queries,
-            "maximum_rows_per_snapshot": expected_queries * max_per_query,
-            "maximum_rows_total": (
-                expected_queries
-                * max_per_query
-                * int(config["target_snapshot_count"])
+            "query_blocks": len(blocks),
+            "contexts_per_block": expected_contexts,
+            "maximum_exposures_per_block": expected_contexts * max_per_query,
+            "target_priced_observations": int(
+                config.get("target_priced_observations", 1500)
             ),
-            "required_snapshot_interval_hours": [
-                config.get("minimum_snapshot_interval_hours", 22),
-                config.get("maximum_snapshot_interval_hours", 26),
-            ],
-            "completed_snapshot_labels": labels,
+            "study_runs": manifests,
         },
         "files": files,
     }
@@ -239,7 +399,10 @@ def command_status(args: argparse.Namespace) -> dict[str, object]:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="hotel-data",
-        description="上海5个景区附近酒店搜索展示价与Top 10搜索可见性数据工程",
+        description=(
+            "上海6个景区、42个入住日期的酒店搜索展示价与"
+            "搜索可见性横截面数据工程"
+        ),
     )
     parser.add_argument("--verbose", action="store_true", help="输出调试日志")
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -249,7 +412,7 @@ def build_parser() -> argparse.ArgumentParser:
     test_amap.set_defaults(func=command_test_amap)
 
     attractions = subparsers.add_parser(
-        "collect-attractions", help="用高德采集5个研究景点"
+        "collect-attractions", help="用高德采集6个研究景点"
     )
     attractions.set_defaults(func=command_collect_attractions)
 
@@ -259,18 +422,30 @@ def build_parser() -> argparse.ArgumentParser:
     test_flyai.add_argument("--target-dates", help="自定义入住日期CSV路径")
     test_flyai.set_defaults(func=command_test_flyai)
 
-    prices = subparsers.add_parser(
-        "collect-prices", help="采集一次5景点×24日期的搜索展示价快照"
+    collect = subparsers.add_parser(
+        "collect-study",
+        help="创建或恢复单轮多策略研究，按完整采集块运行至达到1500条",
     )
-    prices.add_argument(
-        "--snapshot-label",
-        required=True,
-        help="本轮唯一标签，例如 snapshot_1 或 snapshot_2",
+    collect.add_argument(
+        "--study-label",
+        help="研究标签；默认 cross_section_2026_summer",
     )
-    prices.add_argument("--target-dates", help="自定义入住日期CSV路径")
-    prices.set_defaults(func=command_collect_prices)
+    collect.add_argument("--target-dates", help="自定义入住日期CSV路径")
+    collect.set_defaults(func=command_collect_study)
 
-    clean = subparsers.add_parser("clean", help="清洗搜索观测并比较两次快照")
+    overnight = subparsers.add_parser(
+        "run-overnight",
+        help="自动归档、采集、清洗、入库并生成质量报告",
+    )
+    overnight.add_argument(
+        "--study-label",
+        help="研究标签；默认 cross_section_2026_summer",
+    )
+    overnight.set_defaults(func=command_run_overnight)
+
+    clean = subparsers.add_parser(
+        "clean", help="清洗曝光并生成跨排序去重正式观测"
+    )
     clean.set_defaults(func=command_clean)
 
     database = subparsers.add_parser("load-db", help="重建并加载SQLite数据库")
@@ -280,9 +455,15 @@ def build_parser() -> argparse.ArgumentParser:
     quality = subparsers.add_parser(
         "quality-report", help="生成JSON和Markdown数据质量报告"
     )
+    quality.add_argument(
+        "--study-label",
+        help="研究标签；默认读取 project.json",
+    )
     quality.set_defaults(func=command_quality)
 
-    status = subparsers.add_parser("status", help="查看凭证、运行时和阶段文件状态")
+    status = subparsers.add_parser(
+        "status", help="查看凭证、运行时、采集计划和阶段文件状态"
+    )
     status.set_defaults(func=command_status)
     return parser
 
@@ -295,12 +476,24 @@ def main(argv: list[str] | None = None) -> int:
     configure_logging(args.verbose)
     try:
         result = args.func(args)
+        exit_code = (
+            int(result.pop("_exit_code", 0))
+            if isinstance(result, dict)
+            else 0
+        )
         _json_print(result)
-        return 0
+        return exit_code
     except CredentialError as exc:
         LOGGER.error("%s", exc)
         print(f"\n需要用户操作：{exc}", file=sys.stderr)
         return 2
+    except KeyboardInterrupt:
+        LOGGER.warning("用户中断；已完成场景保留在研究清单中，可用同一命令续跑。")
+        print(
+            "\n采集已中断。重新运行同一命令和研究标签即可从断点继续。",
+            file=sys.stderr,
+        )
+        return 130
     except Exception as exc:
         LOGGER.exception("命令执行失败")
         print(f"\n执行失败：{exc}", file=sys.stderr)

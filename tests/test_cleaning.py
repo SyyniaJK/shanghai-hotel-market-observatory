@@ -3,8 +3,8 @@ from __future__ import annotations
 import pandas as pd
 
 from shanghai_hotel_data.cleaning import (
-    build_search_changes,
-    clean_search_observation_frame,
+    build_canonical_observations,
+    clean_search_exposure_frame,
 )
 
 
@@ -22,10 +22,15 @@ def _row(**overrides: object) -> dict[str, object]:
         "brand_name": "测试品牌",
         "star_level": "高档型",
         "score": 4.8,
+        "score_description": "很好",
+        "review_text": "",
+        "interests_poi": "",
         "longitude": 121.5,
         "latitude": 31.2,
         "coordinate_system": "provider_unspecified",
         "detail_url": "https://example.invalid/hotel",
+        "main_image_url": "",
+        "decoration_time": "",
         "search_rank": 1,
         "display_price_raw": "¥500",
         "display_price": 500,
@@ -33,7 +38,11 @@ def _row(**overrides: object) -> dict[str, object]:
         "currency": "CNY",
         "price_basis": "flyai_search_display_price",
         "source": "flyai.search_hotels",
-        "snapshot_label": "snapshot_1",
+        "study_label": "cross_section_test",
+        "query_block": "sort_distance_asc",
+        "query_block_order": 1,
+        "query_sort": "distance_asc",
+        "hotel_stars_filter": "",
         "collection_run_id": "run-1",
         "date_type": "test",
         "date_label": "测试",
@@ -45,17 +54,17 @@ def _row(**overrides: object) -> dict[str, object]:
     return base
 
 
-def test_cleaning_deduplicates_same_context_observation() -> None:
-    clean, quarantine, stats = clean_search_observation_frame(
+def test_cleaning_deduplicates_same_exposure_key() -> None:
+    clean, quarantine, stats = clean_search_exposure_frame(
         pd.DataFrame([_row(), _row()])
     )
     assert len(clean) == 1
     assert quarantine.empty
-    assert stats["duplicates_removed"] == 1
+    assert stats["exposure_duplicates_removed"] == 1
 
 
 def test_missing_price_is_retained_as_visibility_observation() -> None:
-    clean, quarantine, _ = clean_search_observation_frame(
+    clean, quarantine, _ = clean_search_exposure_frame(
         pd.DataFrame(
             [
                 _row(
@@ -67,65 +76,84 @@ def test_missing_price_is_retained_as_visibility_observation() -> None:
             ]
         )
     )
-    assert len(clean) == 1
+    canonical = build_canonical_observations(clean)
     assert quarantine.empty
-    assert clean.iloc[0]["price_visible"] == False  # noqa: E712
-    assert pd.isna(clean.iloc[0]["display_price"])
+    assert len(canonical) == 1
+    assert canonical.iloc[0]["price_visible"] == False  # noqa: E712
+    assert pd.isna(canonical.iloc[0]["display_price"])
 
 
 def test_invalid_rank_is_quarantined() -> None:
-    clean, quarantine, _ = clean_search_observation_frame(
+    clean, quarantine, _ = clean_search_exposure_frame(
         pd.DataFrame([_row(search_rank=11)])
     )
     assert clean.empty
     assert "invalid_search_rank" in quarantine.iloc[0]["quarantine_reason"]
 
 
-def test_same_hotel_in_different_attraction_contexts_is_retained() -> None:
-    clean, quarantine, _ = clean_search_observation_frame(
-        pd.DataFrame([_row(), _row(attraction_id="A002", attraction_name="景点二")])
-    )
-    assert quarantine.empty
-    assert len(clean) == 2
-
-
-def test_visibility_rank_and_price_changes_across_snapshots() -> None:
+def test_cross_sort_dedup_uses_first_priced_and_records_price_conflict() -> None:
     source = pd.DataFrame(
         [
-            _row(flyai_shid="1001", hotel_id="H1", search_rank=1, display_price=500),
-            _row(flyai_shid="1002", hotel_id="H2", search_rank=2, display_price=600),
             _row(
-                flyai_shid="1001",
-                hotel_id="H1",
-                snapshot_label="snapshot_2",
-                collected_at="2099-07-26T20:00:00+08:00",
-                search_rank=3,
-                display_price=550,
+                address="最早地址",
+                display_price=None,
+                display_price_raw="",
+                price_visible=False,
+                search_rank=2,
             ),
             _row(
-                flyai_shid="1003",
-                hotel_id="H3",
-                hotel_name="新进入酒店",
-                snapshot_label="snapshot_2",
-                collected_at="2099-07-26T20:00:00+08:00",
-                search_rank=2,
-                display_price=700,
+                query_block="sort_rate_desc",
+                query_block_order=2,
+                query_sort="rate_desc",
+                collected_at="2099-07-25T20:01:00+08:00",
+                address="",
+                display_price=520,
+                display_price_raw="¥520",
+                search_rank=4,
+            ),
+            _row(
+                query_block="sort_price_asc",
+                query_block_order=3,
+                query_sort="price_asc",
+                collected_at="2099-07-25T20:02:00+08:00",
+                display_price=530,
+                display_price_raw="¥530",
+                search_rank=1,
             ),
         ]
     )
-    clean, quarantine, _ = clean_search_observation_frame(source)
-    changes = build_search_changes(clean)
+    exposures, quarantine, _ = clean_search_exposure_frame(source)
+    canonical = build_canonical_observations(exposures)
 
     assert quarantine.empty
-    assert set(changes["visibility_change"]) == {
-        "visible_both",
-        "left_top10",
-        "entered_top10",
-    }
-    both = changes.loc[changes["visibility_change"].eq("visible_both")].iloc[0]
-    assert both["rank_change"] == 2
-    assert both["price_change_amount"] == 50
-    assert both["price_change_percent"] == 10
-    assert both["price_direction"] == "increased"
-    left = changes.loc[changes["visibility_change"].eq("left_top10")].iloc[0]
-    assert left["price_direction"] == "not_comparable"
+    assert len(exposures) == 3
+    assert len(canonical) == 1
+    row = canonical.iloc[0]
+    assert row["reference_query_block"] == "sort_rate_desc"
+    assert row["reference_search_rank"] == 4
+    assert row["distance_rank"] == 2
+    assert row["address"] == "最早地址"
+    assert row["exposure_count"] == 3
+    assert row["sort_count"] == 3
+    assert row["price_min"] == 520
+    assert row["price_max"] == 530
+    assert row["price_conflict"] == True  # noqa: E712
+
+
+def test_same_hotel_across_attractions_and_dates_is_retained() -> None:
+    source = pd.DataFrame(
+        [
+            _row(),
+            _row(attraction_id="A002", attraction_name="景点二"),
+            _row(
+                checkin_date="2099-09-26",
+                checkout_date="2099-09-27",
+                weekday_name="星期六",
+            ),
+        ]
+    )
+    exposures, quarantine, _ = clean_search_exposure_frame(source)
+    canonical = build_canonical_observations(exposures)
+
+    assert quarantine.empty
+    assert len(canonical) == 3
